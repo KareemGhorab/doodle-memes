@@ -96,6 +96,43 @@ test("the key opens the page on this device until it is forgotten", async ({ pag
   await expect(link).toHaveCount(0);
 });
 
+test("the owner can add a template from the empty list", async ({ page }) => {
+  test.skip(TEMPLATES.length > 0, "Needs an empty library");
+  await fakeGitHub(page);
+  await openEditor(page);
+  const add = page.getByTestId("add-missing-template");
+  await expect(page.getByText("No templates yet")).toBeVisible();
+  await expect(add).toHaveCount(0);
+
+  await unlock(page);
+  await expect(page.getByRole("button", { name: "Choose pictures" })).toBeVisible();
+  await page.goto("/");
+  await add.click();
+  await expect(page.getByRole("button", { name: "Choose pictures" })).toBeVisible();
+});
+
+test("the owner can add a template that a search didn't find", async ({ page }) => {
+  test.skip(TEMPLATES.length === 0, "Needs a template");
+  await fakeGitHub(page);
+  await openEditor(page);
+  const add = page.getByTestId("add-missing-template");
+  await page.getByTestId("template-search").fill("zzyzx & otter");
+  await expect(page.getByText("Nothing here by that name")).toBeVisible();
+  await expect(add).toHaveCount(0);
+
+  await unlock(page);
+  await expect(page.getByRole("button", { name: "Choose pictures" })).toBeVisible();
+  await page.goto("/");
+  await page.getByTestId("template-search").fill(TEMPLATES[0].name);
+  await expect(page.getByTestId(`template-${TEMPLATES[0].slug}`)).toBeVisible();
+  await expect(add).toHaveCount(0);
+  await page.getByTestId("template-search").fill("zzyzx & otter");
+  await add.click();
+  await page.getByTestId("new-template-files").setInputFiles([PHOTO, PHOTO]);
+  await expect(page.getByTestId("new-template-name").nth(0)).toHaveValue("Zzyzx & otter");
+  await expect(page.getByTestId("new-template-name").nth(1)).toHaveValue("Photo");
+});
+
 test("a stranger's key is refused", async ({ page }) => {
   await fakeGitHub(page, { canPush: false });
   await unlock(page);

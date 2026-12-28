@@ -1,7 +1,8 @@
 "use client";
 
 import { memo, useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
-import { ImageIcon, SearchIcon, ShuffleIcon, XIcon } from "lucide-react";
+import Link from "next/link";
+import { ImageIcon, ImagePlusIcon, SearchIcon, ShuffleIcon, XIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   Empty,
@@ -13,6 +14,8 @@ import {
 } from "@/components/ui/empty";
 import { Input } from "@/components/ui/input";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
+import { uploadHref } from "@/components/upload/requested-name";
+import { useUploadKey } from "@/components/upload/upload-key";
 import data from "@/data/templates.json";
 import type { Template } from "@/engine";
 import { cn } from "@/lib/utils";
@@ -54,6 +57,7 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
   const [filter, setFilter] = useState<Filter>("all");
   const typed = useDeferredValue(query);
   const recentSlugs = useRecentSlugs();
+  const isOwner = Boolean(useUploadKey());
   const searchRef = useRef<HTMLInputElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const searchId = useId();
@@ -80,6 +84,9 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
     if (active === EGYPTIAN) return matches.filter(isEgyptian);
     return matches.filter((template) => template.kind === active);
   }, [typed, active, recent]);
+
+  // It may still exist under another filter, and then there is nothing to add.
+  const missing = results.length === 0 && !INDEX.some((entry) => matchesQuery(entry, typed));
 
   // A new list should start at its first result, not halfway down.
   useEffect(() => {
@@ -225,7 +232,13 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
             </EmptyDescription>
           </EmptyHeader>
           <EmptyContent>
-            <Button type="button" onClick={startOver} className="h-11 text-base">
+            {isOwner && missing && <AddTemplateLink name={typed}>Add this template</AddTemplateLink>}
+            <Button
+              type="button"
+              variant={isOwner && missing ? "outline" : "default"}
+              onClick={startOver}
+              className="h-11 text-base"
+            >
               Clear search
             </Button>
           </EmptyContent>
@@ -235,8 +248,21 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
   );
 }
 
+/** Only for devices that hold the owner's key, like the link in the header. */
+function AddTemplateLink({ name, children }: { name?: string; children: string }) {
+  return (
+    <Button asChild className="h-11 text-base">
+      <Link href={uploadHref(name)} data-testid="add-missing-template">
+        <ImagePlusIcon aria-hidden />
+        {children}
+      </Link>
+    </Button>
+  );
+}
+
 /** Searching and filtering make no sense until there is something to find. */
 function NoTemplates({ className }: { className?: string }) {
+  const isOwner = Boolean(useUploadKey());
   return (
     <section aria-label="Templates" className={cn("flex min-h-0 min-w-0 flex-col p-1", className)}>
       <Empty className="min-h-0 overflow-y-auto border-2 p-6 md:p-6">
@@ -246,9 +272,16 @@ function NoTemplates({ className }: { className?: string }) {
           </EmptyMedia>
           <EmptyTitle>No templates yet</EmptyTitle>
           <EmptyDescription className="text-base">
-            New ones are coming. Until then, use a picture of your own from the Picture tab.
+            {isOwner
+              ? "Add the first one and it shows up here for everyone."
+              : "New ones are coming. Until then, use a picture of your own from the Picture tab."}
           </EmptyDescription>
         </EmptyHeader>
+        {isOwner && (
+          <EmptyContent>
+            <AddTemplateLink>Add a template</AddTemplateLink>
+          </EmptyContent>
+        )}
       </Empty>
     </section>
   );

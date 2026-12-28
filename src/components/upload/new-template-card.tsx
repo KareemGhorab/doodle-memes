@@ -10,6 +10,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { LIMITS } from "@/library/rules";
 import type { ShrunkPicture } from "@/library/shrink";
 import { boxesFor, LAYOUTS, type LayoutId } from "./layouts";
+import { MAX_NAME } from "./requested-name";
 
 export interface Draft {
   id: string;
@@ -72,7 +73,7 @@ export function NewTemplateCard({ draft, disabled, onChange, onRemove }: NewTemp
             data-testid="new-template-name"
             dir="auto"
             autoComplete="off"
-            maxLength={80}
+            maxLength={MAX_NAME}
             value={name}
             disabled={disabled}
             aria-invalid={nameless}

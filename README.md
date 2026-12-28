@@ -22,6 +22,8 @@ Open `/upload` (for example https://memes.kareemhany.com/upload). It works on a 
 1. The first time on a device, paste a GitHub key. The page links to GitHub with the right permission filled in: a fine-grained token for this repo only, with **Contents: Read and write**.
 2. Choose pictures, give them names and search words, and press **Add**.
 
+Once a device has the key, the editor links here too: from the header, from the empty template list, and from a search that finds nothing. That last one fills in the name you searched for.
+
 There is still no server. The page shrinks the pictures in the browser and sends them to this repo as one commit, and that push makes Vercel rebuild the site. GitHub checks the key, so nobody else can add anything. The key stays in that browser. If you lose a device, delete the key under [GitHub's token settings](https://github.com/settings/personal-access-tokens).
 
 A template with the search word `egyptian` is also listed under **Egyptian**.

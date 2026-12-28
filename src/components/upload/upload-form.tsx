@@ -9,6 +9,7 @@ import { nameFromFile } from "@/library/rules";
 import { shrinkPicture } from "@/library/shrink";
 import { boxesFor } from "./layouts";
 import { NewTemplateCard, type Draft } from "./new-template-card";
+import { requestedName } from "./requested-name";
 import { forgetKey } from "./upload-key";
 
 /** Enough for a big batch without one commit taking minutes. */
@@ -30,6 +31,8 @@ type Status =
 export function UploadForm({ uploadKey }: { uploadKey: string }) {
   const inputRef = useRef<HTMLInputElement>(null);
   const doneRef = useRef<HTMLParagraphElement>(null);
+  /** The name someone searched for goes to one picture, not to every one after it. */
+  const nameUsed = useRef(false);
   const [drafts, setDrafts] = useState<Draft[]>([]);
   const [status, setStatus] = useState<Status>({ step: "choosing" });
   const [problem, setProblem] = useState("");
@@ -52,10 +55,12 @@ export function UploadForm({ uploadKey }: { uploadKey: string }) {
     for (const file of files.slice(0, room)) {
       try {
         const picture = await shrinkPicture(file);
+        const wanted = nameUsed.current ? "" : requestedName(window.location.search);
+        nameUsed.current = true;
         const draft: Draft = {
           id: crypto.randomUUID(),
           picture,
-          name: nameFromFile(file.name),
+          name: wanted || nameFromFile(file.name),
           tags: "",
           layout: "both",
         };
