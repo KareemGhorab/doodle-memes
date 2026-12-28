@@ -1,0 +1,1719 @@
+[
+  {
+    "slug": "this-parcel-please",
+    "name": "This Parcel, Please",
+    "tags": [
+      "choice",
+      "favourite",
+      "two options",
+      "prefer",
+      "reject",
+      "parcel"
+    ],
+    "boxes": [
+      {
+        "x": 0.055,
+        "y": 0.5765,
+        "w": 0.1883,
+        "h": 0.2188,
+        "rotation": -12,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6667,
+        "y": 0.5129,
+        "w": 0.255,
+        "h": 0.2941,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "kite-day",
+    "name": "Kite Day: Plan and Result",
+    "tags": [
+      "plan",
+      "reality",
+      "expectation",
+      "fail",
+      "before after",
+      "kite"
+    ],
+    "boxes": [
+      {
+        "x": 0.0333,
+        "y": 0.0279,
+        "w": 0.45,
+        "h": 0.1512,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.5167,
+        "y": 0.0279,
+        "w": 0.45,
+        "h": 0.1512,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "down-the-stairs",
+    "name": "Down the Stairs",
+    "tags": [
+      "steps",
+      "getting worse",
+      "four stages",
+      "decline",
+      "mood",
+      "stairs"
+    ],
+    "boxes": [
+      {
+        "x": 0.04,
+        "y": 0.3267,
+        "w": 0.2183,
+        "h": 0.2167,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.2783,
+        "y": 0.5017,
+        "w": 0.2183,
+        "h": 0.2167,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.5167,
+        "y": 0.6767,
+        "w": 0.2183,
+        "h": 0.2167,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.7517,
+        "y": 0.8433,
+        "w": 0.2167,
+        "h": 0.125,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "one-big-slice",
+    "name": "One Big Slice",
+    "tags": [
+      "pie chart",
+      "chart",
+      "percent",
+      "mostly",
+      "statistics",
+      "honest"
+    ],
+    "boxes": [
+      {
+        "x": 0.15,
+        "y": 0.5667,
+        "w": 0.4333,
+        "h": 0.2444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.7083,
+        "y": 0.0556,
+        "w": 0.2667,
+        "h": 0.2111,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "off-the-page",
+    "name": "Off the Page",
+    "tags": [
+      "line chart",
+      "graph",
+      "growth",
+      "increase",
+      "prices",
+      "stress"
+    ],
+    "boxes": [
+      {
+        "x": 0.1417,
+        "y": 0.1889,
+        "w": 0.4333,
+        "h": 0.1889,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.1417,
+        "y": 0.8889,
+        "w": 0.6,
+        "h": 0.0933,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 36
+        }
+      }
+    ]
+  },
+  {
+    "slug": "squeezed-in-the-middle",
+    "name": "Squeezed in the Middle",
+    "tags": [
+      "overlap",
+      "circles",
+      "venn",
+      "in common",
+      "both",
+      "comparison"
+    ],
+    "boxes": [
+      {
+        "x": 0.0867,
+        "y": 0.3375,
+        "w": 0.2667,
+        "h": 0.3125,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6467,
+        "y": 0.3375,
+        "w": 0.2667,
+        "h": 0.3125,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.4333,
+        "y": 0.265,
+        "w": 0.1333,
+        "h": 0.195,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 34
+        }
+      }
+    ]
+  },
+  {
+    "slug": "nine-moods",
+    "name": "Nine Moods",
+    "tags": [
+      "grid",
+      "mood",
+      "which one are you",
+      "today",
+      "feelings",
+      "3x3"
+    ],
+    "boxes": [
+      {
+        "x": 0.045,
+        "y": 0.2567,
+        "w": 0.2767,
+        "h": 0.065,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 28
+        }
+      },
+      {
+        "x": 0.3617,
+        "y": 0.2567,
+        "w": 0.2767,
+        "h": 0.065,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 28
+        }
+      },
+      {
+        "x": 0.6783,
+        "y": 0.2567,
+        "w": 0.2767,
+        "h": 0.065,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 28
+        }
+      },
+      {
+        "x": 0.045,
+        "y": 0.5733,
+        "w": 0.2767,
+        "h": 0.065,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 28
+        }
+      },
+      {
+        "x": 0.3617,
+        "y": 0.5733,
+        "w": 0.2767,
+        "h": 0.065,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 28
+        }
+      },
+      {
+        "x": 0.6783,
+        "y": 0.5733,
+        "w": 0.2767,
+        "h": 0.065,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 28
+        }
+      },
+      {
+        "x": 0.045,
+        "y": 0.89,
+        "w": 0.2767,
+        "h": 0.065,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 28
+        }
+      },
+      {
+        "x": 0.3617,
+        "y": 0.89,
+        "w": 0.2767,
+        "h": 0.065,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 28
+        }
+      },
+      {
+        "x": 0.6783,
+        "y": 0.89,
+        "w": 0.2767,
+        "h": 0.065,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 28
+        }
+      }
+    ]
+  },
+  {
+    "slug": "sleepy-list",
+    "name": "The Sleepy List",
+    "tags": [
+      "to-do",
+      "list",
+      "tasks",
+      "procrastination",
+      "tired",
+      "plans"
+    ],
+    "boxes": [
+      {
+        "x": 0.1889,
+        "y": 0.1083,
+        "w": 0.6444,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.2778,
+        "y": 0.2233,
+        "w": 0.5778,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left",
+          "maxSize": 40
+        }
+      },
+      {
+        "x": 0.2778,
+        "y": 0.3333,
+        "w": 0.5778,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left",
+          "maxSize": 40
+        }
+      },
+      {
+        "x": 0.2778,
+        "y": 0.4433,
+        "w": 0.5778,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left",
+          "maxSize": 40
+        }
+      },
+      {
+        "x": 0.2778,
+        "y": 0.5533,
+        "w": 0.5778,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left",
+          "maxSize": 40
+        }
+      }
+    ]
+  },
+  {
+    "slug": "laundry-lecture",
+    "name": "The Laundry Lecture",
+    "tags": [
+      "talk",
+      "lesson",
+      "explain",
+      "presentation",
+      "opinion",
+      "board"
+    ],
+    "boxes": [
+      {
+        "x": 0.4033,
+        "y": 0.1829,
+        "w": 0.5,
+        "h": 0.4146,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "loud-and-calm",
+    "name": "Loud and Calm",
+    "tags": [
+      "argument",
+      "shouting",
+      "reply",
+      "unbothered",
+      "debate",
+      "two sides"
+    ],
+    "boxes": [
+      {
+        "x": 0.0867,
+        "y": 0.0867,
+        "w": 0.3633,
+        "h": 0.2178,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6208,
+        "y": 0.1333,
+        "w": 0.3083,
+        "h": 0.1667,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "paperwork-picnic",
+    "name": "Paperwork Picnic",
+    "tags": [
+      "fire",
+      "deadline",
+      "ignore",
+      "calm",
+      "burnout",
+      "work"
+    ],
+    "boxes": [
+      {
+        "x": 0.05,
+        "y": 0.04,
+        "w": 0.9,
+        "h": 0.1667
+      },
+      {
+        "x": 0.05,
+        "y": 0.8578,
+        "w": 0.9,
+        "h": 0.1222
+      }
+    ]
+  },
+  {
+    "slug": "dish-tower",
+    "name": "The Dish Tower",
+    "tags": [
+      "huge task",
+      "overwhelmed",
+      "chores",
+      "too much",
+      "tiny",
+      "monday"
+    ],
+    "boxes": [
+      {
+        "x": 0.3911,
+        "y": 0.6717,
+        "w": 0.4444,
+        "h": 0.1667,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.0333,
+        "y": 0.5083,
+        "w": 0.2778,
+        "h": 0.1583,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      }
+    ]
+  },
+  {
+    "slug": "do-not-open",
+    "name": "Do Not Open",
+    "tags": [
+      "door",
+      "hide",
+      "secret",
+      "avoid",
+      "problems",
+      "behind"
+    ],
+    "boxes": [
+      {
+        "x": 0.2911,
+        "y": 0.2083,
+        "w": 0.4178,
+        "h": 0.2,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.0444,
+        "y": 0.8883,
+        "w": 0.9111,
+        "h": 0.0917,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "tiny-champion",
+    "name": "Tiny Champion",
+    "tags": [
+      "podium",
+      "ranking",
+      "winner",
+      "top three",
+      "first place",
+      "competition"
+    ],
+    "boxes": [
+      {
+        "x": 0.3767,
+        "y": 0.5933,
+        "w": 0.2467,
+        "h": 0.34,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.105,
+        "y": 0.7178,
+        "w": 0.2433,
+        "h": 0.2178,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6517,
+        "y": 0.7733,
+        "w": 0.2417,
+        "h": 0.1622,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "three-am-fridge",
+    "name": "3 A.M. Fridge",
+    "tags": [
+      "night",
+      "3 am",
+      "tired",
+      "snack",
+      "cannot sleep",
+      "thinking"
+    ],
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.0444,
+        "w": 0.5333,
+        "h": 0.2111
+      },
+      {
+        "x": 0.03,
+        "y": 0.8733,
+        "w": 0.75,
+        "h": 0.1111
+      }
+    ]
+  },
+  {
+    "slug": "who-is-behind-the-curtain",
+    "name": "Suspicious Curtain",
+    "tags": [
+      "suspicious",
+      "peeking",
+      "hiding",
+      "watching",
+      "curtain",
+      "nosy"
+    ],
+    "boxes": [
+      {
+        "x": 0.5,
+        "y": 0.2778,
+        "w": 0.4167,
+        "h": 0.3667
+      },
+      {
+        "x": 0.03,
+        "y": 0.0444,
+        "w": 0.2833,
+        "h": 0.2111,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "my-greatest-invention",
+    "name": "My Greatest Invention",
+    "tags": [
+      "invention",
+      "bad idea",
+      "proud",
+      "solution",
+      "machine",
+      "work"
+    ],
+    "boxes": [
+      {
+        "x": 0.57,
+        "y": 0.5067,
+        "w": 0.25,
+        "h": 0.1733,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.0333,
+        "y": 0.04,
+        "w": 0.4667,
+        "h": 0.1667,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "long-queue",
+    "name": "The Long Queue",
+    "tags": [
+      "queue",
+      "waiting",
+      "everyone",
+      "line",
+      "me too",
+      "patience"
+    ],
+    "boxes": [
+      {
+        "x": 0.765,
+        "y": 0.1219,
+        "w": 0.1967,
+        "h": 0.1625,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.0417,
+        "y": 0.0938,
+        "w": 0.325,
+        "h": 0.25,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "just-popping-to-the-shop",
+    "name": "Just Popping to the Shop",
+    "tags": [
+      "shopping",
+      "basket",
+      "ingredients",
+      "essentials",
+      "starter pack",
+      "things"
+    ],
+    "boxes": [
+      {
+        "x": 0.1927,
+        "y": 0.2727,
+        "w": 0.1418,
+        "h": 0.1818,
+        "rotation": -8,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.4236,
+        "y": 0.2382,
+        "w": 0.1545,
+        "h": 0.1545,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.6636,
+        "y": 0.3,
+        "w": 0.1364,
+        "h": 0.1727,
+        "rotation": 9,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.2727,
+        "y": 0.6745,
+        "w": 0.4545,
+        "h": 0.1364,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "the-scenic-route",
+    "name": "The Scenic Route",
+    "tags": [
+      "map",
+      "detour",
+      "simple",
+      "complicated",
+      "journey",
+      "directions"
+    ],
+    "boxes": [
+      {
+        "x": 0.0583,
+        "y": 0.8,
+        "w": 0.25,
+        "h": 0.1222,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.4267,
+        "y": 0.8,
+        "w": 0.25,
+        "h": 0.1222,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.3417,
+        "y": 0.3244,
+        "w": 0.3,
+        "h": 0.1889,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "snack-decision",
+    "name": "The Snack Decision",
+    "tags": [
+      "vending machine",
+      "options",
+      "pick one",
+      "choices",
+      "none of these",
+      "shop"
+    ],
+    "boxes": [
+      {
+        "x": 0.1,
+        "y": 0.0633,
+        "w": 0.4896,
+        "h": 0.0867,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.1021,
+        "y": 0.3117,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.3438,
+        "y": 0.3117,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.1021,
+        "y": 0.4983,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.3438,
+        "y": 0.4983,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.1021,
+        "y": 0.685,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.3438,
+        "y": 0.685,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      }
+    ]
+  },
+  {
+    "slug": "typing-bubbles",
+    "name": "Typing Bubbles",
+    "tags": [
+      "chat",
+      "text message",
+      "conversation",
+      "phone",
+      "reply",
+      "typing"
+    ],
+    "boxes": [
+      {
+        "x": 0.285,
+        "y": 0.08,
+        "w": 0.5,
+        "h": 0.07,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left"
+        }
+      },
+      {
+        "x": 0.145,
+        "y": 0.21,
+        "w": 0.5,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.3625,
+        "y": 0.3667,
+        "w": 0.4875,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.145,
+        "y": 0.5233,
+        "w": 0.5,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.3625,
+        "y": 0.68,
+        "w": 0.4875,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "under-the-rug",
+    "name": "Under the Rug",
+    "tags": [
+      "hiding",
+      "problems",
+      "avoid",
+      "clean",
+      "nothing to see",
+      "later"
+    ],
+    "boxes": [
+      {
+        "x": 0.4667,
+        "y": 0.4778,
+        "w": 0.3833,
+        "h": 0.2222
+      },
+      {
+        "x": 0.0333,
+        "y": 0.04,
+        "w": 0.9333,
+        "h": 0.1444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "watering-the-weed",
+    "name": "Watering the Weed",
+    "tags": [
+      "priorities",
+      "neglect",
+      "ignored",
+      "attention",
+      "wrong one",
+      "garden"
+    ],
+    "boxes": [
+      {
+        "x": 0.0517,
+        "y": 0.7356,
+        "w": 0.2183,
+        "h": 0.1444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.705,
+        "y": 0.7356,
+        "w": 0.2417,
+        "h": 0.1444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.3167,
+        "y": 0.0444,
+        "w": 0.3333,
+        "h": 0.1444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "uneven-seesaw",
+    "name": "Uneven Seesaw",
+    "tags": [
+      "balance",
+      "outweighs",
+      "comparison",
+      "heavy",
+      "versus",
+      "importance"
+    ],
+    "boxes": [
+      {
+        "x": 0.0417,
+        "y": 0.045,
+        "w": 0.3833,
+        "h": 0.25,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6333,
+        "y": 0.7,
+        "w": 0.3333,
+        "h": 0.2,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "too-many-balls",
+    "name": "Too Many Balls",
+    "tags": [
+      "juggling",
+      "multitasking",
+      "busy",
+      "work life",
+      "dropping",
+      "stress"
+    ],
+    "boxes": [
+      {
+        "x": 0.068,
+        "y": 0.31,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.196,
+        "y": 0.125,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.412,
+        "y": 0.055,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.628,
+        "y": 0.125,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.756,
+        "y": 0.31,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.732,
+        "y": 0.85,
+        "w": 0.172,
+        "h": 0.07,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      }
+    ]
+  },
+  {
+    "slug": "patience-meter",
+    "name": "Patience Meter",
+    "tags": [
+      "meter",
+      "gauge",
+      "stress level",
+      "annoyed",
+      "limit",
+      "scale"
+    ],
+    "boxes": [
+      {
+        "x": 0.1158,
+        "y": 0.36,
+        "w": 0.175,
+        "h": 0.1022,
+        "rotation": -67,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.285,
+        "y": 0.16,
+        "w": 0.1833,
+        "h": 0.1022,
+        "rotation": -22,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.5317,
+        "y": 0.16,
+        "w": 0.1833,
+        "h": 0.1022,
+        "rotation": 22,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.7092,
+        "y": 0.36,
+        "w": 0.175,
+        "h": 0.1022,
+        "rotation": 67,
+        "style": {
+          "color": "#ffffff",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.0333,
+        "y": 0.7667,
+        "w": 0.2667,
+        "h": 0.2,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "so-many-signs",
+    "name": "So Many Signs",
+    "tags": [
+      "directions",
+      "confused",
+      "decision",
+      "options",
+      "lost",
+      "signpost"
+    ],
+    "boxes": [
+      {
+        "x": 0.2578,
+        "y": 0.0933,
+        "w": 0.4778,
+        "h": 0.0833,
+        "rotation": -3,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.2689,
+        "y": 0.2433,
+        "w": 0.4778,
+        "h": 0.0833,
+        "rotation": 4,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.2289,
+        "y": 0.3933,
+        "w": 0.4778,
+        "h": 0.0833,
+        "rotation": -2,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.28,
+        "y": 0.5433,
+        "w": 0.4556,
+        "h": 0.0833,
+        "rotation": 5,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "wheel-of-excuses",
+    "name": "Wheel of Excuses",
+    "tags": [
+      "wheel",
+      "spin",
+      "random",
+      "excuses",
+      "pick one",
+      "decide"
+    ],
+    "boxes": [
+      {
+        "x": 0.375,
+        "y": 0.1958,
+        "w": 0.25,
+        "h": 0.1167,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6167,
+        "y": 0.3358,
+        "w": 0.25,
+        "h": 0.1167,
+        "rotation": -30,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6167,
+        "y": 0.615,
+        "w": 0.25,
+        "h": 0.1167,
+        "rotation": 30,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.375,
+        "y": 0.7542,
+        "w": 0.25,
+        "h": 0.1167,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.1333,
+        "y": 0.615,
+        "w": 0.25,
+        "h": 0.1167,
+        "rotation": -30,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.1333,
+        "y": 0.3358,
+        "w": 0.25,
+        "h": 0.1167,
+        "rotation": 30,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "couch-confession",
+    "name": "Couch Confession",
+    "tags": [
+      "therapy",
+      "confession",
+      "listening",
+      "couch",
+      "problems",
+      "advice"
+    ],
+    "boxes": [
+      {
+        "x": 0.075,
+        "y": 0.0867,
+        "w": 0.4667,
+        "h": 0.2556,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6717,
+        "y": 0.1156,
+        "w": 0.25,
+        "h": 0.1556,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "one-long-day",
+    "name": "One Long Day",
+    "tags": [
+      "morning noon night",
+      "three stages",
+      "day",
+      "tired",
+      "timeline",
+      "strip"
+    ],
+    "boxes": [
+      {
+        "x": 0.5,
+        "y": 0.0467,
+        "w": 0.425,
+        "h": 0.2633,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.5,
+        "y": 0.3683,
+        "w": 0.425,
+        "h": 0.2633,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.5,
+        "y": 0.69,
+        "w": 0.425,
+        "h": 0.2633,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  },
+  {
+    "slug": "recipe-for-trouble",
+    "name": "Recipe for Trouble",
+    "tags": [
+      "recipe",
+      "plus",
+      "equals",
+      "combination",
+      "result",
+      "mix"
+    ],
+    "boxes": [
+      {
+        "x": 0.06,
+        "y": 0.4371,
+        "w": 0.1717,
+        "h": 0.2143,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.335,
+        "y": 0.4371,
+        "w": 0.1717,
+        "h": 0.2143,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.0333,
+        "y": 0.0343,
+        "w": 0.5333,
+        "h": 0.1657,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ]
+  }
+]
