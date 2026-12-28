@@ -198,13 +198,16 @@ describe("importing pictures", () => {
     expect([width, height]).toEqual([1200, 800]);
   });
 
-  it("lowers the quality of heavy pictures", async () => {
+  // Just big enough to miss the size limit at full quality, so only a few slow encodes are needed.
+  it("lowers the quality of heavy pictures", { timeout: 20_000 }, async () => {
     const noise = await sharp({
-      create: { width: 1200, height: 1200, channels: 3, background: "#777", noise: { type: "gaussian", mean: 128, sigma: 60 } },
+      create: { width: 560, height: 560, channels: 3, background: "#777", noise: { type: "gaussian", mean: 128, sigma: 60 } },
     })
       .png()
       .toBuffer();
-    expect((await encodeImage(noise)).quality).toBeLessThan(78);
+    const { quality, image } = await encodeImage(noise);
+    expect(quality).toBeLessThan(78);
+    expect(image.byteLength).toBeLessThanOrEqual(LIMITS.fileBytes);
   });
 
   it("adds, renames on collision and recognises the same picture", async () => {
