@@ -1,0 +1,15 @@
+/* Self-hosted fonts. Family names are literal because the canvas engine uses them. */
+@import "@fontsource/neucha/400.css";
+@import "@fontsource/cabin-sketch/400.css";
+@import "@fontsource/cabin-sketch/700.css";
+@import "@fontsource/anton/400.css";
+@import "@fontsource/bebas-neue/400.css";
+@import "@fontsource/oswald/400.css";
+@import "@fontsource/oswald/700.css";
+@import "@fontsource/bangers/400.css";
+@import "@fontsource/comic-neue/400.css";
+@import "@fontsource/comic-neue/700.css";
+@import "@fontsource/permanent-marker/400.css";
+@import "@fontsource/lalezar/400.css";
+@import "@fontsource/cairo/400.css";
+@import "@fontsource/cairo/700.css";
