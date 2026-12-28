@@ -1,5 +1,6 @@
 /** pnpm templates:check: fails when the library and its files don't agree. */
-import { formatBytes, libraryPaths, libraryProblems, readLibraryFiles, readTemplates, totalBytes } from "./lib";
+import { formatBytes } from "../../src/library/rules";
+import { libraryPaths, libraryProblems, readLibraryFiles, readTemplates, totalBytes } from "./lib";
 
 async function main() {
   const paths = libraryPaths();

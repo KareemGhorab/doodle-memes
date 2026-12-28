@@ -7,17 +7,20 @@ import type { Template } from "../../src/engine/types";
 import {
   LIMITS,
   defaultBoxes,
+  nameFromFile,
+  slugify,
+  templateFile,
+  templateProblems,
+  uniqueSlug,
+} from "../../src/library/rules";
+import {
   detailsForInboxFile,
   encodeImage,
   importImage,
   libraryPaths,
   libraryProblems,
-  nameFromFile,
   parseSidecar,
   readLibraryFiles,
-  slugify,
-  templateProblems,
-  uniqueSlug,
   type LibraryFiles,
   type LibraryPaths,
 } from "./lib";
@@ -39,7 +42,7 @@ function template(overrides: Partial<Template> = {}): Template {
 }
 
 function filesFor(...templates: Template[]): LibraryFiles {
-  const facts = (entry: Template) => [entry.slug, { width: entry.width, height: entry.height, bytes: 1000 }] as const;
+  const facts = (entry: Template) => [templateFile(entry), { width: entry.width, height: entry.height, bytes: 1000 }] as const;
   return { images: new Map(templates.map(facts)), thumbs: new Map(templates.map(facts)), strays: [] };
 }
 
@@ -126,12 +129,18 @@ describe("libraryProblems", () => {
     expect(libraryProblems([], { ...filesFor(), strays: ["public/templates/a.jpg"] }).join()).toContain("doesn't belong");
   });
 
+  it("knows which entries are JPEGs", () => {
+    const entry = template({ ext: "jpg" });
+    expect(libraryProblems([entry], filesFor(entry))).toEqual([]);
+    expect(libraryProblems([entry], filesFor(template())).join()).toContain("sleepy-dog.jpg is missing");
+  });
+
   it("enforces the count and size limits", () => {
     const many = Array.from({ length: LIMITS.maxTemplates + 1 }, (_, i) => template({ slug: `t-${i}` }));
     expect(libraryProblems(many, filesFor(...many)).join()).toContain("The limit is 500");
     const entry = template();
     const files = filesFor(entry);
-    const heavy = new Map([[entry.slug, { width: 1200, height: 800, bytes: LIMITS.maxTotalBytes + 1 }]]);
+    const heavy = new Map([[templateFile(entry), { width: 1200, height: 800, bytes: LIMITS.maxTotalBytes + 1 }]]);
     expect(libraryProblems([entry], { ...files, images: heavy }).join()).toContain("The limit is 80.0 MB");
   });
 });

@@ -16,6 +16,7 @@ import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import data from "@/data/templates.json";
 import type { Template } from "@/engine";
 import { cn } from "@/lib/utils";
+import { thumbUrl } from "@/library/rules";
 import { useRecentSlugs } from "./recent";
 import { buildSearchIndex, matchesQuery } from "./search";
 
@@ -32,11 +33,16 @@ const INDEX = buildSearchIndex(TEMPLATES);
 const BY_SLUG = new Map(TEMPLATES.map((template) => [template.slug, template]));
 const THUMB_EDGE = 240;
 
-type Filter = "all" | "recent" | Template["kind"];
+/** Found by its tag, so an upload tagged "egyptian" is listed there too. */
+const EGYPTIAN = "egyptian";
+const isEgyptian = ({ tags }: Template) => tags.some((tag) => tag.toLowerCase() === EGYPTIAN);
+
+type Filter = "all" | "recent" | typeof EGYPTIAN | Template["kind"];
 
 const FILTERS: { value: Filter; label: string }[] = [
   { value: "all", label: "All" },
   { value: "recent", label: "Recent" },
+  { value: EGYPTIAN, label: "Egyptian" },
   { value: "doodle", label: "Doodles" },
   { value: "art", label: "Art" },
   { value: "photo", label: "Photos" },
@@ -59,6 +65,7 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
   const filters = FILTERS.filter(({ value }) => {
     if (value === "all") return true;
     if (value === "recent") return recent.length > 0;
+    if (value === EGYPTIAN) return TEMPLATES.some(isEgyptian);
     return TEMPLATES.some((template) => template.kind === value);
   });
   const active = filters.some(({ value }) => value === filter) ? filter : "all";
@@ -70,6 +77,7 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
       const found = new Set(matches);
       return recent.filter((template) => found.has(template));
     }
+    if (active === EGYPTIAN) return matches.filter(isEgyptian);
     return matches.filter((template) => template.kind === active);
   }, [typed, active, recent]);
 
@@ -252,7 +260,7 @@ const Thumb = memo(function Thumb({ template, selected, onPick }: ThumbProps) {
         <span className="flex aspect-square w-full items-center justify-center overflow-hidden rounded-md bg-muted">
           {/* eslint-disable-next-line @next/next/no-img-element -- static export with images unoptimised: next/image would only add script */}
           <img
-            src={`/templates/thumbs/${slug}.webp`}
+            src={thumbUrl(template)}
             alt=""
             width={Math.round(width * scale)}
             height={Math.round(height * scale)}
@@ -262,7 +270,9 @@ const Thumb = memo(function Thumb({ template, selected, onPick }: ThumbProps) {
             className="size-full object-contain"
           />
         </span>
-        <span className="line-clamp-2 px-0.5 text-base leading-tight">{name}</span>
+        <span dir="auto" className="line-clamp-2 px-0.5 text-base leading-tight">
+          {name}
+        </span>
       </button>
     </li>
   );

@@ -7,7 +7,13 @@ import { downloadPng, openEditor } from "./helpers";
 const config = JSON.parse(readFileSync(path.join(__dirname, "../../vercel.json"), "utf8")) as {
   headers: { source: string; headers: { key: string; value: string }[] }[];
 };
-const policy = config.headers[0].headers.find((h) => h.key === "Content-Security-Policy")!.value;
+const headerForAll = (key: string) => config.headers[0].headers.find((h) => h.key === key)!.value;
+const policy = headerForAll("Content-Security-Policy");
+
+test("the live site sends the no-index header with everything, pictures included", () => {
+  expect(config.headers[0].source).toBe("/(.*)");
+  expect(headerForAll("X-Robots-Tag")).toBe("noindex, nofollow, noimageindex");
+});
 
 test("works under the live site's content security policy", async ({ page }) => {
   const problems: string[] = [];
@@ -27,5 +33,17 @@ test("works under the live site's content security policy", async ({ page }) => 
   await page.getByTestId("upload-input").setInputFiles(path.join(__dirname, "fixtures/photo.png"));
   const png = await downloadPng(page);
   expect(png.width).toBeGreaterThan(200);
+
+  // The upload page is the only one that talks to another site.
+  await page.route("https://api.github.com/**", (route) =>
+    route.fulfill({
+      json: { permissions: { push: true } },
+      headers: { "access-control-allow-origin": "*", "access-control-allow-headers": "*" },
+    }),
+  );
+  await page.goto("/upload");
+  await page.getByTestId("github-key").fill("test-key");
+  await page.getByTestId("unlock").click();
+  await expect(page.getByRole("button", { name: "Choose pictures" })).toBeVisible();
   expect(problems).toEqual([]);
 });

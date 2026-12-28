@@ -18,6 +18,7 @@ import {
   type TextStyle,
 } from "@/engine";
 import templateData from "@/data/templates.json";
+import { templateUrl } from "@/library/rules";
 import { blankDoc, docFromPicture, docFromTemplate, newId, safeName, startingStyle } from "@/state/documents";
 import { createEditorState, currentDoc, type EditorAction } from "@/state/editor";
 import { textLayers } from "@/state/layers";
@@ -100,7 +101,7 @@ function createMemeEditor(): MemeEditorApi {
   }
 
   async function openTemplate(template: Template, fresh: boolean): Promise<boolean> {
-    const loaded = await loadMain(loadImageUrl(`/templates/${template.slug}.webp`));
+    const loaded = await loadMain(loadImageUrl(templateUrl(template)));
     if (!loaded) return false;
     const assetId = `template:${template.slug}`;
     assets.set(assetId, loaded.image);

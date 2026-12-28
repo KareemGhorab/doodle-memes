@@ -8,15 +8,14 @@ import fs from "node:fs";
 import path from "node:path";
 import {
   IMAGE_EXTENSIONS,
-  LIMITS,
   detailsForInboxFile,
-  formatBytes,
   importImage,
   libraryPaths,
   parseSidecar,
   readTemplates,
   writeTemplates,
 } from "./lib";
+import { LIMITS, formatBytes } from "../../src/library/rules";
 
 async function main() {
   const flags = process.argv.slice(2);

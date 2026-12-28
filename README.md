@@ -1,6 +1,6 @@
 # Doodle Memes
 
-A free, hand-drawn meme maker. Pick a template or use your own picture, add text, then copy or download the result. No accounts, no watermark, no server: your pictures never leave your browser.
+A free, hand-drawn meme maker. Pick a template or use your own picture, add text, then copy or download the result. No accounts, no watermark, no server: the pictures people use never leave their browser.
 
 Built with Next.js (static export), Tailwind CSS and [Doodle UI](https://github.com/KareemGhorab/doodle-ui).
 
@@ -14,6 +14,19 @@ pnpm dev
 Then open http://localhost:3000.
 
 ## Add your own templates
+
+### On the site
+
+Open `/upload` (for example https://memes.kareemhany.com/upload). It works on a phone too.
+
+1. The first time on a device, paste a GitHub key. The page links to GitHub with the right permission filled in: a fine-grained token for this repo only, with **Contents: Read and write**.
+2. Choose pictures, give them names and search words, and press **Add**.
+
+There is still no server. The page shrinks the pictures in the browser and sends them to this repo as one commit, and that push makes Vercel rebuild the site. GitHub checks the key, so nobody else can add anything. The key stays in that browser. If you lose a device, delete the key under [GitHub's token settings](https://github.com/settings/personal-access-tokens).
+
+A template with the search word `egyptian` is also listed under **Egyptian**.
+
+### From the command line
 
 1. Drop images into `templates/inbox/`. The file name becomes the template name.
 2. Run `pnpm templates:add`. It resizes them, makes thumbnails and adds them to `src/data/templates.json`.
@@ -42,7 +55,12 @@ Images you add become public in this repo and on the site, so only add ones you 
 - `src/state/`: the document, undo history and saved settings.
 - `src/components/editor/` and `src/components/templates/`: the interface.
 - `src/components/ui/`: Doodle UI components.
+- `src/library/`: the rules every template has to meet, shared by the upload page and the scripts.
 - `public/templates/`: template images, served as plain static files.
+
+## Search engines
+
+Every page and picture is sent with `noindex`, so search engines leave the site out of their results. Anyone with the address can still open it. There is no `robots.txt` on purpose: a crawler that isn't allowed to read a page never sees its `noindex`.
 
 ## Fonts
 
@@ -50,4 +68,4 @@ Impact can't be redistributed, so the app uses the copy already on Windows and m
 
 ## Licence
 
-The code and the original doodle artwork are [MIT](LICENSE). Every other template is public domain or CC0, listed with its source in [CREDITS.md](CREDITS.md).
+The code and the original doodle artwork are [MIT](LICENSE). The bundled photos and paintings are public domain or CC0. [CREDITS.md](CREDITS.md) lists each one with its source, and marks the templates the site owner added.

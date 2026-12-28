@@ -1,6 +1,6 @@
 /** pnpm templates:credits: writes CREDITS.md from templates.json. */
 import fs from "node:fs";
-import { creditsMarkdown } from "./credits-text";
+import { creditsMarkdown } from "../../src/library/credits-text";
 import { libraryPaths, readTemplates } from "./lib";
 
 const paths = libraryPaths();

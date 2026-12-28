@@ -1,10 +1,15 @@
 import type { Template } from "@/engine";
 
-/** Lower case, no accents, no punctuation, single spaces. Keeps every script. */
+/**
+ * Lower case, no accents, no punctuation, single spaces. Keeps every script.
+ * Arabic letters that people type interchangeably become one: ة and ه, ى and ي.
+ */
 export function normalizeText(text: string): string {
   return text
     .normalize("NFKD")
-    .replace(/\p{M}+/gu, "")
+    .replace(/[\p{M}ـ]+/gu, "")
+    .replace(/ة/g, "ه")
+    .replace(/ى/g, "ي")
     .toLowerCase()
     .replace(/['’]/g, "")
     .replace(/[^\p{L}\p{N}]+/gu, " ")
@@ -18,10 +23,12 @@ export interface SearchEntry {
 }
 
 export function buildSearchIndex(templates: Template[]): SearchEntry[] {
-  return templates.map((template) => ({
-    template,
-    haystack: ` ${normalizeText([template.name, ...template.tags].join(" "))}`,
-  }));
+  return templates.map((template) => {
+    const words = normalizeText([template.name, ...template.tags].join(" "));
+    // "القصري" should also be found as "قصري", without its "the".
+    const bare = words.split(" ").flatMap((word) => (/^ال.{3,}/.test(word) ? [word.slice(2)] : []));
+    return { template, haystack: ` ${[words, ...bare].join(" ")}` };
+  });
 }
 
 /**

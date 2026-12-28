@@ -26,7 +26,15 @@ describe("template search", () => {
   });
 
   it("keeps letters from other scripts", () => {
-    expect(normalizeText("قِطّة نائمة!")).toBe("قطة نايمة");
+    expect(normalizeText("قِطّة نائمة!")).toBe("قطه نايمه");
     expect(matchesQuery(entry("قطة نائمة", []), "نائمة")).toBe(true);
+  });
+
+  it("finds Arabic words however they are typed", () => {
+    const actor = entry("عبد الفتاح القصري", ["إسماعيل ياسين", "سينما"]);
+    for (const query of ["القصرى", "قصري", "اسماعيل", "إسمـاعيل", "ياسين القصري", "فتاح"]) {
+      expect(matchesQuery(actor, query), query).toBe(true);
+    }
+    expect(matchesQuery(actor, "صري")).toBe(false);
   });
 });

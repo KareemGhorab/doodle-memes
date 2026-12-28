@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import type { Template } from "../../src/engine/types";
+import type { Template } from "@/engine/types";
 import { collectionOf, creditsMarkdown } from "./credits-text";
-import { defaultBoxes } from "./lib";
+import { defaultBoxes } from "./rules";
 
 const entry = (overrides: Partial<Template>): Template => ({
   slug: "a",
@@ -24,6 +24,12 @@ describe("credits", () => {
     expect(collectionOf(entry({ source: "https://notartic.edu/x" }))).toBe("notartic.edu");
     expect(collectionOf(entry({ kind: "doodle", license: "MIT", source: "" }))).toBe("Doodle Memes originals");
     expect(collectionOf(entry({ kind: "custom", license: "owner-supplied", source: "" }))).toBe("Added by the site owner");
+  });
+
+  it("doesn't call the owner's uploads free to reuse", () => {
+    const upload = entry({ kind: "custom", license: "owner-supplied", source: "", credit: "" });
+    expect(creditsMarkdown([entry({})])).not.toContain("exception");
+    expect(creditsMarkdown([entry({}), upload])).toContain("The exception is anything marked");
   });
 
   it("lists every template with a link and licence, and escapes titles", () => {

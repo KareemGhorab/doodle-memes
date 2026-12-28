@@ -1,4 +1,4 @@
-import type { Template, TemplateLicense } from "../../src/engine/types";
+import type { Template, TemplateLicense } from "@/engine/types";
 
 const LICENSE_LINKS: Record<TemplateLicense, string> = {
   "CC0-1.0": "[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)",
@@ -51,6 +51,9 @@ export function creditsMarkdown(templates: Template[]): string {
     "<!-- Written by `pnpm templates:credits`. Change src/data/templates.json, not this file. -->",
     "",
     "The pictures below are free to reuse. Thank you to the museums, libraries and agencies that share them.",
+    ...(templates.some(({ license }) => license === "owner-supplied")
+      ? ["The exception is anything marked \"Supplied by the site owner\": ask before you reuse those."]
+      : []),
     "They don't endorse this project or anything people make with it. The template names are our own jokes, not the original titles.",
     "",
     "| Collection | Templates |",

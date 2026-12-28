@@ -159,6 +159,8 @@ export type TemplateLicense = "CC0-1.0" | "PDM-1.0" | "MIT" | "owner-supplied";
 export interface Template {
   slug: string;
   name: string;
+  /** File type when it isn't WebP. Safari can't write WebP, so uploads from there are JPEGs. */
+  ext?: "jpg";
   /** Pixel size of /templates/<slug>.webp. Thumb is /templates/thumbs/<slug>.webp. */
   width: number;
   height: number;

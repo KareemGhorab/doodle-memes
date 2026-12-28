@@ -7,25 +7,21 @@ import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
 import type { Template, TemplateBox, TemplateLicense } from "../../src/engine/types";
-
-export const LIMITS = {
-  /** Longest side of a template, in pixels. Smaller originals keep their size. */
-  longEdge: 1200,
-  thumbEdge: 240,
-  /** Quality goes down in steps until the file fits. */
-  fileBytes: 180 * 1024,
-  maxTemplates: 500,
-  maxTotalBytes: 80 * 1024 * 1024,
-  /** Refuses to decode anything larger, so a hostile file can't eat all memory. */
-  inputPixels: 120_000_000,
-  smallestEdge: 200,
-} as const;
+import {
+  LIMITS,
+  defaultBoxes,
+  formatBytes,
+  nameFromFile,
+  slugify,
+  templateFile,
+  templateProblems,
+  templatesJson,
+  uniqueSlug,
+} from "../../src/library/rules";
 
 const QUALITY_STEPS = [78, 72, 66, 60, 54, 48, 42];
 const THUMB_QUALITY = 72;
 
-export const LICENSES: readonly TemplateLicense[] = ["CC0-1.0", "PDM-1.0", "MIT", "owner-supplied"];
-export const KINDS: readonly Template["kind"][] = ["doodle", "art", "photo", "custom"];
 export const IMAGE_EXTENSIONS: readonly string[] = [".jpg", ".jpeg", ".png", ".webp", ".avif", ".gif", ".svg"];
 
 /* ---------- where things live ---------- */
@@ -62,110 +58,8 @@ export function readTemplates(paths: LibraryPaths): Template[] {
 export function writeTemplates(paths: LibraryPaths, templates: Template[]): void {
   fs.mkdirSync(path.dirname(paths.data), { recursive: true });
   const temp = `${paths.data}.${process.pid}.tmp`;
-  fs.writeFileSync(temp, `${JSON.stringify(templates, null, 2)}\n`);
+  fs.writeFileSync(temp, templatesJson(templates));
   fs.renameSync(temp, paths.data);
-}
-
-/* ---------- names ---------- */
-
-export function slugify(text: string): string {
-  return text
-    .normalize("NFKD")
-    .replace(/\p{M}+/gu, "")
-    .replace(/['’]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(0, 60)
-    .replace(/-+$/, "");
-}
-
-/** Names with no Latin letters or digits still need a file name. */
-export function uniqueSlug(text: string, taken: ReadonlySet<string>): string {
-  const base = slugify(text) || "template";
-  if (!taken.has(base)) return base;
-  let n = 2;
-  while (taken.has(`${base}-${n}`)) n += 1;
-  return `${base}-${n}`;
-}
-
-/** "grumpy-otter.jpg" becomes "Grumpy otter". */
-export function nameFromFile(file: string): string {
-  const stem = path.basename(file, path.extname(file));
-  const words = stem.normalize("NFC").replace(/[-_\s]+/g, " ").trim();
-  if (!words) return "Untitled template";
-  return words.charAt(0).toUpperCase() + words.slice(1);
-}
-
-/* ---------- text boxes ---------- */
-
-/** One box along the top and one along the bottom, clear of the edges. */
-export function defaultBoxes(): TemplateBox[] {
-  return [
-    { x: 0.03, y: 0.02, w: 0.94, h: 0.2 },
-    { x: 0.03, y: 0.78, w: 0.94, h: 0.2 },
-  ];
-}
-
-const EDGE_SLACK = 1e-6;
-
-function boxProblems(boxes: unknown): string[] {
-  if (!Array.isArray(boxes)) return ["boxes should be a list"];
-  if (boxes.length === 0) return ["needs at least one text box"];
-  const problems: string[] = [];
-  boxes.forEach((box: Partial<TemplateBox> | null, index) => {
-    const label = `text box ${index + 1}`;
-    const sides = [box?.x, box?.y, box?.w, box?.h];
-    if (!sides.every((side) => typeof side === "number" && Number.isFinite(side))) {
-      problems.push(`${label} needs numbers for x, y, w and h`);
-      return;
-    }
-    const [x, y, w, h] = sides as number[];
-    if (w <= 0 || h <= 0) problems.push(`${label} has no size`);
-    if (x < 0 || y < 0 || x + w > 1 + EDGE_SLACK || y + h > 1 + EDGE_SLACK) {
-      problems.push(`${label} goes outside the picture (values are fractions from 0 to 1)`);
-    }
-    if (box?.rotation !== undefined && !Number.isFinite(box.rotation)) {
-      problems.push(`${label} has a rotation that isn't a number`);
-    }
-  });
-  return problems;
-}
-
-/* ---------- validation ---------- */
-
-function isWebAddress(value: unknown): boolean {
-  if (typeof value !== "string") return false;
-  try {
-    return ["https:", "http:"].includes(new URL(value).protocol);
-  } catch {
-    return false;
-  }
-}
-
-/** Problems with one entry on its own, without looking at any files. */
-export function templateProblems(template: Template): string[] {
-  const problems: string[] = [];
-  if (typeof template.slug !== "string" || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(template.slug)) {
-    problems.push("slug should be lowercase letters, digits and single dashes");
-  }
-  if (typeof template.name !== "string" || !template.name.trim()) problems.push("has no name");
-  if (!Array.isArray(template.tags) || !template.tags.every((tag) => typeof tag === "string" && tag.trim())) {
-    problems.push("tags should be a list of words");
-  }
-  if (!KINDS.includes(template.kind)) problems.push(`kind "${template.kind}" isn't one of ${KINDS.join(", ")}`);
-  if (!LICENSES.includes(template.license)) {
-    problems.push(`licence "${template.license}" isn't allowed (use ${LICENSES.join(", ")})`);
-  }
-  const ownWork = template.kind === "custom" || template.license === "MIT";
-  if (!ownWork && !isWebAddress(template.source)) problems.push("needs the web page it came from in source");
-  else if (template.source && !isWebAddress(template.source)) problems.push("source isn't a web address");
-  if (template.kind !== "custom" && !template.credit?.trim()) problems.push("has no credit");
-  if (![template.width, template.height].every((side) => Number.isInteger(side) && side > 0)) {
-    problems.push("width and height should be whole numbers above 0");
-  }
-  problems.push(...boxProblems(template.boxes));
-  return problems;
 }
 
 export interface FileFacts {
@@ -174,7 +68,7 @@ export interface FileFacts {
   bytes: number;
 }
 
-/** What is on disk: file name without ".webp" to its size. */
+/** What is on disk: file name to its size. */
 export interface LibraryFiles {
   images: ReadonlyMap<string, FileFacts>;
   thumbs: ReadonlyMap<string, FileFacts>;
@@ -186,6 +80,7 @@ export interface LibraryFiles {
 export function libraryProblems(templates: Template[], files: LibraryFiles): string[] {
   const problems: string[] = [];
   const seen = new Set<string>();
+  const expected = new Set(templates.map(templateFile));
 
   for (const template of templates) {
     const label = template.slug || template.name || "(entry without a slug)";
@@ -193,23 +88,22 @@ export function libraryProblems(templates: Template[], files: LibraryFiles): str
     if (seen.has(template.slug)) problems.push(`${label}: slug is used more than once.`);
     seen.add(template.slug);
 
-    const image = files.images.get(template.slug);
-    if (!image) problems.push(`${label}: public/templates/${template.slug}.webp is missing.`);
+    const file = templateFile(template);
+    const image = files.images.get(file);
+    if (!image) problems.push(`${label}: public/templates/${file} is missing.`);
     else if (image.width !== template.width || image.height !== template.height) {
       problems.push(
         `${label}: templates.json says ${template.width} x ${template.height} but the file is ${image.width} x ${image.height}.`,
       );
     }
-    if (!files.thumbs.has(template.slug)) {
-      problems.push(`${label}: public/templates/thumbs/${template.slug}.webp is missing.`);
-    }
+    if (!files.thumbs.has(file)) problems.push(`${label}: public/templates/thumbs/${file} is missing.`);
   }
 
-  for (const slug of files.images.keys()) {
-    if (!seen.has(slug)) problems.push(`public/templates/${slug}.webp isn't in templates.json.`);
+  for (const file of files.images.keys()) {
+    if (!expected.has(file)) problems.push(`public/templates/${file} isn't in templates.json.`);
   }
-  for (const slug of files.thumbs.keys()) {
-    if (!seen.has(slug)) problems.push(`public/templates/thumbs/${slug}.webp isn't in templates.json.`);
+  for (const file of files.thumbs.keys()) {
+    if (!expected.has(file)) problems.push(`public/templates/thumbs/${file} isn't in templates.json.`);
   }
   for (const stray of files.strays) problems.push(`${stray} doesn't belong in public/templates.`);
 
@@ -229,11 +123,6 @@ export function totalBytes(files: LibraryFiles): number {
   return total;
 }
 
-export function formatBytes(bytes: number): string {
-  if (bytes < 1024 * 1024) return `${Math.round(bytes / 1024)} KB`;
-  return `${(bytes / 1024 / 1024).toFixed(1)} MB`;
-}
-
 async function scanFolder(folder: string, root: string, strays: string[]): Promise<Map<string, FileFacts>> {
   const found = new Map<string, FileFacts>();
   if (!fs.existsSync(folder)) return found;
@@ -244,14 +133,14 @@ async function scanFolder(folder: string, root: string, strays: string[]): Promi
       continue;
     }
     if (entry.name === ".gitkeep" || entry.name === ".DS_Store") continue;
-    if (path.extname(entry.name) !== ".webp") {
+    if (![".webp", ".jpg"].includes(path.extname(entry.name))) {
       strays.push(path.relative(root, file));
       continue;
     }
     const { width = 0, height = 0 } = await sharp(file, { limitInputPixels: LIMITS.inputPixels })
       .metadata()
       .catch(() => ({ width: 0, height: 0 }));
-    found.set(path.basename(entry.name, ".webp"), { width, height, bytes: fs.statSync(file).size });
+    found.set(entry.name, { width, height, bytes: fs.statSync(file).size });
   }
   return found;
 }
@@ -356,7 +245,7 @@ export async function importImage(
   if (!options.replace) {
     const twin = templates.find((entry) => {
       if (entry.slug !== wanted && !new RegExp(`^${wanted}-\\d+$`).test(entry.slug)) return false;
-      const existing = path.join(paths.images, `${entry.slug}.webp`);
+      const existing = path.join(paths.images, templateFile(entry));
       return fs.existsSync(existing) && fs.readFileSync(existing).equals(encoded.image);
     });
     if (twin) return { status: "unchanged", template: twin, bytes, quality: encoded.quality };
@@ -379,8 +268,8 @@ export async function importImage(
   if (problems.length) throw new Error(problems.join("; "));
 
   fs.mkdirSync(paths.thumbs, { recursive: true });
-  fs.writeFileSync(path.join(paths.images, `${slug}.webp`), encoded.image);
-  fs.writeFileSync(path.join(paths.thumbs, `${slug}.webp`), encoded.thumb);
+  fs.writeFileSync(path.join(paths.images, templateFile(template)), encoded.image);
+  fs.writeFileSync(path.join(paths.thumbs, templateFile(template)), encoded.thumb);
 
   const index = templates.findIndex((entry) => entry.slug === slug);
   if (index >= 0) templates[index] = template;

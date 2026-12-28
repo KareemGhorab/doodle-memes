@@ -8,7 +8,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { TemplateBox } from "../../src/engine/types";
-import { formatBytes, importImage, libraryPaths, readTemplates, writeTemplates } from "./lib";
+import { formatBytes } from "../../src/library/rules";
+import { importImage, libraryPaths, readTemplates, writeTemplates } from "./lib";
 
 interface Drawing {
   slug: string;

@@ -10,6 +10,10 @@ export const metadata: Metadata = {
   title: "Doodle Memes: make a meme, copy it, done",
   description:
     "A free meme maker with a hand-drawn look. Pick a template or use your own picture, add text, then copy or download. No account needed.",
+  // A private-ish tool: people with the link can use it, search engines skip it.
+  // vercel.json sends the same rule as a header, which also covers the pictures.
+  // Don't add a robots.txt that blocks crawling: crawlers must be able to read this.
+  robots: { index: false, follow: false, noimageindex: true },
 };
 
 export const viewport: Viewport = {
