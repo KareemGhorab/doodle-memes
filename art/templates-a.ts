@@ -1,12 +1,12 @@
 import { blob, drop, heart } from "./lib/cast";
 import { C, ellipse, poly, rect, rotate, spline, type P } from "./lib/hand";
-import { arrow, bubble, burst, cloud, flame, glyph, ground, moon, parcel, sheet, star, whoosh, zzz } from "./lib/props";
+import { arrow, bubble, burst, cloud, glyph, ground, moon, parcel, star, whoosh, zzz } from "./lib/props";
 import { INK, TAG, type Scene } from "./scenes";
 
 export const setA: Scene[] = [
   {
     slug: "this-parcel-please",
-    name: "This Parcel, Please",
+    name: "This parcel, please",
     w: 1200,
     h: 850,
     tags: ["choice", "favourite", "two options", "prefer", "reject", "parcel"],
@@ -35,7 +35,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "kite-day",
-    name: "Kite Day: Plan and Result",
+    name: "Kite day: plan and result",
     w: 1200,
     h: 860,
     tags: ["plan", "reality", "expectation", "fail", "before after", "kite"],
@@ -88,7 +88,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "down-the-stairs",
-    name: "Down the Stairs",
+    name: "Down the stairs",
     w: 1200,
     h: 1200,
     tags: ["steps", "getting worse", "four stages", "decline", "mood", "stairs"],
@@ -127,7 +127,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "one-big-slice",
-    name: "One Big Slice",
+    name: "One big slice",
     w: 1200,
     h: 900,
     tags: ["pie chart", "chart", "percent", "mostly", "statistics", "honest"],
@@ -148,7 +148,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "off-the-page",
-    name: "Off the Page",
+    name: "Off the page",
     w: 1200,
     h: 900,
     tags: ["line chart", "graph", "growth", "increase", "prices", "stress"],
@@ -176,7 +176,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "squeezed-in-the-middle",
-    name: "Squeezed in the Middle",
+    name: "Squeezed in the middle",
     w: 1200,
     h: 800,
     tags: ["overlap", "circles", "venn", "in common", "both", "comparison"],
@@ -206,7 +206,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "nine-moods",
-    name: "Nine Moods",
+    name: "Nine moods",
     w: 1200,
     h: 1200,
     tags: ["grid", "mood", "which one are you", "today", "feelings", "3x3"],
@@ -239,7 +239,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "sleepy-list",
-    name: "The Sleepy List",
+    name: "The sleepy list",
     w: 900,
     h: 1200,
     tags: ["to-do", "list", "tasks", "procrastination", "tired", "plans"],
@@ -276,7 +276,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "laundry-lecture",
-    name: "The Laundry Lecture",
+    name: "The laundry lecture",
     w: 1200,
     h: 820,
     tags: ["talk", "lesson", "explain", "presentation", "opinion", "board"],
@@ -308,7 +308,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "loud-and-calm",
-    name: "Loud and Calm",
+    name: "Loud and calm",
     w: 1200,
     h: 900,
     tags: ["argument", "shouting", "reply", "unbothered", "debate", "two sides"],
@@ -352,47 +352,8 @@ export const setA: Scene[] = [
     },
   },
   {
-    slug: "paperwork-picnic",
-    name: "Paperwork Picnic",
-    w: 1200,
-    h: 900,
-    tags: ["fire", "deadline", "ignore", "calm", "burnout", "work"],
-    boxes: [
-      [60, 36, 1080, 150],
-      [60, 772, 1080, 110],
-    ],
-    draw(a) {
-      a.bg(C.night);
-      a.hatch(rect(0, 0, 1200, 900, 0), { angle: -20, gap: 34, w: 7, color: C.white, opacity: 0.05 });
-      for (let i = 0; i < 22; i++) {
-        const [x, y] = [a.rand(30, 1170), a.rand(24, 420)];
-        a.paint(star(x, y, a.rand(5, 10), 0.4, 4), C.butter, { wob: 0.1, opacity: 0.85 });
-      }
-      a.crayon(spline([[0, 742], [300, 716], [700, 730], [1200, 706], [1230, 930], [-30, 930]], true), "#3d4257", { slip: 0, dark: true });
-      a.patch(770, 736, 330, 54, C.butter);
-      // Burning paperwork.
-      const papers: [number, number, number][] = [[610, 600, -16], [760, 628, 12], [850, 604, -7], [680, 640, 6], [905, 640, 22]];
-      for (const [x, y, r] of papers) sheet(a, x, y, 130, 104, { rot: r, lines: 3, fold: 0 });
-      flame(a, 680, 632, 230);
-      flame(a, 890, 640, 250);
-      flame(a, 785, 650, 330);
-      for (const [x, y, r] of [[700, 652, -9], [820, 662, 8]] as const) sheet(a, x, y, 130, 90, { rot: r, lines: 3, fold: 0 });
-      for (const [x, y, r] of [[1010, 330, 24], [600, 300, -30]] as const) {
-        sheet(a, x, y, 60, 70, { rot: r, lines: 2, fold: 0 });
-      }
-      for (const [x, y] of [[960, 280], [700, 250], [850, 236], [640, 400], [1040, 470]]) a.paint(ellipse(x, y, 6), C.red);
-      // Marshmallow time.
-      a.shape(rect(196, 670, 220, 84, 18), { fill: C.kraft });
-      a.shape(ellipse(414, 712, 22, 42), { fill: C.paper });
-      a.ink(ellipse(414, 712, 9, 20), { closed: true, w: 5 });
-      blob(a, "dollop", { x: 300, y: 678, h: 330, legs: "sit", turn: 0.4, face: { eyes: "happy", mouth: "smile" }, right: { to: [500, 560], bend: 20 }, left: { to: [150, 600], bend: -26 } });
-      a.line([478, 580], [700, 448], { w: 8, color: C.kraft });
-      a.shape(rotate(rect(684, 410, 56, 48, 14), -30, [712, 434]), { fill: C.white, w: 7 });
-    },
-  },
-  {
     slug: "dish-tower",
-    name: "The Dish Tower",
+    name: "The dish tower",
     w: 900,
     h: 1200,
     tags: ["huge task", "overwhelmed", "chores", "too much", "tiny", "monday"],
@@ -448,7 +409,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "do-not-open",
-    name: "Do Not Open",
+    name: "Do not open",
     w: 900,
     h: 1200,
     tags: ["door", "hide", "secret", "avoid", "problems", "behind"],
@@ -483,7 +444,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "tiny-champion",
-    name: "Tiny Champion",
+    name: "Tiny champion",
     w: 1200,
     h: 900,
     tags: ["podium", "ranking", "winner", "top three", "first place", "competition"],
@@ -523,7 +484,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "three-am-fridge",
-    name: "3 A.M. Fridge",
+    name: "3 a.m. fridge",
     w: 1200,
     h: 900,
     tags: ["night", "3 am", "tired", "snack", "cannot sleep", "thinking"],
@@ -581,7 +542,7 @@ export const setA: Scene[] = [
   },
   {
     slug: "who-is-behind-the-curtain",
-    name: "Suspicious Curtain",
+    name: "Suspicious curtain",
     w: 1200,
     h: 900,
     tags: ["suspicious", "peeking", "hiding", "watching", "curtain", "nosy"],

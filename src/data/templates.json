@@ -1,7 +1,7 @@
 [
   {
     "slug": "this-parcel-please",
-    "name": "This Parcel, Please",
+    "name": "This parcel, please",
     "width": 1200,
     "height": 850,
     "tags": [
@@ -45,25 +45,87 @@
     "credit": "Doodle Memes"
   },
   {
-    "slug": "kite-day",
-    "name": "Kite Day: Plan and Result",
-    "width": 1200,
-    "height": 860,
+    "slug": "horse-laughing-at-its-own-joke",
+    "name": "Horse laughing at its own joke",
+    "width": 800,
+    "height": 1200,
     "tags": [
-      "plan",
-      "reality",
-      "expectation",
-      "fail",
-      "before after",
-      "kite"
+      "laughing",
+      "joke",
+      "teeth",
+      "funny",
+      "horse"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.17
+      },
+      {
+        "x": 0.03,
+        "y": 0.83,
+        "w": 0.94,
+        "h": 0.15
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Horse_baring_its_teeth_(Unsplash).jpg",
+    "credit": "Mikael Kristenson, Horse baring its teeth, 2015, Unsplash, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-regretting-the-hat",
+    "name": "Man regretting the hat",
+    "width": 843,
+    "height": 1041,
+    "tags": [
+      "suspicious",
+      "regret",
+      "grumpy",
+      "hat",
+      "man"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/93900",
+    "credit": "Jean Honoré Fragonard, Portrait of a Man in Costume, c. 1767–68, Art Institute of Chicago"
+  },
+  {
+    "slug": "loud-and-calm",
+    "name": "Loud and calm",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "argument",
+      "shouting",
+      "reply",
+      "unbothered",
+      "debate",
+      "two sides"
     ],
     "kind": "doodle",
     "boxes": [
       {
-        "x": 0.0333,
-        "y": 0.0279,
-        "w": 0.45,
-        "h": 0.1512,
+        "x": 0.0867,
+        "y": 0.0867,
+        "w": 0.3633,
+        "h": 0.2178,
         "style": {
           "color": "#333333",
           "effect": "none",
@@ -72,10 +134,10 @@
         }
       },
       {
-        "x": 0.5167,
-        "y": 0.0279,
-        "w": 0.45,
-        "h": 0.1512,
+        "x": 0.6208,
+        "y": 0.1333,
+        "w": 0.3083,
+        "h": 0.1667,
         "style": {
           "color": "#333333",
           "effect": "none",
@@ -89,8 +151,70 @@
     "credit": "Doodle Memes"
   },
   {
+    "slug": "penguin-side-eye",
+    "name": "Penguin side-eye",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "side eye",
+      "judging",
+      "suspicious",
+      "staring",
+      "penguin"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.12
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_manchot_Ad%C3%A9lie.jpg",
+    "credit": "Matthieu Weber, Head of an Adélie penguin, 2005, via Wikimedia Commons"
+  },
+  {
+    "slug": "woman-done-with-the-meeting",
+    "name": "Woman done with the meeting",
+    "width": 843,
+    "height": 1035,
+    "tags": [
+      "deadpan",
+      "unimpressed",
+      "hat",
+      "bored",
+      "meeting"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.12
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/27281",
+    "credit": "Amedeo Modigliani, Madam Pompadour, 1915, Art Institute of Chicago"
+  },
+  {
     "slug": "down-the-stairs",
-    "name": "Down the Stairs",
+    "name": "Down the stairs",
     "width": 1200,
     "height": 1200,
     "tags": [
@@ -157,97 +281,133 @@
     "credit": "Doodle Memes"
   },
   {
-    "slug": "one-big-slice",
-    "name": "One Big Slice",
-    "width": 1200,
-    "height": 900,
+    "slug": "goose-with-a-complaint",
+    "name": "Goose with a complaint",
+    "width": 1024,
+    "height": 1024,
     "tags": [
-      "pie chart",
-      "chart",
-      "percent",
-      "mostly",
-      "statistics",
-      "honest"
+      "shouting",
+      "complaint",
+      "angry",
+      "manager",
+      "goose",
+      "bird"
     ],
-    "kind": "doodle",
+    "kind": "photo",
     "boxes": [
       {
-        "x": 0.15,
-        "y": 0.5667,
-        "w": 0.4333,
-        "h": 0.2444,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.94,
+        "h": 0.17
       },
       {
-        "x": 0.7083,
-        "y": 0.0556,
-        "w": 0.2667,
-        "h": 0.2111,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.68,
+        "w": 0.6,
+        "h": 0.28
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "PDM-1.0",
+    "source": "https://www.flickr.com/photos/52133016@N08/52576146006",
+    "credit": "Nēnē adult in the rain, U.S. Fish and Wildlife Service, Pacific Region, via Flickr"
   },
   {
-    "slug": "off-the-page",
-    "name": "Off the Page",
-    "width": 1200,
-    "height": 900,
+    "slug": "man-who-has-seen-the-inbox",
+    "name": "Man who has seen the inbox",
+    "width": 843,
+    "height": 1074,
     "tags": [
-      "line chart",
-      "graph",
-      "growth",
-      "increase",
-      "prices",
-      "stress"
+      "serious",
+      "tired",
+      "stare",
+      "beard",
+      "email"
     ],
-    "kind": "doodle",
+    "kind": "art",
     "boxes": [
       {
-        "x": 0.1417,
-        "y": 0.1889,
-        "w": 0.4333,
-        "h": 0.1889,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.32,
+        "h": 0.22
       },
       {
-        "x": 0.1417,
-        "y": 0.8889,
-        "w": 0.6,
-        "h": 0.0933,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 36
-        }
+        "x": 0.03,
+        "y": 0.77,
+        "w": 0.94,
+        "h": 0.21
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/80607",
+    "credit": "Vincent van Gogh, Self-Portrait, 1887, Art Institute of Chicago"
+  },
+  {
+    "slug": "owl-laughing-behind-a-post",
+    "name": "Owl laughing behind a post",
+    "width": 853,
+    "height": 663,
+    "tags": [
+      "laughing",
+      "hiding",
+      "giggle",
+      "secret",
+      "owl"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.78,
+        "w": 0.94,
+        "h": 0.19
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Snowy_Owl_(25263758807).jpg",
+    "credit": "Snowy owl, 2018, U.S. Fish and Wildlife Service, via Wikimedia Commons"
+  },
+  {
+    "slug": "losing-to-the-weather",
+    "name": "Losing to the weather",
+    "width": 725,
+    "height": 799,
+    "tags": [
+      "wind",
+      "hat",
+      "umbrella",
+      "struggle",
+      "weather"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.02,
+        "w": 0.62,
+        "h": 0.11
+      },
+      {
+        "x": 0.03,
+        "y": 0.85,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/90051",
+    "credit": "George Cruikshank, A Tailor in a High Wind, published March 31, 1819, Art Institute of Chicago"
   },
   {
     "slug": "squeezed-in-the-middle",
-    "name": "Squeezed in the Middle",
+    "name": "Squeezed in the middle",
     "width": 1200,
     "height": 800,
     "tags": [
@@ -303,8 +463,4648 @@
     "credit": "Doodle Memes"
   },
   {
+    "slug": "kitten-board-meeting",
+    "name": "Kitten board meeting",
+    "width": 1165,
+    "height": 887,
+    "tags": [
+      "meeting",
+      "work",
+      "team",
+      "waiting",
+      "dinner",
+      "kitten",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.04,
+        "w": 0.94,
+        "h": 0.24
+      },
+      {
+        "x": 0.12,
+        "y": 0.66,
+        "w": 0.78,
+        "h": 0.17,
+        "style": {
+          "color": "#333333",
+          "effect": "none"
+        }
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_hungry_bunch_LCCN2013648273.jpg",
+    "credit": "Harry Whittier Frees, A hungry bunch, 1914, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "two-men-who-both-said-sorry-last",
+    "name": "Two men who both said sorry last",
+    "width": 1200,
+    "height": 906,
+    "tags": [
+      "argument",
+      "arms crossed",
+      "stubborn",
+      "proud",
+      "standoff"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.1,
+        "y": 0.52,
+        "w": 0.32,
+        "h": 0.2
+      },
+      {
+        "x": 0.58,
+        "y": 0.52,
+        "w": 0.34,
+        "h": 0.2
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/23565",
+    "credit": "Honoré-Victorin Daumier, Achilles and Agamemnon. Achilles: “- And what do I care about your Troy!,” plate one from Physionomies Tragiques, 1851, Art Institute of Chicago"
+  },
+  {
+    "slug": "three-am-fridge",
+    "name": "3 a.m. fridge",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "night",
+      "3 am",
+      "tired",
+      "snack",
+      "cannot sleep",
+      "thinking"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.0444,
+        "w": 0.5333,
+        "h": 0.2111
+      },
+      {
+        "x": 0.03,
+        "y": 0.8733,
+        "w": 0.75,
+        "h": 0.1111
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "llama-who-knows-what-you-did",
+    "name": "Llama who knows what you did",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "creepy",
+      "grin",
+      "teeth",
+      "evil",
+      "red eyes",
+      "llama"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Smiling_lama_with_red-eye_effect.jpg",
+    "credit": "Alan Rockefeller, Smiling llama with red-eye effect, 2007, via Wikimedia Commons"
+  },
+  {
+    "slug": "monday-seen-from-sunday",
+    "name": "Monday, seen from Sunday",
+    "width": 843,
+    "height": 578,
+    "tags": [
+      "wave",
+      "storm",
+      "sea",
+      "monday",
+      "overwhelmed"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.48,
+        "y": 0.05,
+        "w": 0.5,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/24645",
+    "credit": "Katsushika Hokusai, Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)\", 1830/33, Art Institute of Chicago"
+  },
+  {
+    "slug": "snack-decision",
+    "name": "The snack decision",
+    "width": 960,
+    "height": 1200,
+    "tags": [
+      "vending machine",
+      "options",
+      "pick one",
+      "choices",
+      "none of these",
+      "shop"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.1,
+        "y": 0.0633,
+        "w": 0.4896,
+        "h": 0.0867,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.1021,
+        "y": 0.3117,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.3438,
+        "y": 0.3117,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.1021,
+        "y": 0.4983,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.3438,
+        "y": 0.4983,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.1021,
+        "y": 0.685,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      },
+      {
+        "x": 0.3438,
+        "y": 0.685,
+        "w": 0.2271,
+        "h": 0.0517,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 24
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "dalmatian-losing-it",
+    "name": "Dalmatian losing it",
+    "width": 881,
+    "height": 1200,
+    "tags": [
+      "laughing",
+      "shocked",
+      "loud",
+      "excited",
+      "dog",
+      "close up"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.12
+      },
+      {
+        "x": 0.03,
+        "y": 0.85,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yawning_Dalmatian.jpg",
+    "credit": "Krugglesuvu, Yawning Dalmatian, 2016, via Wikimedia Commons"
+  },
+  {
+    "slug": "cat-with-no-further-questions",
+    "name": "Cat with no further questions",
+    "width": 843,
+    "height": 679,
+    "tags": [
+      "cat",
+      "unimpressed",
+      "lazy",
+      "staring",
+      "summer"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.38,
+        "y": 0.03,
+        "w": 0.6,
+        "h": 0.17
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.62,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/51724",
+    "credit": "Théophile-Alexandre Pierre Steinlen, Summer: Cat on a Balustrade, 1909, Art Institute of Chicago"
+  },
+  {
+    "slug": "one-big-slice",
+    "name": "One big slice",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "pie chart",
+      "chart",
+      "percent",
+      "mostly",
+      "statistics",
+      "honest"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.15,
+        "y": 0.5667,
+        "w": 0.4333,
+        "h": 0.2444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.7083,
+        "y": 0.0556,
+        "w": 0.2667,
+        "h": 0.2111,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "sloth-with-all-day-free",
+    "name": "Sloth with all day free",
+    "width": 900,
+    "height": 1200,
+    "tags": [
+      "relaxed",
+      "lazy",
+      "slow",
+      "smiling",
+      "sloth",
+      "weekend"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bradypus.jpg",
+    "credit": "Stefan Laube, Three-toed sloth, 2003, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-versus-one-tiny-fly",
+    "name": "Man versus one tiny fly",
+    "width": 843,
+    "height": 662,
+    "tags": [
+      "focus",
+      "fly",
+      "concentrating",
+      "patience",
+      "clown"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.28,
+        "h": 0.36
+      },
+      {
+        "x": 0.71,
+        "y": 0.04,
+        "w": 0.27,
+        "h": 0.36
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/31819",
+    "credit": "Philippe Mercier, Pierrot Catching a Fly, 1740–50, Art Institute of Chicago"
+  },
+  {
+    "slug": "typing-bubbles",
+    "name": "Typing bubbles",
+    "width": 800,
+    "height": 1200,
+    "tags": [
+      "chat",
+      "text message",
+      "conversation",
+      "phone",
+      "reply",
+      "typing"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.285,
+        "y": 0.08,
+        "w": 0.5,
+        "h": 0.07,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left"
+        }
+      },
+      {
+        "x": 0.145,
+        "y": 0.21,
+        "w": 0.5,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.3625,
+        "y": 0.3667,
+        "w": 0.4875,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.145,
+        "y": 0.5233,
+        "w": 0.5,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.3625,
+        "y": 0.68,
+        "w": 0.4875,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "bear-hearing-the-gossip",
+    "name": "Bear hearing the gossip",
+    "width": 1024,
+    "height": 715,
+    "tags": [
+      "gossip",
+      "secret",
+      "whisper",
+      "annoyed",
+      "bear"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.46,
+        "y": 0.02,
+        "w": 0.52,
+        "h": 0.17
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://www.flickr.com/photos/93799642@N07/37288383792",
+    "credit": "Love Bites, Lake Clark National Park and Preserve, via Flickr"
+  },
+  {
+    "slug": "meeting-that-could-be-an-email",
+    "name": "Meeting that could be an email",
+    "width": 1200,
+    "height": 808,
+    "tags": [
+      "meeting",
+      "bored",
+      "sleeping",
+      "office",
+      "crowd"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.05,
+        "y": 0.76,
+        "w": 0.6,
+        "h": 0.21
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/43942",
+    "credit": "Honoré-Victorin Daumier, The Legislative belly. View of the ministerial benches in the Improstituted House of 1834, plate 18 from L’Association mensuelle, 1834, Art Institute of Chicago"
+  },
+  {
+    "slug": "tiny-champion",
+    "name": "Tiny champion",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "podium",
+      "ranking",
+      "winner",
+      "top three",
+      "first place",
+      "competition"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.3767,
+        "y": 0.5933,
+        "w": 0.2467,
+        "h": 0.34,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.105,
+        "y": 0.7178,
+        "w": 0.2433,
+        "h": 0.2178,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6517,
+        "y": 0.7733,
+        "w": 0.2417,
+        "h": 0.1622,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "crew-at-the-dumpster-fire",
+    "name": "Crew at the dumpster fire",
+    "width": 1200,
+    "height": 800,
+    "tags": [
+      "dumpster fire",
+      "disaster",
+      "help",
+      "emergency",
+      "fixing it",
+      "firefighter"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.83,
+        "w": 0.94,
+        "h": 0.15
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Student_fire_fighter_extinquishing_dumpster_fire.jpg",
+    "credit": "Levi Riendeau, Student firefighter putting out a dumpster fire, 2011, U.S. Air Force, via Wikimedia Commons"
+  },
+  {
+    "slug": "date-going-very-badly",
+    "name": "Date going very badly",
+    "width": 843,
+    "height": 1117,
+    "tags": [
+      "bored",
+      "date",
+      "restaurant",
+      "awkward",
+      "couple"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.76,
+        "w": 0.94,
+        "h": 0.22
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/15401",
+    "credit": "William James Glackens, At Mouquin's, 1905, Art Institute of Chicago"
+  },
+  {
+    "slug": "off-the-page",
+    "name": "Off the page",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "line chart",
+      "graph",
+      "growth",
+      "increase",
+      "prices",
+      "stress"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.1417,
+        "y": 0.1889,
+        "w": 0.4333,
+        "h": 0.1889,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.1417,
+        "y": 0.8889,
+        "w": 0.6,
+        "h": 0.0933,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 36
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "raccoon-staff-meeting",
+    "name": "Raccoon staff meeting",
+    "width": 900,
+    "height": 1200,
+    "tags": [
+      "trash",
+      "meeting",
+      "caught",
+      "snack",
+      "raccoon",
+      "friends"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.11
+      },
+      {
+        "x": 0.35,
+        "y": 0.52,
+        "w": 0.63,
+        "h": 0.2
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dumpster_raccoons.JPG",
+    "credit": "PookieFugglestein, Dumpster raccoons, 2007, via Wikimedia Commons"
+  },
+  {
+    "slug": "leaving-the-conversation",
+    "name": "Leaving the conversation",
+    "width": 809,
+    "height": 889,
+    "tags": [
+      "elephant",
+      "back",
+      "leaving",
+      "done",
+      "walking away"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.32,
+        "y": 0.24,
+        "w": 0.42,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/113249",
+    "credit": "John Leech, Back View of the Elephant at the Regent's Park Zoological, n.d., Art Institute of Chicago"
+  },
+  {
+    "slug": "watering-the-weed",
+    "name": "Watering the weed",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "priorities",
+      "neglect",
+      "ignored",
+      "attention",
+      "wrong one",
+      "garden"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.0517,
+        "y": 0.7356,
+        "w": 0.2183,
+        "h": 0.1444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.705,
+        "y": 0.7356,
+        "w": 0.2417,
+        "h": 0.1444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.3167,
+        "y": 0.0444,
+        "w": 0.3333,
+        "h": 0.1444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "cat-opera-act-one",
+    "name": "Cat opera, act one",
+    "width": 1200,
+    "height": 800,
+    "tags": [
+      "singing",
+      "dramatic",
+      "scream",
+      "yawn",
+      "cat",
+      "dark"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.19
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grey_cat_yawning_(Unsplash).jpg",
+    "credit": "Asique Alam, Grey cat yawning, 2016, Unsplash, via Wikimedia Commons"
+  },
+  {
+    "slug": "room-at-the-good-rate",
+    "name": "Room at the good rate",
+    "width": 843,
+    "height": 660,
+    "tags": [
+      "bedroom",
+      "empty",
+      "cheap",
+      "rent",
+      "chair"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/28560",
+    "credit": "Vincent van Gogh, The Bedroom, 1889, Art Institute of Chicago"
+  },
+  {
+    "slug": "wheel-of-excuses",
+    "name": "Wheel of excuses",
+    "width": 1200,
+    "height": 1200,
+    "tags": [
+      "wheel",
+      "spin",
+      "random",
+      "excuses",
+      "pick one",
+      "decide"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.375,
+        "y": 0.1958,
+        "w": 0.25,
+        "h": 0.1167,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6167,
+        "y": 0.3358,
+        "w": 0.25,
+        "h": 0.1167,
+        "rotation": -30,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6167,
+        "y": 0.615,
+        "w": 0.25,
+        "h": 0.1167,
+        "rotation": 30,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.375,
+        "y": 0.7542,
+        "w": 0.25,
+        "h": 0.1167,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.1333,
+        "y": 0.615,
+        "w": 0.25,
+        "h": 0.1167,
+        "rotation": -30,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.1333,
+        "y": 0.3358,
+        "w": 0.25,
+        "h": 0.1167,
+        "rotation": 30,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "tiny-owl-big-disapproval",
+    "name": "Tiny owl, big disapproval",
+    "width": 894,
+    "height": 1200,
+    "tags": [
+      "judging",
+      "disapproval",
+      "stern",
+      "unimpressed",
+      "owl"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.04,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.17
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Burrowing_Owl_(46370729474).jpg",
+    "credit": "Burrowing owl, 2018, Bureau of Land Management, Utah, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-at-the-butterfly-stage",
+    "name": "Man at the butterfly stage",
+    "width": 840,
+    "height": 1200,
+    "tags": [
+      "butterfly",
+      "proud",
+      "change",
+      "beard",
+      "caricature"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/15803",
+    "credit": "Claude Monet, Caricature of Jules Didier (“Butterfly Man”), c. 1858, Art Institute of Chicago"
+  },
+  {
+    "slug": "dish-tower",
+    "name": "The dish tower",
+    "width": 900,
+    "height": 1200,
+    "tags": [
+      "huge task",
+      "overwhelmed",
+      "chores",
+      "too much",
+      "tiny",
+      "monday"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.3911,
+        "y": 0.6717,
+        "w": 0.4444,
+        "h": 0.1667,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.0333,
+        "y": 0.5083,
+        "w": 0.2778,
+        "h": 0.1583,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "floor-i-will-tidy-tomorrow",
+    "name": "Floor I will tidy tomorrow",
+    "width": 843,
+    "height": 1103,
+    "tags": [
+      "mess",
+      "cleaning",
+      "armour",
+      "chaos",
+      "room"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.83,
+        "w": 0.94,
+        "h": 0.15
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/867",
+    "credit": "David Teniers the Younger, The Guardhouse, c. 1645, Art Institute of Chicago"
+  },
+  {
+    "slug": "calm-before-the-emails",
+    "name": "Calm before the emails",
+    "width": 843,
+    "height": 687,
+    "tags": [
+      "sea",
+      "storm",
+      "waves",
+      "calm",
+      "clouds"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/36848",
+    "credit": "Gustave Le Gray, The Great Wave, Sète, 1857, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-pointing-at-nothing",
+    "name": "Man pointing at nothing",
+    "width": 1138,
+    "height": 996,
+    "tags": [
+      "pointing",
+      "explaining",
+      "confused",
+      "sky",
+      "two men"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.36,
+        "w": 0.36,
+        "h": 0.28
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/3394",
+    "credit": "Honoré-Victorin Daumier, \"- Can you see the comet?... just there, at the tip of my finger ... don't lose sight of my finger tip!,\" plate 5 from La Comète De 1857, 1857, Art Institute of Chicago"
+  },
+  {
+    "slug": "couple-who-should-not-have-come",
+    "name": "Couple who should not have come",
+    "width": 843,
+    "height": 1176,
+    "tags": [
+      "couple",
+      "argument",
+      "shocked",
+      "awkward",
+      "walking"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.05,
+        "y": 0.33,
+        "w": 0.42,
+        "h": 0.14
+      },
+      {
+        "x": 0.54,
+        "y": 0.36,
+        "w": 0.42,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/4057",
+    "credit": "Albrecht Dürer, The Cook and his Wife, c. 1497, Art Institute of Chicago"
+  },
+  {
+    "slug": "kite-day",
+    "name": "Kite day: plan and result",
+    "width": 1200,
+    "height": 860,
+    "tags": [
+      "plan",
+      "reality",
+      "expectation",
+      "fail",
+      "before after",
+      "kite"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.0333,
+        "y": 0.0279,
+        "w": 0.45,
+        "h": 0.1512,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.5167,
+        "y": 0.0279,
+        "w": 0.45,
+        "h": 0.1512,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "coyote-with-a-strong-opinion",
+    "name": "Coyote with a strong opinion",
+    "width": 1200,
+    "height": 825,
+    "tags": [
+      "shouting",
+      "opinion",
+      "argument",
+      "heckling",
+      "coyote",
+      "winter"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.16
+      },
+      {
+        "x": 0.03,
+        "y": 0.76,
+        "w": 0.94,
+        "h": 0.21
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coyote_on_Seedskadee_NWR_(24448192713).jpg",
+    "credit": "Coyote on Seedskadee National Wildlife Refuge, 2015, U.S. Fish and Wildlife Service, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-with-one-opinion",
+    "name": "Man with one opinion",
+    "width": 700,
+    "height": 1200,
+    "tags": [
+      "shrug",
+      "opinion",
+      "standing",
+      "cloak",
+      "man"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.18,
+        "y": 0.32,
+        "w": 0.64,
+        "h": 0.18
+      },
+      {
+        "x": 0.03,
+        "y": 0.85,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/8969",
+    "credit": "Édouard Manet, Beggar with Oysters (Philosopher), 1865–67, Art Institute of Chicago"
+  },
+  {
+    "slug": "kitten-melted-over-a-ledge",
+    "name": "Kitten melted over a ledge",
+    "width": 1200,
+    "height": 1200,
+    "tags": [
+      "tired",
+      "exhausted",
+      "lazy",
+      "friday",
+      "kitten",
+      "cat"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.11
+      },
+      {
+        "x": 0.02,
+        "y": 0.8,
+        "w": 0.76,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow,_stray_kitten_in_a_ledge_on_a_bridge,_July_2025_05.jpg",
+    "credit": "Retired electrician, Stray kitten on a bridge ledge, Moscow, 2025, via Wikimedia Commons"
+  },
+  {
+    "slug": "genius-with-no-motivation",
+    "name": "Genius with no motivation",
+    "width": 843,
+    "height": 1093,
+    "tags": [
+      "bored",
+      "stuck",
+      "thinking",
+      "project",
+      "tired"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.52,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/14425",
+    "credit": "Albrecht Dürer, Melencolia I, 1514, Art Institute of Chicago"
+  },
+  {
+    "slug": "woman-who-heard-everything",
+    "name": "Woman who heard everything",
+    "width": 843,
+    "height": 1000,
+    "tags": [
+      "unimpressed",
+      "side-eye",
+      "listening",
+      "woman"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.6,
+        "y": 0.03,
+        "w": 0.38,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.78,
+        "w": 0.94,
+        "h": 0.2
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/16648",
+    "credit": "Paul Gauguin, Woman in Front of a Still Life by Cezanne, 1890, Art Institute of Chicago"
+  },
+  {
+    "slug": "kittens-with-a-tiny-cannon",
+    "name": "Kittens with a tiny cannon",
+    "width": 1165,
+    "height": 882,
+    "tags": [
+      "overreaction",
+      "plan",
+      "launch",
+      "teamwork",
+      "kitten",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.7,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fire!_LCCN2013648271.jpg",
+    "credit": "Harry Whittier Frees, Fire!, 1914, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-thinking-up-an-alibi",
+    "name": "Man thinking up an alibi",
+    "width": 809,
+    "height": 1200,
+    "tags": [
+      "thinking",
+      "pipe",
+      "suspicious",
+      "plan",
+      "actor"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.06,
+        "w": 0.3,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/18887",
+    "credit": "Tōshūsai Sharaku, The actor Matsumoto Koshiro IV as Gorobei, 1794, Art Institute of Chicago"
+  },
+  {
+    "slug": "haircut-with-consequences",
+    "name": "Haircut with consequences",
+    "width": 1096,
+    "height": 755,
+    "tags": [
+      "haircut",
+      "barber",
+      "regret",
+      "angry",
+      "pain"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.01,
+        "w": 0.5,
+        "h": 0.13
+      },
+      {
+        "x": 0.03,
+        "y": 0.77,
+        "w": 0.94,
+        "h": 0.21
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/21538",
+    "credit": "Honoré-Victorin Daumier, \"Fire!\", plate 35 from Types Parisiens, 1839, Art Institute of Chicago"
+  },
+  {
+    "slug": "who-is-behind-the-curtain",
+    "name": "Suspicious curtain",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "suspicious",
+      "peeking",
+      "hiding",
+      "watching",
+      "curtain",
+      "nosy"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.5,
+        "y": 0.2778,
+        "w": 0.4167,
+        "h": 0.3667
+      },
+      {
+        "x": 0.03,
+        "y": 0.0444,
+        "w": 0.2833,
+        "h": 0.2111,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "kittens-on-dish-duty",
+    "name": "Kittens on dish duty",
+    "width": 1158,
+    "height": 774,
+    "tags": [
+      "chores",
+      "dishes",
+      "cleaning",
+      "housework",
+      "kitten",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.04,
+        "w": 0.94,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Washing_dishes_LCCN2013648276.jpg",
+    "credit": "Harry Whittier Frees, Washing dishes, 1914, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "two-men-working-from-home",
+    "name": "Two men working from home",
+    "width": 1020,
+    "height": 796,
+    "tags": [
+      "sleeping",
+      "lazy",
+      "work",
+      "nap",
+      "break"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.3,
+        "y": 0.03,
+        "w": 0.68,
+        "h": 0.2
+      },
+      {
+        "x": 0.1,
+        "y": 0.45,
+        "w": 0.58,
+        "h": 0.15
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/27721",
+    "credit": "Honoré-Victorin Daumier, Landscape painters at work, plate 309 from Souvenirs d’artistes, 1862, Art Institute of Chicago"
+  },
+  {
+    "slug": "pelican-not-impressed",
+    "name": "Pelican not impressed",
+    "width": 1200,
+    "height": 1044,
+    "tags": [
+      "unimpressed",
+      "judging",
+      "side eye",
+      "beach",
+      "pelican",
+      "bird"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brown_Pelican_(19677480798).jpg",
+    "credit": "Brown pelican, 2014, U.S. Fish and Wildlife Service, via Wikimedia Commons"
+  },
+  {
+    "slug": "rhino-dressed-for-a-hard-week",
+    "name": "Rhino dressed for a hard week",
+    "width": 813,
+    "height": 575,
+    "tags": [
+      "rhino",
+      "armour",
+      "tough",
+      "ready",
+      "animal"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.62,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/30283",
+    "credit": "Albrecht Dürer, The Rhinoceros, 1515, Art Institute of Chicago"
+  },
+  {
+    "slug": "tabs-still-open-at-bedtime",
+    "name": "Tabs still open at bedtime",
+    "width": 814,
+    "height": 1200,
+    "tags": [
+      "sleeping",
+      "exhausted",
+      "stress",
+      "owls",
+      "desk"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.52,
+        "h": 0.24
+      },
+      {
+        "x": 0.38,
+        "y": 0.87,
+        "w": 0.6,
+        "h": 0.11
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/44743",
+    "credit": "Francisco José de Goya y Lucientes, The Sleep of Reason Produces Monsters, plate 43 from Los Caprichos, 1797/99, Art Institute of Chicago"
+  },
+  {
+    "slug": "bison-after-the-commute",
+    "name": "Bison after the commute",
+    "width": 1024,
+    "height": 683,
+    "tags": [
+      "cold",
+      "winter",
+      "commute",
+      "tired",
+      "snow",
+      "bison"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.16
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://www.flickr.com/photos/80223459@N05/52564280688",
+    "credit": "A bull bison with a snow-covered face, Yellowstone National Park, via Flickr"
+  },
+  {
+    "slug": "cat-who-owns-the-cushion",
+    "name": "Cat who owns the cushion",
+    "width": 843,
+    "height": 648,
+    "tags": [
+      "cat",
+      "judging",
+      "lazy",
+      "cushion",
+      "boss"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.52,
+        "h": 0.18
+      },
+      {
+        "x": 0.34,
+        "y": 0.62,
+        "w": 0.62,
+        "h": 0.28
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/51719",
+    "credit": "Théophile-Alexandre Pierre Steinlen, Winter: Cat on a Cushion, 1909, Art Institute of Chicago"
+  },
+  {
+    "slug": "monkey-conducting-the-chaos",
+    "name": "Monkey conducting the chaos",
+    "width": 800,
+    "height": 1200,
+    "tags": [
+      "monkey",
+      "conductor",
+      "shouting",
+      "boss",
+      "music"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.62,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/55905",
+    "credit": "Meissen Porcelain Manufactory, Conductor for the Monkey Band, c. 1765, Art Institute of Chicago"
+  },
+  {
+    "slug": "under-the-rug",
+    "name": "Under the rug",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "hiding",
+      "problems",
+      "avoid",
+      "clean",
+      "nothing to see",
+      "later"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.4667,
+        "y": 0.4778,
+        "w": 0.3833,
+        "h": 0.2222
+      },
+      {
+        "x": 0.0333,
+        "y": 0.04,
+        "w": 0.9333,
+        "h": 0.1444,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "ram-ignoring-good-advice",
+    "name": "Ram ignoring good advice",
+    "width": 1200,
+    "height": 858,
+    "tags": [
+      "ignoring",
+      "advice",
+      "dramatic",
+      "two sides",
+      "conversation",
+      "ram",
+      "sheep"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.52,
+        "w": 0.47,
+        "h": 0.2
+      },
+      {
+        "x": 0.52,
+        "y": 0.52,
+        "w": 0.46,
+        "h": 0.2
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dall_sheep_form_nursery_(females_and_ewes)_and_bachelor_(all_male)_groups_in_summer_(a26f6cb4-7563-4fa4-b447-e543c877a10c).jpg",
+    "credit": "Tim Rains, Dall sheep, 2010, U.S. National Park Service, via Wikimedia Commons"
+  },
+  {
+    "slug": "frog-with-nothing-to-add",
+    "name": "Frog with nothing to add",
+    "width": 843,
+    "height": 749,
+    "tags": [
+      "frog",
+      "deadpan",
+      "silent",
+      "calm",
+      "animal"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.94,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/61687",
+    "credit": "Unknown maker, Seated Frog, Han dynasty (206BCE-220CE), Art Institute of Chicago"
+  },
+  {
+    "slug": "penguin-chick-meltdown",
+    "name": "Penguin chick meltdown",
+    "width": 795,
+    "height": 1200,
+    "tags": [
+      "tantrum",
+      "crying",
+      "family",
+      "parent",
+      "embarrassed",
+      "penguin"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.02,
+        "w": 0.5,
+        "h": 0.13
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:At_the_penguin_rodeo_(12815950293).jpg",
+    "credit": "At the penguin rodeo, 2014, National Science Foundation, via Wikimedia Commons"
+  },
+  {
+    "slug": "woman-not-laughing-at-that",
+    "name": "Woman not laughing at that",
+    "width": 843,
+    "height": 1138,
+    "tags": [
+      "unimpressed",
+      "serious",
+      "deadpan",
+      "stare",
+      "woman"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.3,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.79,
+        "w": 0.94,
+        "h": 0.19
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/65089",
+    "credit": "Henri de Toulouse-Lautrec, May Milton, 1895, Art Institute of Chicago"
+  },
+  {
+    "slug": "grandpa-fixing-it-himself",
+    "name": "Grandpa fixing it himself",
+    "width": 843,
+    "height": 940,
+    "tags": [
+      "old",
+      "focus",
+      "pipe",
+      "repair",
+      "man"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.62,
+        "y": 0.03,
+        "w": 0.36,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/70118",
+    "credit": "Johann Carl Loth, Old Man Lighting a Pipe, c. 1660, Art Institute of Chicago"
+  },
+  {
+    "slug": "commuting-by-hoop",
+    "name": "Commuting by hoop",
+    "width": 1152,
+    "height": 804,
+    "tags": [
+      "invention",
+      "commute",
+      "weird",
+      "wheel",
+      "confidence",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.13
+      },
+      {
+        "x": 0.03,
+        "y": 0.86,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_Ceccarini_faisant_une_d%C3%A9monstration_du_monocycle_invent%C3%A9_par_son_cousin_Joseph_Cislaghi_(Pacific)_-_btv1b53206128m.jpg",
+    "credit": "Pacific and Atlantic Photos, Demonstration of a monowheel, 1928, Agence Rol, Bibliothèque nationale de France, via Wikimedia Commons"
+  },
+  {
+    "slug": "woman-interrupted-mid-chapter",
+    "name": "Woman interrupted mid chapter",
+    "width": 843,
+    "height": 1198,
+    "tags": [
+      "reading",
+      "annoyed",
+      "tired",
+      "book",
+      "woman"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.66,
+        "y": 0.02,
+        "w": 0.32,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.77,
+        "w": 0.94,
+        "h": 0.21
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/81512",
+    "credit": "Jean Baptiste Camille Corot, Interrupted Reading, c. 1870, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-who-sent-it-to-the-wrong-chat",
+    "name": "Man who sent it to the wrong chat",
+    "width": 797,
+    "height": 1200,
+    "tags": [
+      "worried",
+      "guilty",
+      "mistake",
+      "regret",
+      "actor"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.66,
+        "y": 0.03,
+        "w": 0.32,
+        "h": 0.18
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/86919",
+    "credit": "Tōshūsai Sharaku, The actor Arashi Ryuzo II as Ishibe no Kinkichi, the moneylender, 1794, Art Institute of Chicago"
+  },
+  {
+    "slug": "couch-confession",
+    "name": "Couch confession",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "therapy",
+      "confession",
+      "listening",
+      "couch",
+      "problems",
+      "advice"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.075,
+        "y": 0.0867,
+        "w": 0.4667,
+        "h": 0.2556,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.6717,
+        "y": 0.1156,
+        "w": 0.25,
+        "h": 0.1556,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "typing-pool-on-deadline",
+    "name": "Typing pool on deadline",
+    "width": 1200,
+    "height": 749,
+    "tags": [
+      "office",
+      "typing",
+      "deadline",
+      "team",
+      "busy",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kodansha_Typists_(pg_232).jpg",
+    "credit": "Seiji Noma, Kodansha typists, before 1934, via Wikimedia Commons"
+  },
+  {
+    "slug": "hat-bigger-than-the-problem",
+    "name": "Hat bigger than the problem",
+    "width": 804,
+    "height": 1200,
+    "tags": [
+      "hat",
+      "smug",
+      "rich",
+      "deadpan",
+      "fashion"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/87760",
+    "credit": "Lucas Cranach the Elder, Portrait of Magdalena of Saxony, Wife of Elector Joachim II of Brandenburg, c. 1529, Art Institute of Chicago"
+  },
+  {
+    "slug": "confidence-on-thin-ice",
+    "name": "Confidence on thin ice",
+    "width": 691,
+    "height": 476,
+    "tags": [
+      "skating",
+      "confidence",
+      "posing",
+      "ice",
+      "skill"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.52,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/89897",
+    "credit": "James Gillray, The Elements of Skating: Attitude is Everything, published November 24, 1805, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-tired-of-explaining",
+    "name": "Man tired of explaining",
+    "width": 843,
+    "height": 1046,
+    "tags": [
+      "tired",
+      "serious",
+      "beard",
+      "explaining",
+      "science"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.64,
+        "y": 0.04,
+        "w": 0.34,
+        "h": 0.22
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/66869",
+    "credit": "Julia Margaret Cameron, Charles Darwin, c. 1868, printed 1875, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-tasting-the-healthy-option",
+    "name": "Man tasting the healthy option",
+    "width": 683,
+    "height": 910,
+    "tags": [
+      "disgust",
+      "medicine",
+      "sick",
+      "diet",
+      "grimace"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.36,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.87,
+        "w": 0.94,
+        "h": 0.11
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/90047",
+    "credit": "James Gillray, Taking Physick, published February 6, 1800, Art Institute of Chicago"
+  },
+  {
+    "slug": "fox-that-has-heard-enough",
+    "name": "Fox that has heard enough",
+    "width": 1200,
+    "height": 1119,
+    "tags": [
+      "fed up",
+      "yawn",
+      "bored",
+      "done",
+      "fox",
+      "desert"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.94,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kit_Fox_Utah._Photo_Credit_USFWS_Clint_Wirick_(52462234223).jpg",
+    "credit": "Clint Wirick, Kit fox in Utah, 2022, U.S. Fish and Wildlife Service, via Wikimedia Commons"
+  },
+  {
+    "slug": "moving-day-fourth-trip",
+    "name": "Moving day, fourth trip",
+    "width": 843,
+    "height": 645,
+    "tags": [
+      "moving",
+      "furniture",
+      "busy",
+      "street",
+      "exhausting"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.5,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/97681",
+    "credit": "Louis-Léopold Boilly, The Movings, 1822, Art Institute of Chicago"
+  },
+  {
+    "slug": "three-women-one-rumour",
+    "name": "Three women, one rumour",
+    "width": 843,
+    "height": 679,
+    "tags": [
+      "gossip",
+      "whispering",
+      "secret",
+      "friends",
+      "sketch"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.05,
+        "y": 0.03,
+        "w": 0.9,
+        "h": 0.12
+      },
+      {
+        "x": 0.05,
+        "y": 0.77,
+        "w": 0.9,
+        "h": 0.19
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/110985",
+    "credit": "Honoré-Victorin Daumier, Three Gossips, 1865/1867, Art Institute of Chicago"
+  },
+  {
+    "slug": "sleepy-list",
+    "name": "The sleepy list",
+    "width": 900,
+    "height": 1200,
+    "tags": [
+      "to-do",
+      "list",
+      "tasks",
+      "procrastination",
+      "tired",
+      "plans"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.1889,
+        "y": 0.1083,
+        "w": 0.6444,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.2778,
+        "y": 0.2233,
+        "w": 0.5778,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left",
+          "maxSize": 40
+        }
+      },
+      {
+        "x": 0.2778,
+        "y": 0.3333,
+        "w": 0.5778,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left",
+          "maxSize": 40
+        }
+      },
+      {
+        "x": 0.2778,
+        "y": 0.4433,
+        "w": 0.5778,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left",
+          "maxSize": 40
+        }
+      },
+      {
+        "x": 0.2778,
+        "y": 0.5533,
+        "w": 0.5778,
+        "h": 0.08,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "align": "left",
+          "maxSize": 40
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "lioness-shouting-at-the-ceiling",
+    "name": "Lioness shouting at the ceiling",
+    "width": 1200,
+    "height": 800,
+    "tags": [
+      "rage",
+      "frustrated",
+      "scream",
+      "angry",
+      "lion"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Outraged_lion_(Unsplash).jpg",
+    "credit": "Samuel Scrimshaw, Outraged lion, 2016, Unsplash, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-who-asked-for-quiet",
+    "name": "Man who asked for quiet",
+    "width": 1180,
+    "height": 1002,
+    "tags": [
+      "noise",
+      "annoyed",
+      "angry",
+      "neighbours",
+      "street"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.6,
+        "y": 0.03,
+        "w": 0.38,
+        "h": 0.18
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/117802",
+    "credit": "William Hogarth, The Enraged Musician, November 1741, Art Institute of Chicago"
+  },
+  {
+    "slug": "donkey-at-a-very-long-recital",
+    "name": "Donkey at a very long recital",
+    "width": 843,
+    "height": 1200,
+    "tags": [
+      "donkey",
+      "music",
+      "listening",
+      "polite",
+      "guitar"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.04,
+        "y": 0.02,
+        "w": 0.92,
+        "h": 0.13
+      },
+      {
+        "x": 0.04,
+        "y": 0.85,
+        "w": 0.92,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/123799",
+    "credit": "Francisco José de Goya y Lucientes, Bravo!, plate 38 from Los Caprichos, 1797/99, Art Institute of Chicago"
+  },
+  {
+    "slug": "kitten-pilot-no-licence",
+    "name": "Kitten pilot, no licence",
+    "width": 1158,
+    "height": 877,
+    "tags": [
+      "flying",
+      "confidence",
+      "no idea",
+      "travel",
+      "kitten",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.42,
+        "h": 0.28
+      },
+      {
+        "x": 0.66,
+        "y": 0.6,
+        "w": 0.32,
+        "h": 0.22
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_aviator_LCCN2013648294.jpg",
+    "credit": "Harry Whittier Frees, The aviator, 1914, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "walk-to-clear-my-head",
+    "name": "Walk to clear my head",
+    "width": 825,
+    "height": 1200,
+    "tags": [
+      "sad",
+      "alone",
+      "sunset",
+      "overthinking",
+      "woman"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/131884",
+    "credit": "Constant Mayer, Love's Melancholy, 1866, Art Institute of Chicago"
+  },
+  {
+    "slug": "kitten-roadside-assistance",
+    "name": "Kitten roadside assistance",
+    "width": 1158,
+    "height": 872,
+    "tags": [
+      "car",
+      "breakdown",
+      "rescue",
+      "help",
+      "kitten",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.94,
+        "h": 0.19
+      },
+      {
+        "x": 0.03,
+        "y": 0.86,
+        "w": 0.94,
+        "h": 0.12
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_breakdown_LCCN2013648291.jpg",
+    "credit": "Harry Whittier Frees, The breakdown, 1914, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "hair-after-the-group-project",
+    "name": "Hair after the group project",
+    "width": 843,
+    "height": 1039,
+    "tags": [
+      "messy hair",
+      "stressed",
+      "wild",
+      "stare",
+      "exhausted"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.1
+      },
+      {
+        "x": 0.03,
+        "y": 0.79,
+        "w": 0.94,
+        "h": 0.19
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/146648",
+    "credit": "Richard Westall, David Garrick as King Lear, c. 1815, Art Institute of Chicago"
+  },
+  {
+    "slug": "two-replies-to-one-text",
+    "name": "Two replies to one text",
+    "width": 1200,
+    "height": 854,
+    "tags": [
+      "faces",
+      "moods",
+      "calm",
+      "grumpy",
+      "versus",
+      "reply"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.44,
+        "h": 0.18
+      },
+      {
+        "x": 0.53,
+        "y": 0.8,
+        "w": 0.44,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/148254",
+    "credit": "A. J. Defehrt, Drawing: Expressions of Emotion (Laughter, Weeping, Compassion, Sadness), from Encyclopédie, 1762/77, Art Institute of Chicago"
+  },
+  {
+    "slug": "long-queue",
+    "name": "The long queue",
+    "width": 1200,
+    "height": 640,
+    "tags": [
+      "queue",
+      "waiting",
+      "everyone",
+      "line",
+      "me too",
+      "patience"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.765,
+        "y": 0.1219,
+        "w": 0.1967,
+        "h": 0.1625,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.0417,
+        "y": 0.0938,
+        "w": 0.325,
+        "h": 0.25,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "overcrowded-group-chat",
+    "name": "Overcrowded group chat",
+    "width": 1024,
+    "height": 683,
+    "tags": [
+      "crowded",
+      "group chat",
+      "noisy",
+      "too many",
+      "bat"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.5,
+        "y": 0.85,
+        "w": 0.48,
+        "h": 0.13
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://www.flickr.com/photos/50838842@N06/28992685571",
+    "credit": "A. King, Yawning Indiana bat in Wyandotte Cave, U.S. Fish and Wildlife Service, via Flickr"
+  },
+  {
+    "slug": "fish-that-said-just-one-more",
+    "name": "Fish that said just one more",
+    "width": 809,
+    "height": 556,
+    "tags": [
+      "fish",
+      "eating",
+      "greedy",
+      "big",
+      "chaos"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.44,
+        "y": 0.03,
+        "w": 0.54,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/233437",
+    "credit": "Pieter van der Heyden, Big Fish Eat Little Fish, 1557, Art Institute of Chicago"
+  },
+  {
+    "slug": "rooster-losing-his-temper",
+    "name": "Rooster losing his temper",
+    "width": 1200,
+    "height": 987,
+    "tags": [
+      "argument",
+      "chaos",
+      "angry",
+      "feathers",
+      "rooster",
+      "turkey",
+      "bird"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://clevelandart.org/art/1986.59",
+    "credit": "Melchior de Hondecoeter, A Rooster and Turkey Fighting, about 1680, Cleveland Museum of Art"
+  },
+  {
+    "slug": "owl-with-follow-up-questions",
+    "name": "Owl with follow-up questions",
+    "width": 1024,
+    "height": 768,
+    "tags": [
+      "suspicious",
+      "staring",
+      "questions",
+      "intense",
+      "owl"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://www.flickr.com/photos/94707653@N06/30699171857",
+    "credit": "Young great horned owl, Great Sand Dunes National Park and Preserve, via Flickr"
+  },
+  {
+    "slug": "clay-face-fake-smile",
+    "name": "Clay face, fake smile",
+    "width": 1136,
+    "height": 1200,
+    "tags": [
+      "fake smile",
+      "awkward",
+      "fine",
+      "squinting",
+      "sculpture"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.12
+      },
+      {
+        "x": 0.03,
+        "y": 0.86,
+        "w": 0.94,
+        "h": 0.12
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://clevelandart.org/art/1962.251",
+    "credit": "Unknown maker, Smiling Head, 600-1100, Cleveland Museum of Art"
+  },
+  {
+    "slug": "tiger-not-getting-up",
+    "name": "Tiger not getting up",
+    "width": 843,
+    "height": 426,
+    "tags": [
+      "tiger",
+      "lazy",
+      "resting",
+      "cat",
+      "weekend"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.56,
+        "h": 0.26
+      },
+      {
+        "x": 0.3,
+        "y": 0.79,
+        "w": 0.68,
+        "h": 0.19
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/884",
+    "credit": "Pierre Andrieu, Tiger Resting, c. 1845, Art Institute of Chicago"
+  },
+  {
+    "slug": "ram-too-proud-for-this",
+    "name": "Ram too proud for this",
+    "width": 900,
+    "height": 1200,
+    "tags": [
+      "proud",
+      "smug",
+      "snob",
+      "chin up",
+      "ram",
+      "sheep"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Desert_Bighorn_Sheep_(fc885013-7034-4953-baec-14cd7d9c28eb).jpg",
+    "credit": "Andrew Cattoir, Desert bighorn sheep, 2020, Lake Mead National Recreation Area, via Wikimedia Commons"
+  },
+  {
+    "slug": "telescope-and-total-panic",
+    "name": "Telescope and total panic",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "panic",
+      "telescope",
+      "shock",
+      "sky",
+      "couple"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.02,
+        "w": 0.5,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/3400",
+    "credit": "Honoré-Victorin Daumier, “- Adelaide, Adelaide.. I think I can see the comet coming!!... - Oh my God... this is the end of the world.... how annoying. They promised it wouldn't come until June 13!,” plate 31 from Croquis Parisiens, February 18, 1857, Art Institute of Chicago"
+  },
+  {
+    "slug": "too-many-balls",
+    "name": "Too many balls",
+    "width": 1000,
+    "height": 1200,
+    "tags": [
+      "juggling",
+      "multitasking",
+      "busy",
+      "work life",
+      "dropping",
+      "stress"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.068,
+        "y": 0.31,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.196,
+        "y": 0.125,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.412,
+        "y": 0.055,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.628,
+        "y": 0.125,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.756,
+        "y": 0.31,
+        "w": 0.176,
+        "h": 0.1083,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.732,
+        "y": 0.85,
+        "w": 0.172,
+        "h": 0.07,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "penguin-who-read-your-messages",
+    "name": "Penguin who read your messages",
+    "width": 852,
+    "height": 1200,
+    "tags": [
+      "staring",
+      "suspicious",
+      "judging",
+      "creepy",
+      "penguin"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.17
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fish8401_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "credit": "Adélie penguin, NOAA Photo Library, via Wikimedia Commons"
+  },
+  {
+    "slug": "landlady-hearing-your-excuse",
+    "name": "Landlady hearing your excuse",
+    "width": 843,
+    "height": 1128,
+    "tags": [
+      "unimpressed",
+      "judging",
+      "rent",
+      "excuse",
+      "woman"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.04,
+        "y": 0.02,
+        "w": 0.92,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/4428",
+    "credit": "Gustave Courbet, Mère Grégoire, 1855, reworked 1857–59, Art Institute of Chicago"
+  },
+  {
+    "slug": "cat-pretending-to-be-asleep",
+    "name": "Cat pretending to be asleep",
+    "width": 805,
+    "height": 583,
+    "tags": [
+      "cat",
+      "sleepy",
+      "mouse",
+      "grumpy",
+      "nap"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.3,
+        "y": 0.03,
+        "w": 0.68,
+        "h": 0.17
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/9372",
+    "credit": "Cornelis Visscher, The Large Cat, 1657, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-leaning-away-from-this",
+    "name": "Man leaning away from this",
+    "width": 934,
+    "height": 1200,
+    "tags": [
+      "sceptical",
+      "no thanks",
+      "arms crossed",
+      "judging",
+      "portrait",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.05,
+        "y": 0.02,
+        "w": 0.9,
+        "h": 0.1
+      },
+      {
+        "x": 0.05,
+        "y": 0.85,
+        "w": 0.9,
+        "h": 0.12
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://clevelandart.org/art/2003.296",
+    "credit": "Unknown photographer, Portrait of Man Leaning Away from Camera, late 1840s, Cleveland Museum of Art"
+  },
+  {
+    "slug": "side-eye-at-the-dance-hall",
+    "name": "Side-eye at the dance hall",
+    "width": 843,
+    "height": 742,
+    "tags": [
+      "side-eye",
+      "judging",
+      "party",
+      "gossip",
+      "crowd"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.4,
+        "y": 0.78,
+        "w": 0.58,
+        "h": 0.2
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/14664",
+    "credit": "Henri de Toulouse-Lautrec, Moulin de la Galette, 1889, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-on-hour-nine",
+    "name": "Man on hour nine",
+    "width": 813,
+    "height": 1200,
+    "tags": [
+      "tired",
+      "exhausted",
+      "work",
+      "worn out",
+      "actor"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.36,
+        "h": 0.18
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/18753",
+    "credit": "Tōshūsai Sharaku, The actor Onoe Matsusuke I as Matsushita Mikinoshin, 1794, Art Institute of Chicago"
+  },
+  {
+    "slug": "typing-while-being-watched",
+    "name": "Typing while being watched",
+    "width": 1200,
+    "height": 1179,
+    "tags": [
+      "office",
+      "boss",
+      "micromanaging",
+      "work",
+      "typing",
+      "1940s",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.83,
+        "w": 0.94,
+        "h": 0.15
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ponstypiste_aan_het_werk,_Bestanddeelnr_254-2227.jpg",
+    "credit": "Willem van de Poll, Typist at work, Geneva, 1946, Dutch National Archives, via Wikimedia Commons"
+  },
+  {
+    "slug": "friends-with-a-bad-plan",
+    "name": "Friends with a bad plan",
+    "width": 794,
+    "height": 1200,
+    "tags": [
+      "friends",
+      "scheming",
+      "plan",
+      "trouble",
+      "actors"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.65,
+        "w": 0.44,
+        "h": 0.16
+      },
+      {
+        "x": 0.54,
+        "y": 0.55,
+        "w": 0.42,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/18891",
+    "credit": "Tōshūsai Sharaku, The actors Nakajima Wadaemon (R) as Bodara Chozaemon and Nakamura Konozo (L) as Gon of the boat-keeper Kanagawaya, 1794, Art Institute of Chicago"
+  },
+  {
+    "slug": "recipe-for-trouble",
+    "name": "Recipe for trouble",
+    "width": 1200,
+    "height": 700,
+    "tags": [
+      "recipe",
+      "plus",
+      "equals",
+      "combination",
+      "result",
+      "mix"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.06,
+        "y": 0.4371,
+        "w": 0.1717,
+        "h": 0.2143,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.335,
+        "y": 0.4371,
+        "w": 0.1717,
+        "h": 0.2143,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false,
+          "maxSize": 30
+        }
+      },
+      {
+        "x": 0.0333,
+        "y": 0.0343,
+        "w": 0.5333,
+        "h": 0.1657,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "seal-singing-the-big-finish",
+    "name": "Seal singing the big finish",
+    "width": 1200,
+    "height": 1200,
+    "tags": [
+      "singing",
+      "dramatic",
+      "loud",
+      "karaoke",
+      "seal",
+      "yawn"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.4,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fur_seal_sitting_upright_on_rock_and_yawning.jpg",
+    "credit": "Pseudopanax, Fur seal sitting upright on rock and yawning, 2018, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-playing-one-more-song",
+    "name": "Man playing one more song",
+    "width": 1200,
+    "height": 1195,
+    "tags": [
+      "guitar",
+      "singing",
+      "annoying",
+      "talent",
+      "party"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.6,
+        "y": 0.04,
+        "w": 0.38,
+        "h": 0.28
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/21575",
+    "credit": "Honoré-Victorin Daumier, The Amateur Guitarist. Defying everyone's yawns, As he sings his puny verse, He would sing a parlor-song, On the ruins of the universe...,” plate 4 from Monomanes, 1840, Art Institute of Chicago"
+  },
+  {
+    "slug": "woman-watching-the-fish-think",
+    "name": "Woman watching the fish think",
+    "width": 843,
+    "height": 673,
+    "tags": [
+      "bored",
+      "fish",
+      "staring",
+      "daydream",
+      "desk"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.18
+      },
+      {
+        "x": 0.03,
+        "y": 0.81,
+        "w": 0.94,
+        "h": 0.17
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/27984",
+    "credit": "Henri Matisse, Woman before an Aquarium, 1921–23, Art Institute of Chicago"
+  },
+  {
+    "slug": "cat-disgusted-by-the-menu",
+    "name": "Cat disgusted by the menu",
+    "width": 1200,
+    "height": 848,
+    "tags": [
+      "disgust",
+      "yuck",
+      "tongue out",
+      "picky",
+      "cat"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.04,
+        "w": 0.5,
+        "h": 0.26
+      },
+      {
+        "x": 0.03,
+        "y": 0.86,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ava_Yawning.jpg",
+    "credit": "WoIfgang de Groot, Ava yawning, 2020, via Wikimedia Commons"
+  },
+  {
+    "slug": "rabbit-after-the-holidays",
+    "name": "Rabbit after the holidays",
+    "width": 843,
+    "height": 625,
+    "tags": [
+      "rabbit",
+      "round",
+      "full",
+      "food",
+      "grumpy"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.18,
+        "y": 0.42,
+        "w": 0.64,
+        "h": 0.36
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/42068",
+    "credit": "Yabu Chosui, Portrait of a Rabbit, 1867, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-dancing-alone-in-the-kitchen",
+    "name": "Man dancing alone in the kitchen",
+    "width": 1079,
+    "height": 748,
+    "tags": [
+      "dancing",
+      "laughing",
+      "giant",
+      "party",
+      "scary"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.36,
+        "h": 0.26
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/44899",
+    "credit": "Francisco José de Goya y Lucientes, Dancing Giant, from Disparates, published as plate 4 in Los Proverbios, 1816–19, published 1864, Art Institute of Chicago"
+  },
+  {
+    "slug": "lion-sighing-at-the-sky",
+    "name": "Lion sighing at the sky",
+    "width": 1200,
+    "height": 800,
+    "tags": [
+      "sigh",
+      "why me",
+      "dramatic",
+      "tired",
+      "lion",
+      "field"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.04,
+        "w": 0.5,
+        "h": 0.3
+      },
+      {
+        "x": 0.03,
+        "y": 0.85,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sleepy_Lion_(Unsplash).jpg",
+    "credit": "Markus Knöll, Sleepy lion, 2016, Unsplash, via Wikimedia Commons"
+  },
+  {
+    "slug": "it-was-only-one-parking-ticket",
+    "name": "It was only one parking ticket",
+    "width": 1130,
+    "height": 791,
+    "tags": [
+      "arrest",
+      "police",
+      "crowd",
+      "trouble",
+      "street"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.13
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/52818",
+    "credit": "Félix Edouard Vallotton, Off to the Jug, 1893, published 1894, Art Institute of Chicago"
+  },
+  {
+    "slug": "do-not-open",
+    "name": "Do not open",
+    "width": 900,
+    "height": 1200,
+    "tags": [
+      "door",
+      "hide",
+      "secret",
+      "avoid",
+      "problems",
+      "behind"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.2911,
+        "y": 0.2083,
+        "w": 0.4178,
+        "h": 0.2,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.0444,
+        "y": 0.8883,
+        "w": 0.9111,
+        "h": 0.0917,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "puppy-on-hold-since-tuesday",
+    "name": "Puppy on hold since Tuesday",
+    "width": 933,
+    "height": 1200,
+    "tags": [
+      "phone",
+      "waiting",
+      "call",
+      "customer service",
+      "dog",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.68,
+        "y": 0.06,
+        "w": 0.3,
+        "h": 0.36
+      },
+      {
+        "x": 0.03,
+        "y": 0.88,
+        "w": 0.94,
+        "h": 0.11
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Making_a_date_LCCN2013648295.jpg",
+    "credit": "Harry Whittier Frees, Making a date, 1914, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "party-i-left-at-nine",
+    "name": "Party I left at nine",
+    "width": 843,
+    "height": 736,
+    "tags": [
+      "party",
+      "crowd",
+      "awkward",
+      "night",
+      "introvert"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.76,
+        "w": 0.62,
+        "h": 0.21
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/61128",
+    "credit": "Henri de Toulouse-Lautrec, At the Moulin Rouge, 1892–95, Art Institute of Chicago"
+  },
+  {
+    "slug": "woman-waiting-for-you-to-finish",
+    "name": "Woman waiting for you to finish",
+    "width": 843,
+    "height": 1067,
+    "tags": [
+      "bored",
+      "waiting",
+      "patience",
+      "sitting",
+      "woman"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.66,
+        "y": 0.04,
+        "w": 0.32,
+        "h": 0.26
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/62371",
+    "credit": "Paul Cezanne, Madame Cezanne in a Yellow Chair, 1888–90, Art Institute of Chicago"
+  },
+  {
+    "slug": "owl-that-saw-everything",
+    "name": "Owl that saw everything",
+    "width": 1200,
+    "height": 801,
+    "tags": [
+      "staring",
+      "judging",
+      "stern",
+      "witness",
+      "owl"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.12
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_gray_owl_(53297040672).jpg",
+    "credit": "Great gray owl, 2022, U.S. Fish and Wildlife Service, Alaska, via Wikimedia Commons"
+  },
+  {
+    "slug": "drama-live-and-on-demand",
+    "name": "Drama, live and on demand",
+    "width": 725,
+    "height": 561,
+    "tags": [
+      "dramatic",
+      "shouting",
+      "audience",
+      "overreacting",
+      "crowd"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.42,
+        "w": 0.3,
+        "h": 0.2
+      },
+      {
+        "x": 0.6,
+        "y": 0.56,
+        "w": 0.36,
+        "h": 0.2
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/67125",
+    "credit": "Honoré-Victorin Daumier, More marvels from the diamond hypnotist. Or, how to make the ladies pose in society in exhausting and not very gracious positions, plate 137 from Actualités, 1860, Art Institute of Chicago"
+  },
+  {
+    "slug": "clown-at-the-payment-desk",
+    "name": "Clown at the payment desk",
+    "width": 966,
+    "height": 1200,
+    "tags": [
+      "clown",
+      "money",
+      "awkward",
+      "office",
+      "bill"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.1,
+        "y": 0.04,
+        "w": 0.8,
+        "h": 0.18
+      },
+      {
+        "x": 0.1,
+        "y": 0.85,
+        "w": 0.8,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/76412",
+    "credit": "Honoré-Victorin Daumier, A Plucked Pierrot, plate 9 from Tout Ce Qu'on Voudra, 1847, Art Institute of Chicago"
+  },
+  {
+    "slug": "bee-in-aviator-goggles",
+    "name": "Bee in aviator goggles",
+    "width": 1024,
+    "height": 683,
+    "tags": [
+      "cool",
+      "confident",
+      "pilot",
+      "sunglasses",
+      "bee",
+      "close up"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.5,
+        "h": 0.26
+      },
+      {
+        "x": 0.03,
+        "y": 0.83,
+        "w": 0.94,
+        "h": 0.15
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://www.flickr.com/photos/54563451@N08/14740009033",
+    "credit": "Sam Droege, Megachile xylocopoides, 2014, USGS Bee Inventory and Monitoring Lab, via Flickr"
+  },
+  {
+    "slug": "tiptoeing-to-the-fridge",
+    "name": "Tiptoeing to the fridge",
+    "width": 1180,
+    "height": 953,
+    "tags": [
+      "sneaking",
+      "night",
+      "tiptoe",
+      "lantern",
+      "secret"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.85,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/84557",
+    "credit": "Honoré-Victorin Daumier, Horticulturists of Nanterre tiptoeing at midnight towards the cactus grandiflorus in order to surprise it in its blossoming, plate 323 from Actualités, 1856, Art Institute of Chicago"
+  },
+  {
+    "slug": "trying-to-look-normal",
+    "name": "Trying to look normal",
+    "width": 787,
+    "height": 1200,
+    "tags": [
+      "nervous",
+      "awkward",
+      "fake smile",
+      "actor",
+      "sweating"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.36,
+        "h": 0.18
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/86921",
+    "credit": "Tōshūsai Sharaku, The actor Ichikawa Ebizo IV as Takemura Sadanoshin, 1794, Art Institute of Chicago"
+  },
+  {
+    "slug": "the-scenic-route",
+    "name": "The scenic route",
+    "width": 1200,
+    "height": 900,
+    "tags": [
+      "map",
+      "detour",
+      "simple",
+      "complicated",
+      "journey",
+      "directions"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.0583,
+        "y": 0.8,
+        "w": 0.25,
+        "h": 0.1222,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.4267,
+        "y": 0.8,
+        "w": 0.25,
+        "h": 0.1222,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.3417,
+        "y": 0.3244,
+        "w": 0.3,
+        "h": 0.1889,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "raccoon-caught-at-the-snack-box",
+    "name": "Raccoon caught at the snack box",
+    "width": 1200,
+    "height": 768,
+    "tags": [
+      "caught",
+      "sneaky",
+      "midnight snack",
+      "night",
+      "raccoon"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.52,
+        "h": 0.2
+      },
+      {
+        "x": 0.02,
+        "y": 0.74,
+        "w": 0.56,
+        "h": 0.23
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raccoon_(54037910308).jpg",
+    "credit": "Raccoon, 2024, U.S. Fish and Wildlife Service, Midwest Region, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-meets-his-old-password",
+    "name": "Man meets his old password",
+    "width": 843,
+    "height": 928,
+    "tags": [
+      "ghost",
+      "scared",
+      "falling",
+      "startled",
+      "night"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.52,
+        "y": 0.03,
+        "w": 0.45,
+        "h": 0.22
+      },
+      {
+        "x": 0.03,
+        "y": 0.86,
+        "w": 0.94,
+        "h": 0.12
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/88324",
+    "credit": "Katsukawa Shunsho, Man Falling Backward, Startled by a Woman's Ghost over a River, c. 1782, Art Institute of Chicago"
+  },
+  {
+    "slug": "goat-chewing-it-over",
+    "name": "Goat chewing it over",
+    "width": 1200,
+    "height": 800,
+    "tags": [
+      "chewing",
+      "thinking",
+      "staring",
+      "unbothered",
+      "goat"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.13
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brown-goat-award.jpg",
+    "credit": "Martin Vorel, Portrait of a brown goat, 2020, via Wikimedia Commons"
+  },
+  {
+    "slug": "friend-helping-you-down-with-him",
+    "name": "Friend helping you down with him",
+    "width": 700,
+    "height": 490,
+    "tags": [
+      "skating",
+      "falling",
+      "grab",
+      "friends",
+      "ice"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.46,
+        "y": 0.03,
+        "w": 0.52,
+        "h": 0.16
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/89900",
+    "credit": "James Gillray, The Elements of Skating: Making the Most of a Passing Friend, published November 24, 1805, Art Institute of Chicago"
+  },
+  {
+    "slug": "team-building-gone-wrong",
+    "name": "Team building gone wrong",
+    "width": 843,
+    "height": 660,
+    "tags": [
+      "flying",
+      "throwing",
+      "crowd",
+      "chaos",
+      "teamwork"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.66,
+        "y": 0.04,
+        "w": 0.32,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/94123",
+    "credit": "Pierre Charles Trémolières, Sancho Panza Being Tossed in a Blanket, 1723–24, Art Institute of Chicago"
+  },
+  {
+    "slug": "one-penguin-wrong-turn",
+    "name": "One penguin, wrong turn",
+    "width": 791,
+    "height": 1200,
+    "tags": [
+      "lost",
+      "alone",
+      "walking away",
+      "leaving",
+      "penguin",
+      "snow"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.04,
+        "w": 0.94,
+        "h": 0.28
+      },
+      {
+        "x": 0.03,
+        "y": 0.72,
+        "w": 0.94,
+        "h": 0.2
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corp2458_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "credit": "Michael Van Woert, Adélie penguin on sea ice, 1998, NOAA Photo Library, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-back-from-a-long-nap",
+    "name": "Man back from a long nap",
+    "width": 843,
+    "height": 662,
+    "tags": [
+      "confused",
+      "crowd",
+      "explaining",
+      "nap",
+      "argument"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/97873",
+    "credit": "John Quidor, Rip Van Winkle, 1829, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-laughing-at-his-own-globe",
+    "name": "Man laughing at his own globe",
+    "width": 843,
+    "height": 723,
+    "tags": [
+      "laughing",
+      "smug",
+      "mocking",
+      "man",
+      "amused"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.42,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/111427",
+    "credit": "Spanish, Democritus, the Laughing Philosopher, c. 1630, Art Institute of Chicago"
+  },
+  {
+    "slug": "so-many-signs",
+    "name": "So many signs",
+    "width": 900,
+    "height": 1200,
+    "tags": [
+      "directions",
+      "confused",
+      "decision",
+      "options",
+      "lost",
+      "signpost"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.2578,
+        "y": 0.0933,
+        "w": 0.4778,
+        "h": 0.0833,
+        "rotation": -3,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.2689,
+        "y": 0.2433,
+        "w": 0.4778,
+        "h": 0.0833,
+        "rotation": 4,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.2289,
+        "y": 0.3933,
+        "w": 0.4778,
+        "h": 0.0833,
+        "rotation": -2,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.28,
+        "y": 0.5433,
+        "w": 0.4556,
+        "h": 0.0833,
+        "rotation": 5,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "two-gentlemen-one-argument",
+    "name": "Two gentlemen, one argument",
+    "width": 969,
+    "height": 1200,
+    "tags": [
+      "argument",
+      "disagreement",
+      "pointing",
+      "versus",
+      "friends",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.42,
+        "w": 0.44,
+        "h": 0.17
+      },
+      {
+        "x": 0.54,
+        "y": 0.42,
+        "w": 0.44,
+        "h": 0.17
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://clevelandart.org/art/2003.303",
+    "credit": "Unknown photographer, Two Men Staging a Fight in a Studio, about 1860, Cleveland Museum of Art"
+  },
+  {
+    "slug": "dressed-for-the-group-chat",
+    "name": "Dressed for the group chat",
+    "width": 843,
+    "height": 1122,
+    "tags": [
+      "armour",
+      "knight",
+      "ready",
+      "protection",
+      "standing"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.34,
+        "h": 0.22
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/118551",
+    "credit": "Jörg T. Sorg, the Younger, Armor for Field and Tournament, About 1560, Art Institute of Chicago"
+  },
+  {
+    "slug": "drafting-a-very-calm-reply",
+    "name": "Drafting a very calm reply",
+    "width": 917,
+    "height": 1200,
+    "tags": [
+      "typing",
+      "email",
+      "passive aggressive",
+      "office",
+      "reply",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Woman_typist_LCCN2013647253.jpg",
+    "credit": "Woman typist, about 1900, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "donkey-doing-its-own-research",
+    "name": "Donkey doing its own research",
+    "width": 807,
+    "height": 1200,
+    "tags": [
+      "donkey",
+      "reading",
+      "research",
+      "expert",
+      "book"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.04,
+        "y": 0.02,
+        "w": 0.92,
+        "h": 0.15
+      },
+      {
+        "x": 0.04,
+        "y": 0.83,
+        "w": 0.92,
+        "h": 0.15
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/123800",
+    "credit": "Francisco José de Goya y Lucientes, And So Was His Grandfather, plate 39 from Los Caprichos, 1797/99, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-up-a-tree-bull-below",
+    "name": "Man up a tree, bull below",
+    "width": 851,
+    "height": 509,
+    "tags": [
+      "bull",
+      "tree",
+      "escape",
+      "stuck",
+      "trouble"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.5,
+        "h": 0.26
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/133377",
+    "credit": "Thomas Rowlandson, Doctor Syntax Pursued by a Bull, from The Tour of Doctor Syntax, c. 1812, Art Institute of Chicago"
+  },
+  {
+    "slug": "seal-done-with-monday",
+    "name": "Seal done with Monday",
+    "width": 1200,
+    "height": 800,
+    "tags": [
+      "tired",
+      "scream",
+      "monday",
+      "lying down",
+      "seal",
+      "drama"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.94,
+        "h": 0.26
+      },
+      {
+        "x": 0.03,
+        "y": 0.78,
+        "w": 0.94,
+        "h": 0.19
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fur_seal_lying_on_a_flat_rock_rock_and_yawning.jpg",
+    "credit": "Pseudopanax, Fur seal lying on a flat rock and yawning, 2021, via Wikimedia Commons"
+  },
+  {
+    "slug": "monkey-singing-the-high-note",
+    "name": "Monkey singing the high note",
+    "width": 843,
+    "height": 1012,
+    "tags": [
+      "monkey",
+      "singing",
+      "dramatic",
+      "music",
+      "karaoke"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.04,
+        "y": 0.02,
+        "w": 0.92,
+        "h": 0.16
+      },
+      {
+        "x": 0.04,
+        "y": 0.84,
+        "w": 0.92,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/146684",
+    "credit": "Meissen Porcelain Manufactory, Singer for the Monkey Band, c. 1765, Art Institute of Chicago"
+  },
+  {
+    "slug": "comment-section-second-row",
+    "name": "Comment section, second row",
+    "width": 1103,
+    "height": 1200,
+    "tags": [
+      "argument",
+      "crowd",
+      "shouting",
+      "fight",
+      "internet"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.81,
+        "w": 0.94,
+        "h": 0.17
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/157926",
+    "credit": "Honoré-Victorin Daumier, A literary argument on the second tier, plate 3 from Croquis Pris Au Théatre par Daumier, published February 27, 1864, Art Institute of Chicago"
+  },
+  {
     "slug": "nine-moods",
-    "name": "Nine Moods",
+    "name": "Nine moods",
     "width": 1200,
     "height": 1200,
     "tags": [
@@ -440,419 +5240,258 @@
     "credit": "Doodle Memes"
   },
   {
-    "slug": "sleepy-list",
-    "name": "The Sleepy List",
-    "width": 900,
-    "height": 1200,
+    "slug": "cat-in-full-arch-mode",
+    "name": "Cat in full arch mode",
+    "width": 1200,
+    "height": 935,
     "tags": [
-      "to-do",
-      "list",
-      "tasks",
-      "procrastination",
-      "tired",
-      "plans"
+      "angry",
+      "scared",
+      "defensive",
+      "do not touch",
+      "cat"
     ],
-    "kind": "doodle",
+    "kind": "photo",
     "boxes": [
       {
-        "x": 0.1889,
-        "y": 0.1083,
-        "w": 0.6444,
-        "h": 0.08,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
       },
       {
-        "x": 0.2778,
-        "y": 0.2233,
-        "w": 0.5778,
-        "h": 0.08,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "align": "left",
-          "maxSize": 40
-        }
-      },
-      {
-        "x": 0.2778,
-        "y": 0.3333,
-        "w": 0.5778,
-        "h": 0.08,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "align": "left",
-          "maxSize": 40
-        }
-      },
-      {
-        "x": 0.2778,
-        "y": 0.4433,
-        "w": 0.5778,
-        "h": 0.08,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "align": "left",
-          "maxSize": 40
-        }
-      },
-      {
-        "x": 0.2778,
-        "y": 0.5533,
-        "w": 0.5778,
-        "h": 0.08,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "align": "left",
-          "maxSize": 40
-        }
+        "x": 0.03,
+        "y": 0.86,
+        "w": 0.94,
+        "h": 0.13
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:OtAG.JPG",
+    "credit": "Stevoc, Cat with arched back, 2007, via Wikimedia Commons"
   },
   {
-    "slug": "laundry-lecture",
-    "name": "The Laundry Lecture",
+    "slug": "crowd-laughing-at-your-plan",
+    "name": "Crowd laughing at your plan",
     "width": 1200,
-    "height": 820,
+    "height": 699,
     "tags": [
-      "talk",
-      "lesson",
-      "explain",
-      "presentation",
-      "opinion",
-      "board"
+      "laughing",
+      "crowd",
+      "joke",
+      "mocking",
+      "audience"
     ],
-    "kind": "doodle",
+    "kind": "art",
     "boxes": [
       {
-        "x": 0.4033,
-        "y": 0.1829,
-        "w": 0.5,
-        "h": 0.4146,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "loud-and-calm",
-    "name": "Loud and Calm",
-    "width": 1200,
-    "height": 900,
-    "tags": [
-      "argument",
-      "shouting",
-      "reply",
-      "unbothered",
-      "debate",
-      "two sides"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.0867,
-        "y": 0.0867,
-        "w": 0.3633,
-        "h": 0.2178,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.6208,
-        "y": 0.1333,
-        "w": 0.3083,
-        "h": 0.1667,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "paperwork-picnic",
-    "name": "Paperwork Picnic",
-    "width": 1200,
-    "height": 900,
-    "tags": [
-      "fire",
-      "deadline",
-      "ignore",
-      "calm",
-      "burnout",
-      "work"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.05,
+        "x": 0.02,
         "y": 0.04,
-        "w": 0.9,
-        "h": 0.1667
-      },
-      {
-        "x": 0.05,
-        "y": 0.8578,
-        "w": 0.9,
-        "h": 0.1222
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "dish-tower",
-    "name": "The Dish Tower",
-    "width": 900,
-    "height": 1200,
-    "tags": [
-      "huge task",
-      "overwhelmed",
-      "chores",
-      "too much",
-      "tiny",
-      "monday"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.3911,
-        "y": 0.6717,
-        "w": 0.4444,
-        "h": 0.1667,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.0333,
-        "y": 0.5083,
-        "w": 0.2778,
-        "h": 0.1583,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 30
-        }
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "do-not-open",
-    "name": "Do Not Open",
-    "width": 900,
-    "height": 1200,
-    "tags": [
-      "door",
-      "hide",
-      "secret",
-      "avoid",
-      "problems",
-      "behind"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.2911,
-        "y": 0.2083,
-        "w": 0.4178,
-        "h": 0.2,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.0444,
-        "y": 0.8883,
-        "w": 0.9111,
-        "h": 0.0917,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "tiny-champion",
-    "name": "Tiny Champion",
-    "width": 1200,
-    "height": 900,
-    "tags": [
-      "podium",
-      "ranking",
-      "winner",
-      "top three",
-      "first place",
-      "competition"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.3767,
-        "y": 0.5933,
-        "w": 0.2467,
-        "h": 0.34,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.105,
-        "y": 0.7178,
-        "w": 0.2433,
-        "h": 0.2178,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.6517,
-        "y": 0.7733,
-        "w": 0.2417,
-        "h": 0.1622,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "three-am-fridge",
-    "name": "3 A.M. Fridge",
-    "width": 1200,
-    "height": 900,
-    "tags": [
-      "night",
-      "3 am",
-      "tired",
-      "snack",
-      "cannot sleep",
-      "thinking"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.03,
-        "y": 0.0444,
-        "w": 0.5333,
-        "h": 0.2111
+        "w": 0.38,
+        "h": 0.36
       },
       {
         "x": 0.03,
-        "y": 0.8733,
-        "w": 0.75,
-        "h": 0.1111
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.15
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "CC0-1.0",
+    "source": "https://clevelandart.org/art/2013.278",
+    "credit": "William Hogarth, The Laughing Audience, 1733, Cleveland Museum of Art"
   },
   {
-    "slug": "who-is-behind-the-curtain",
-    "name": "Suspicious Curtain",
+    "slug": "two-kittens-one-cake",
+    "name": "Two kittens, one cake",
     "width": 1200,
-    "height": 900,
+    "height": 911,
     "tags": [
-      "suspicious",
-      "peeking",
-      "hiding",
-      "watching",
-      "curtain",
-      "nosy"
+      "birthday",
+      "party",
+      "cake",
+      "awkward",
+      "kitten",
+      "vintage"
     ],
-    "kind": "doodle",
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.18
+      },
+      {
+        "x": 0.03,
+        "y": 0.85,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_birthday_cake.jpg",
+    "credit": "Harry Whittier Frees, The birthday cake, 1914, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "he-ordered-an-hour-ago",
+    "name": "He ordered an hour ago",
+    "width": 978,
+    "height": 1200,
+    "tags": [
+      "waiting",
+      "restaurant",
+      "impatient",
+      "cafe",
+      "service"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.1
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://clevelandart.org/art/1925.1409",
+    "credit": "Henri de Toulouse-Lautrec, Monsieur Boileau at the Café, 1893, Cleveland Museum of Art"
+  },
+  {
+    "slug": "mask-having-too-much-fun",
+    "name": "Mask having too much fun",
+    "width": 1200,
+    "height": 1079,
+    "tags": [
+      "mischief",
+      "grin",
+      "evil laugh",
+      "mask",
+      "theatre"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://clevelandart.org/art/1964.417",
+    "credit": "Unknown maker, Comic Mask, 1st-2nd century, Cleveland Museum of Art"
+  },
+  {
+    "slug": "kitten-improvising-dinner",
+    "name": "Kitten improvising dinner",
+    "width": 1165,
+    "height": 843,
+    "tags": [
+      "cooking",
+      "recipe",
+      "kitchen",
+      "guessing",
+      "kitten",
+      "vintage"
+    ],
+    "kind": "photo",
     "boxes": [
       {
         "x": 0.5,
-        "y": 0.2778,
-        "w": 0.4167,
-        "h": 0.3667
+        "y": 0.05,
+        "w": 0.47,
+        "h": 0.3
       },
       {
         "x": 0.03,
-        "y": 0.0444,
-        "w": 0.2833,
-        "h": 0.2111,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_cook_LCCN2013648269.jpg",
+    "credit": "Harry Whittier Frees, The cook, 1914, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "dancing-with-the-wrong-partners",
+    "name": "Dancing with the wrong partners",
+    "width": 1200,
+    "height": 773,
+    "tags": [
+      "dancing",
+      "awkward",
+      "party",
+      "couples",
+      "height"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/3102",
+    "credit": "Isaac Robert Cruikshank, Inconvenient Partners in Waltzing, 1817/19, Art Institute of Chicago"
+  },
+  {
+    "slug": "elephant-holding-up-the-whole-team",
+    "name": "Elephant holding up the whole team",
+    "width": 843,
+    "height": 656,
+    "tags": [
+      "elephant",
+      "strong",
+      "work",
+      "carrying",
+      "animal"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.03,
+        "w": 0.5,
+        "h": 0.22
+      },
+      {
+        "x": 0.02,
+        "y": 0.74,
+        "w": 0.42,
+        "h": 0.22
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/3997",
+    "credit": "Martin Schongauer, The Elephant, c. 1485, Art Institute of Chicago"
   },
   {
     "slug": "my-greatest-invention",
-    "name": "My Greatest Invention",
+    "name": "My greatest invention",
     "width": 1200,
     "height": 900,
     "tags": [
@@ -895,25 +5534,275 @@
     "credit": "Doodle Memes"
   },
   {
-    "slug": "long-queue",
-    "name": "The Long Queue",
+    "slug": "the-owl-committee",
+    "name": "The owl committee",
     "width": 1200,
-    "height": 640,
+    "height": 800,
     "tags": [
-      "queue",
-      "waiting",
-      "everyone",
-      "line",
-      "me too",
-      "patience"
+      "judging",
+      "panel",
+      "group",
+      "three",
+      "opinion",
+      "owl"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.18
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Screech_owls_(23294438469).jpg",
+    "credit": "Screech owls, 2015, Santa Monica Mountains National Recreation Area, via Wikimedia Commons"
+  },
+  {
+    "slug": "boat-that-ignored-the-forecast",
+    "name": "Boat that ignored the forecast",
+    "width": 843,
+    "height": 651,
+    "tags": [
+      "storm",
+      "sea",
+      "boat",
+      "waves",
+      "trouble"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.3,
+        "y": 0.03,
+        "w": 0.68,
+        "h": 0.17
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/4796",
+    "credit": "Joseph Mallord William Turner, Fishing Boats with Hucksters Bargaining for Fish, 1837–38, Art Institute of Chicago"
+  },
+  {
+    "slug": "photographer-going-too-far",
+    "name": "Photographer going too far",
+    "width": 977,
+    "height": 1200,
+    "tags": [
+      "camera",
+      "balloon",
+      "flying",
+      "effort",
+      "photo"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.66,
+        "y": 0.02,
+        "w": 0.32,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/13617",
+    "credit": "Honoré-Victorin Daumier, Nadar Elevating Photography to the Heights of Art, plate 367 from Souvenirs d’artistes, 1862, Art Institute of Chicago"
+  },
+  {
+    "slug": "bee-plotting-something",
+    "name": "Bee plotting something",
+    "width": 1023,
+    "height": 812,
+    "tags": [
+      "scheming",
+      "evil plan",
+      "staring",
+      "rubbing hands",
+      "bee",
+      "close up"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.13
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://www.flickr.com/photos/54563451@N08/8201398130",
+    "credit": "Sam Droege, Trachusa ridingsii, 2012, USGS Bee Inventory and Monitoring Lab, via Flickr"
+  },
+  {
+    "slug": "boss-with-one-cigar-and-no-plan",
+    "name": "Boss with one cigar and no plan",
+    "width": 766,
+    "height": 1200,
+    "tags": [
+      "boss",
+      "cigar",
+      "smug",
+      "hat",
+      "caricature"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.6,
+        "w": 0.42,
+        "h": 0.16
+      },
+      {
+        "x": 0.03,
+        "y": 0.83,
+        "w": 0.94,
+        "h": 0.15
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/15809",
+    "credit": "Claude Monet, Caricature of a Man with a Big Cigar, 1855/56, Art Institute of Chicago"
+  },
+  {
+    "slug": "frog-keeping-a-low-profile",
+    "name": "Frog keeping a low profile",
+    "width": 1200,
+    "height": 800,
+    "tags": [
+      "hiding",
+      "avoiding",
+      "lurking",
+      "low profile",
+      "frog"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.94,
+        "h": 0.22
+      },
+      {
+        "x": 0.03,
+        "y": 0.78,
+        "w": 0.94,
+        "h": 0.19
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bullfrog_4.jpg",
+    "credit": "Bullfrog, U.S. National Park Service, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-about-to-grab-the-last-slice",
+    "name": "Man about to grab the last slice",
+    "width": 804,
+    "height": 1200,
+    "tags": [
+      "angry",
+      "intense",
+      "hands",
+      "greedy",
+      "actor"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.08
+      },
+      {
+        "x": 0.02,
+        "y": 0.6,
+        "w": 0.42,
+        "h": 0.15
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/18765",
+    "credit": "Tōshūsai Sharaku, The actor Otani Oniji III as Edobei, 1794, Art Institute of Chicago"
+  },
+  {
+    "slug": "commute-in-the-rain",
+    "name": "Commute in the rain",
+    "width": 843,
+    "height": 655,
+    "tags": [
+      "rain",
+      "umbrella",
+      "commute",
+      "city",
+      "couple"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.18
+      },
+      {
+        "x": 0.02,
+        "y": 0.78,
+        "w": 0.48,
+        "h": 0.2
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/20684",
+    "credit": "Gustave Caillebotte, Paris Street; Rainy Day, 1877, Art Institute of Chicago"
+  },
+  {
+    "slug": "uneven-seesaw",
+    "name": "Uneven seesaw",
+    "width": 1200,
+    "height": 800,
+    "tags": [
+      "balance",
+      "outweighs",
+      "comparison",
+      "heavy",
+      "versus",
+      "importance"
     ],
     "kind": "doodle",
     "boxes": [
       {
-        "x": 0.765,
-        "y": 0.1219,
-        "w": 0.1967,
-        "h": 0.1625,
+        "x": 0.0417,
+        "y": 0.045,
+        "w": 0.3833,
+        "h": 0.25,
         "style": {
           "color": "#333333",
           "effect": "none",
@@ -922,10 +5811,10 @@
         }
       },
       {
-        "x": 0.0417,
-        "y": 0.0938,
-        "w": 0.325,
-        "h": 0.25,
+        "x": 0.6333,
+        "y": 0.7,
+        "w": 0.3333,
+        "h": 0.2,
         "style": {
           "color": "#333333",
           "effect": "none",
@@ -939,8 +5828,791 @@
     "credit": "Doodle Memes"
   },
   {
+    "slug": "prairie-dog-guarding-a-snack",
+    "name": "Prairie dog guarding a snack",
+    "width": 896,
+    "height": 1200,
+    "tags": [
+      "snack",
+      "eating",
+      "staring",
+      "mine",
+      "prairie dog"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.09
+      },
+      {
+        "x": 0.03,
+        "y": 0.88,
+        "w": 0.94,
+        "h": 0.11
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cynomys_ludovicianus_(3).jpg",
+    "credit": "Tim Vickers, Black-tailed prairie dog, via Wikimedia Commons"
+  },
+  {
+    "slug": "two-men-in-the-wrong-boat",
+    "name": "Two men in the wrong boat",
+    "width": 843,
+    "height": 518,
+    "tags": [
+      "storm",
+      "sea",
+      "work",
+      "struggle",
+      "boat"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/25865",
+    "credit": "Winslow Homer, The Herring Net, 1885, Art Institute of Chicago"
+  },
+  {
+    "slug": "early-for-once",
+    "name": "Early for once",
+    "width": 843,
+    "height": 584,
+    "tags": [
+      "alone",
+      "waiting",
+      "park",
+      "bench",
+      "quiet"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.18
+      },
+      {
+        "x": 0.28,
+        "y": 0.72,
+        "w": 0.7,
+        "h": 0.25
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/28849",
+    "credit": "William Merritt Chase, A City Park, c. 1887, Art Institute of Chicago"
+  },
+  {
+    "slug": "nobody-in-the-waiting-room",
+    "name": "Nobody in the waiting room",
+    "width": 1200,
+    "height": 930,
+    "tags": [
+      "waiting",
+      "empty",
+      "quiet",
+      "room",
+      "nobody",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HnEwaiting_room.jpg",
+    "credit": "Harris & Ewing, Studio waiting room, 1910s, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "friends-handling-it-badly",
+    "name": "Friends handling it badly",
+    "width": 843,
+    "height": 871,
+    "tags": [
+      "friends",
+      "helping",
+      "party",
+      "tired",
+      "crowd"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.19
+      },
+      {
+        "x": 0.03,
+        "y": 0.85,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/42551",
+    "credit": "Frederick Barnard, Two Gentlemen Helping a Drunk, 1880/96, Art Institute of Chicago"
+  },
+  {
+    "slug": "cat-off-duty",
+    "name": "Cat off duty",
+    "width": 900,
+    "height": 1200,
+    "tags": [
+      "sleeping",
+      "nap",
+      "tired",
+      "weekend",
+      "cat",
+      "cosy"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.1
+      },
+      {
+        "x": 0.03,
+        "y": 0.85,
+        "w": 0.94,
+        "h": 0.13
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_tabby_persian_cat_sleeping_on_a_couch.png",
+    "credit": "TheOmniCommie, Orange tabby Persian cat sleeping on a couch, 2024, via Wikimedia Commons"
+  },
+  {
+    "slug": "pigs-on-a-wellness-day",
+    "name": "Pigs on a wellness day",
+    "width": 927,
+    "height": 507,
+    "tags": [
+      "pigs",
+      "sleeping",
+      "lazy",
+      "nap",
+      "weekend"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.05,
+        "w": 0.94,
+        "h": 0.3
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/45665",
+    "credit": "Charles Émile Jacque, Four Sleeping Pigs, 1850, Art Institute of Chicago"
+  },
+  {
+    "slug": "everyone-forgot-an-umbrella",
+    "name": "Everyone forgot an umbrella",
+    "width": 1130,
+    "height": 828,
+    "tags": [
+      "rain",
+      "umbrella",
+      "running",
+      "street",
+      "weather"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.17
+      },
+      {
+        "x": 0.03,
+        "y": 0.81,
+        "w": 0.94,
+        "h": 0.17
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/52822",
+    "credit": "Félix Edouard Vallotton, The Shower, 1894, Art Institute of Chicago"
+  },
+  {
+    "slug": "one-long-day",
+    "name": "One long day",
+    "width": 800,
+    "height": 1200,
+    "tags": [
+      "morning noon night",
+      "three stages",
+      "day",
+      "tired",
+      "timeline",
+      "strip"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.5,
+        "y": 0.0467,
+        "w": 0.425,
+        "h": 0.2633,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.5,
+        "y": 0.3683,
+        "w": 0.425,
+        "h": 0.2633,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.5,
+        "y": 0.69,
+        "w": 0.425,
+        "h": 0.2633,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "clerk-on-a-short-break",
+    "name": "Clerk on a short break",
+    "width": 1200,
+    "height": 832,
+    "tags": [
+      "sleeping",
+      "nap",
+      "break",
+      "tired",
+      "work",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.15
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clerk_R._R._Wallace_asleep_on_the_quarterdeck_of_HMS_%27Aurora%27_(1913)._RMG_N22880.jpg",
+    "credit": "Geoffroy William Winsmore Hooper, Clerk R. R. Wallace asleep on the quarterdeck of HMS Aurora, 1916, Royal Museums Greenwich, via Wikimedia Commons"
+  },
+  {
+    "slug": "ghost-stories-zero-sleep",
+    "name": "Ghost stories, zero sleep",
+    "width": 691,
+    "height": 454,
+    "tags": [
+      "scared",
+      "reading",
+      "story",
+      "candle",
+      "friends"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.14
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/61485",
+    "credit": "James Gillray, Tales of Wonder!, published February 1, 1802, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-who-read-your-message",
+    "name": "Man who read your message",
+    "width": 573,
+    "height": 699,
+    "tags": [
+      "side-eye",
+      "judging",
+      "hat",
+      "smug",
+      "unimpressed"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.085
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/62560",
+    "credit": "Francisco José de Goya y Lucientes, Francisco Goya y Lucientes, Painter, plate one from Los Caprichos, 1797/99, Art Institute of Chicago"
+  },
+  {
+    "slug": "small-devil-big-complaint",
+    "name": "Small devil, big complaint",
+    "width": 1200,
+    "height": 927,
+    "tags": [
+      "angry",
+      "shouting",
+      "complaint",
+      "tantrum",
+      "tasmanian devil"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.18
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ZooParc_de_Beauval_Sarcophilus_harrisii_11082019_07_1205.jpg",
+    "credit": "Vassil, Tasmanian devil at ZooParc de Beauval, 2019, via Wikimedia Commons"
+  },
+  {
+    "slug": "helping-by-watching",
+    "name": "Helping by watching",
+    "width": 843,
+    "height": 1081,
+    "tags": [
+      "painting",
+      "lazy",
+      "watching",
+      "helping",
+      "couple"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.13
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/69780",
+    "credit": "John Singer Sargent, The Fountain, Villa Torlonia, Frascati, Italy, 1907, Art Institute of Chicago"
+  },
+  {
+    "slug": "lady-with-excellent-gossip",
+    "name": "Lady with excellent gossip",
+    "width": 843,
+    "height": 1120,
+    "tags": [
+      "smug",
+      "rich",
+      "collar",
+      "knowing",
+      "woman"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.095
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/78591",
+    "credit": "Frans Pourbus, the Younger, Marie de’ Medici, 1616, Art Institute of Chicago"
+  },
+  {
+    "slug": "cat-with-a-furious-selfie",
+    "name": "Cat with a furious selfie",
+    "width": 900,
+    "height": 1200,
+    "tags": [
+      "angry",
+      "selfie",
+      "hissing",
+      "shouting",
+      "cat",
+      "phone"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angry_cat_by_Juliet_van_Ree.jpg",
+    "credit": "Juliet van Ree, Angry cat, 2017, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-reading-the-full-terms",
+    "name": "Man reading the full terms",
+    "width": 843,
+    "height": 1141,
+    "tags": [
+      "reading",
+      "terms",
+      "paper",
+      "serious",
+      "old"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.12,
+        "y": 0.27,
+        "w": 0.4,
+        "h": 0.22,
+        "rotation": 14,
+        "style": {
+          "color": "#1f1f1f",
+          "effect": "none",
+          "allCaps": false
+        }
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/86235",
+    "credit": "Tōshūsai Sharaku, The theater manager Shinozuka Uraemon reading the program for the Miayako Theater, 1794, Art Institute of Chicago"
+  },
+  {
+    "slug": "laundry-lecture",
+    "name": "The laundry lecture",
+    "width": 1200,
+    "height": 820,
+    "tags": [
+      "talk",
+      "lesson",
+      "explain",
+      "presentation",
+      "opinion",
+      "board"
+    ],
+    "kind": "doodle",
+    "boxes": [
+      {
+        "x": 0.4033,
+        "y": 0.1829,
+        "w": 0.5,
+        "h": 0.4146,
+        "style": {
+          "color": "#333333",
+          "effect": "none",
+          "font": "neucha",
+          "allCaps": false
+        }
+      }
+    ],
+    "license": "MIT",
+    "source": "",
+    "credit": "Doodle Memes"
+  },
+  {
+    "slug": "kittens-in-the-sewing-box",
+    "name": "Kittens in the sewing box",
+    "width": 1165,
+    "height": 882,
+    "tags": [
+      "mischief",
+      "guilty",
+      "caught",
+      "craft",
+      "kitten",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.94,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.83,
+        "w": 0.94,
+        "h": 0.15
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mischief_makers_LCCN2013648268.jpg",
+    "credit": "Harry Whittier Frees, Mischief makers, 1915, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "man-posing-in-light-drizzle",
+    "name": "Man posing in light drizzle",
+    "width": 843,
+    "height": 1059,
+    "tags": [
+      "dramatic",
+      "posing",
+      "handsome",
+      "coat",
+      "weather"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.34,
+        "h": 0.22
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/87056",
+    "credit": "baron François Pascal Simon Gérard, Monsieur Tortoni, c. 1820, Art Institute of Chicago"
+  },
+  {
+    "slug": "man-who-just-heard-the-price",
+    "name": "Man who just heard the price",
+    "width": 800,
+    "height": 1200,
+    "tags": [
+      "shock",
+      "price",
+      "frown",
+      "actor",
+      "worried"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.08
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/89856",
+    "credit": "Tōshūsai Sharaku, The actor Bando Mitsugoro II as Ishii Genzo, 1794, Art Institute of Chicago"
+  },
+  {
+    "slug": "kittens-tangled-in-the-plan",
+    "name": "Kittens tangled in the plan",
+    "width": 1165,
+    "height": 877,
+    "tags": [
+      "tangled",
+      "mess",
+      "chaos",
+      "project",
+      "teamwork",
+      "kitten",
+      "vintage"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.05,
+        "w": 0.94,
+        "h": 0.26
+      },
+      {
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_entanglement_LCCN2013648272.jpg",
+    "credit": "Harry Whittier Frees, The entanglement, 1914, Library of Congress, via Wikimedia Commons"
+  },
+  {
+    "slug": "teacher-losing-the-room",
+    "name": "Teacher losing the room",
+    "width": 1130,
+    "height": 925,
+    "tags": [
+      "teacher",
+      "class",
+      "explaining",
+      "school",
+      "bored"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.5,
+        "y": 0.03,
+        "w": 0.48,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.83,
+        "w": 0.94,
+        "h": 0.15
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/96194",
+    "credit": "Honoré-Victorin Daumier, \"- Tomorrow we will study Saturn. I want you to pay special attention to this great planet.... which in all likelihood you will never in your life have the opportunity to see!,\" plate 18 from Professeurs Et Moutards, 1846, Art Institute of Chicago"
+  },
+  {
+    "slug": "pika-with-a-big-dream",
+    "name": "Pika with a big dream",
+    "width": 1200,
+    "height": 816,
+    "tags": [
+      "hopeful",
+      "dreaming",
+      "looking up",
+      "inspired",
+      "pika"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.04,
+        "w": 0.46,
+        "h": 0.32
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pika_on_Rocks_(50365870827).jpg",
+    "credit": "Pika on rocks, 2020, Great Sand Dunes National Park and Preserve, via Wikimedia Commons"
+  },
+  {
     "slug": "just-popping-to-the-shop",
-    "name": "Just Popping to the Shop",
+    "name": "Just popping to the shop",
     "width": 1200,
     "height": 1200,
     "tags": [
@@ -1012,491 +6684,257 @@
     "credit": "Doodle Memes"
   },
   {
-    "slug": "the-scenic-route",
-    "name": "The Scenic Route",
-    "width": 1200,
-    "height": 900,
+    "slug": "bee-before-coffee",
+    "name": "Bee before coffee",
+    "width": 1024,
+    "height": 683,
     "tags": [
-      "map",
-      "detour",
-      "simple",
-      "complicated",
-      "journey",
-      "directions"
+      "tired",
+      "morning",
+      "messy hair",
+      "coffee",
+      "bee",
+      "close up"
     ],
-    "kind": "doodle",
+    "kind": "photo",
     "boxes": [
       {
-        "x": 0.0583,
-        "y": 0.8,
-        "w": 0.25,
-        "h": 0.1222,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.01,
+        "w": 0.94,
+        "h": 0.12
       },
       {
-        "x": 0.4267,
-        "y": 0.8,
-        "w": 0.25,
-        "h": 0.1222,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.3417,
-        "y": 0.3244,
-        "w": 0.3,
-        "h": 0.1889,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.84,
+        "w": 0.94,
+        "h": 0.14
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "PDM-1.0",
+    "source": "https://www.flickr.com/photos/54563451@N08/12542687695",
+    "credit": "Sam Droege, Megachile gemula, 2014, USGS Bee Inventory and Monitoring Lab, via Flickr"
   },
   {
-    "slug": "snack-decision",
-    "name": "The Snack Decision",
-    "width": 960,
+    "slug": "man-who-smelled-the-leftovers",
+    "name": "Man who smelled the leftovers",
+    "width": 737,
     "height": 1200,
     "tags": [
-      "vending machine",
-      "options",
-      "pick one",
-      "choices",
-      "none of these",
-      "shop"
+      "nose",
+      "suspicious",
+      "smell",
+      "hat",
+      "caricature"
     ],
-    "kind": "doodle",
+    "kind": "art",
     "boxes": [
       {
-        "x": 0.1,
-        "y": 0.0633,
-        "w": 0.4896,
-        "h": 0.0867,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.02,
+        "y": 0.54,
+        "w": 0.36,
+        "h": 0.2
       },
       {
-        "x": 0.1021,
-        "y": 0.3117,
-        "w": 0.2271,
-        "h": 0.0517,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 24
-        }
-      },
-      {
-        "x": 0.3438,
-        "y": 0.3117,
-        "w": 0.2271,
-        "h": 0.0517,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 24
-        }
-      },
-      {
-        "x": 0.1021,
-        "y": 0.4983,
-        "w": 0.2271,
-        "h": 0.0517,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 24
-        }
-      },
-      {
-        "x": 0.3438,
-        "y": 0.4983,
-        "w": 0.2271,
-        "h": 0.0517,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 24
-        }
-      },
-      {
-        "x": 0.1021,
-        "y": 0.685,
-        "w": 0.2271,
-        "h": 0.0517,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 24
-        }
-      },
-      {
-        "x": 0.3438,
-        "y": 0.685,
-        "w": 0.2271,
-        "h": 0.0517,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 24
-        }
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/113092",
+    "credit": "Claude Monet, Caricature of a Man with a Large Nose, 1855/56, Art Institute of Chicago"
   },
   {
-    "slug": "typing-bubbles",
-    "name": "Typing Bubbles",
-    "width": 800,
+    "slug": "man-looking-for-his-keys",
+    "name": "Man looking for his keys",
+    "width": 829,
     "height": 1200,
     "tags": [
-      "chat",
-      "text message",
-      "conversation",
-      "phone",
-      "reply",
-      "typing"
+      "hands in pockets",
+      "walking",
+      "lost",
+      "grumpy",
+      "man"
     ],
-    "kind": "doodle",
+    "kind": "art",
     "boxes": [
       {
-        "x": 0.285,
-        "y": 0.08,
-        "w": 0.5,
-        "h": 0.07,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "align": "left"
-        }
-      },
-      {
-        "x": 0.145,
-        "y": 0.21,
-        "w": 0.5,
-        "h": 0.1083,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.3625,
-        "y": 0.3667,
-        "w": 0.4875,
-        "h": 0.1083,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.145,
-        "y": 0.5233,
-        "w": 0.5,
-        "h": 0.1083,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.3625,
-        "y": 0.68,
-        "w": 0.4875,
-        "h": 0.1083,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "under-the-rug",
-    "name": "Under the Rug",
-    "width": 1200,
-    "height": 900,
-    "tags": [
-      "hiding",
-      "problems",
-      "avoid",
-      "clean",
-      "nothing to see",
-      "later"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.4667,
-        "y": 0.4778,
-        "w": 0.3833,
-        "h": 0.2222
-      },
-      {
-        "x": 0.0333,
+        "x": 0.02,
         "y": 0.04,
-        "w": 0.9333,
-        "h": 0.1444,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "w": 0.36,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.8,
+        "w": 0.94,
+        "h": 0.18
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/122399",
+    "credit": "Honoré-Victorin Daumier, Mr. Vieux-Niais, plate 278 from Célébrités de la Caricature, 1833, Art Institute of Chicago"
   },
   {
-    "slug": "watering-the-weed",
-    "name": "Watering the Weed",
+    "slug": "burro-mid-punchline",
+    "name": "Burro mid-punchline",
     "width": 1200,
-    "height": 900,
+    "height": 665,
     "tags": [
-      "priorities",
-      "neglect",
-      "ignored",
-      "attention",
-      "wrong one",
-      "garden"
+      "laughing",
+      "joke",
+      "smiling",
+      "donkey",
+      "burro"
     ],
-    "kind": "doodle",
+    "kind": "photo",
     "boxes": [
       {
-        "x": 0.0517,
-        "y": 0.7356,
-        "w": 0.2183,
-        "h": 0.1444,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.02,
+        "y": 0.04,
+        "w": 0.46,
+        "h": 0.26
       },
       {
-        "x": 0.705,
-        "y": 0.7356,
-        "w": 0.2417,
-        "h": 0.1444,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.3167,
-        "y": 0.0444,
-        "w": 0.3333,
-        "h": 0.1444,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.76,
+        "w": 0.62,
+        "h": 0.21
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_smiling_burro_in_SN_by_Daniel_Hackett_(25019336811).jpg",
+    "credit": "Daniel Hackett, A smiling burro, 2014, Bureau of Land Management, Nevada, via Wikimedia Commons"
   },
   {
-    "slug": "uneven-seesaw",
-    "name": "Uneven Seesaw",
-    "width": 1200,
-    "height": 800,
-    "tags": [
-      "balance",
-      "outweighs",
-      "comparison",
-      "heavy",
-      "versus",
-      "importance"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.0417,
-        "y": 0.045,
-        "w": 0.3833,
-        "h": 0.25,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.6333,
-        "y": 0.7,
-        "w": 0.3333,
-        "h": 0.2,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "too-many-balls",
-    "name": "Too Many Balls",
-    "width": 1000,
+    "slug": "donkey-getting-a-flattering-portrait",
+    "name": "Donkey getting a flattering portrait",
+    "width": 832,
     "height": 1200,
     "tags": [
-      "juggling",
-      "multitasking",
-      "busy",
-      "work life",
-      "dropping",
-      "stress"
+      "donkey",
+      "portrait",
+      "vain",
+      "flattery",
+      "painting"
     ],
-    "kind": "doodle",
+    "kind": "art",
     "boxes": [
       {
-        "x": 0.068,
-        "y": 0.31,
-        "w": 0.176,
-        "h": 0.1083,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 30
-        }
+        "x": 0.42,
+        "y": 0.02,
+        "w": 0.56,
+        "h": 0.15
       },
       {
-        "x": 0.196,
-        "y": 0.125,
-        "w": 0.176,
-        "h": 0.1083,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 30
-        }
-      },
-      {
-        "x": 0.412,
-        "y": 0.055,
-        "w": 0.176,
-        "h": 0.1083,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 30
-        }
-      },
-      {
-        "x": 0.628,
-        "y": 0.125,
-        "w": 0.176,
-        "h": 0.1083,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 30
-        }
-      },
-      {
-        "x": 0.756,
-        "y": 0.31,
-        "w": 0.176,
-        "h": 0.1083,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 30
-        }
-      },
-      {
-        "x": 0.732,
-        "y": 0.85,
-        "w": 0.172,
-        "h": 0.07,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 30
-        }
+        "x": 0.04,
+        "y": 0.84,
+        "w": 0.92,
+        "h": 0.14
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/123802",
+    "credit": "Francisco José de Goya y Lucientes, Neither more nor less, plate 41 from Los Caprichos, 1797/99, Art Institute of Chicago"
+  },
+  {
+    "slug": "dog-built-like-a-potato",
+    "name": "Dog built like a potato",
+    "width": 843,
+    "height": 679,
+    "tags": [
+      "dog",
+      "grinning",
+      "round",
+      "happy",
+      "proud"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.32,
+        "y": 0.03,
+        "w": 0.27,
+        "h": 0.22
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/136952",
+    "credit": "Colima, Figure of a Dog, 1–200 CE, Art Institute of Chicago"
+  },
+  {
+    "slug": "prairie-dogs-on-lookout",
+    "name": "Prairie dogs on lookout",
+    "width": 1025,
+    "height": 1200,
+    "tags": [
+      "lookout",
+      "watching",
+      "suspicious",
+      "neighbours",
+      "prairie dog"
+    ],
+    "kind": "photo",
+    "boxes": [
+      {
+        "x": 0.48,
+        "y": 0.03,
+        "w": 0.5,
+        "h": 0.24
+      },
+      {
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
+      }
+    ],
+    "license": "PDM-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cynomys_ludovicianus_(4).jpg",
+    "credit": "Tim Vickers, Black-tailed prairie dogs, via Wikimedia Commons"
+  },
+  {
+    "slug": "cows-who-noticed-you",
+    "name": "Cows who noticed you",
+    "width": 843,
+    "height": 1120,
+    "tags": [
+      "cow",
+      "staring",
+      "awkward",
+      "farm",
+      "suspicious"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.04,
+        "y": 0.03,
+        "w": 0.92,
+        "h": 0.22
+      },
+      {
+        "x": 0.04,
+        "y": 0.87,
+        "w": 0.92,
+        "h": 0.11
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/146953",
+    "credit": "Paulus Potter, Two Cows and a Young Bull beside a Fence in a Meadow, 1647, Art Institute of Chicago"
   },
   {
     "slug": "patience-meter",
-    "name": "Patience Meter",
+    "name": "Patience meter",
     "width": 1200,
     "height": 900,
     "tags": [
@@ -1583,329 +7021,127 @@
     "credit": "Doodle Memes"
   },
   {
-    "slug": "so-many-signs",
-    "name": "So Many Signs",
-    "width": 900,
-    "height": 1200,
-    "tags": [
-      "directions",
-      "confused",
-      "decision",
-      "options",
-      "lost",
-      "signpost"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.2578,
-        "y": 0.0933,
-        "w": 0.4778,
-        "h": 0.0833,
-        "rotation": -3,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.2689,
-        "y": 0.2433,
-        "w": 0.4778,
-        "h": 0.0833,
-        "rotation": 4,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.2289,
-        "y": 0.3933,
-        "w": 0.4778,
-        "h": 0.0833,
-        "rotation": -2,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.28,
-        "y": 0.5433,
-        "w": 0.4556,
-        "h": 0.0833,
-        "rotation": 5,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "wheel-of-excuses",
-    "name": "Wheel of Excuses",
-    "width": 1200,
-    "height": 1200,
-    "tags": [
-      "wheel",
-      "spin",
-      "random",
-      "excuses",
-      "pick one",
-      "decide"
-    ],
-    "kind": "doodle",
-    "boxes": [
-      {
-        "x": 0.375,
-        "y": 0.1958,
-        "w": 0.25,
-        "h": 0.1167,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.6167,
-        "y": 0.3358,
-        "w": 0.25,
-        "h": 0.1167,
-        "rotation": -30,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.6167,
-        "y": 0.615,
-        "w": 0.25,
-        "h": 0.1167,
-        "rotation": 30,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.375,
-        "y": 0.7542,
-        "w": 0.25,
-        "h": 0.1167,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.1333,
-        "y": 0.615,
-        "w": 0.25,
-        "h": 0.1167,
-        "rotation": -30,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.1333,
-        "y": 0.3358,
-        "w": 0.25,
-        "h": 0.1167,
-        "rotation": 30,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      }
-    ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
-  },
-  {
-    "slug": "couch-confession",
-    "name": "Couch Confession",
+    "slug": "ringing-the-bell-for-help",
+    "name": "Ringing the bell for help",
     "width": 1200,
     "height": 900,
     "tags": [
-      "therapy",
-      "confession",
-      "listening",
-      "couch",
-      "problems",
-      "advice"
+      "help",
+      "service",
+      "waiting",
+      "attention",
+      "bell",
+      "desk"
     ],
-    "kind": "doodle",
+    "kind": "photo",
     "boxes": [
       {
-        "x": 0.075,
-        "y": 0.0867,
-        "w": 0.4667,
-        "h": 0.2556,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.2
       },
       {
-        "x": 0.6717,
-        "y": 0.1156,
-        "w": 0.25,
-        "h": 0.1556,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.82,
+        "w": 0.94,
+        "h": 0.16
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Waiting_room_bell.jpg",
+    "credit": "MarkBuckawicki, Waiting room bell, 2015, via Wikimedia Commons"
   },
   {
-    "slug": "one-long-day",
-    "name": "One Long Day",
-    "width": 800,
+    "slug": "monkey-on-a-mission",
+    "name": "Monkey on a mission",
+    "width": 843,
+    "height": 691,
+    "tags": [
+      "monkey",
+      "determined",
+      "walking",
+      "errand"
+    ],
+    "kind": "art",
+    "boxes": [
+      {
+        "x": 0.5,
+        "y": 0.07,
+        "w": 0.44,
+        "h": 0.18
+      },
+      {
+        "x": 0.05,
+        "y": 0.83,
+        "w": 0.9,
+        "h": 0.14
+      }
+    ],
+    "license": "CC0-1.0",
+    "source": "https://www.artic.edu/artworks/210511",
+    "credit": "Unknown maker, A Monumental Portrait of a Monkey, c. 1705–1710, Art Institute of Chicago"
+  },
+  {
+    "slug": "helmet-with-a-bad-attitude",
+    "name": "Helmet with a bad attitude",
+    "width": 960,
     "height": 1200,
     "tags": [
-      "morning noon night",
-      "three stages",
-      "day",
-      "tired",
-      "timeline",
-      "strip"
+      "grumpy",
+      "armour",
+      "grimace",
+      "medieval",
+      "unimpressed"
     ],
-    "kind": "doodle",
+    "kind": "art",
     "boxes": [
       {
-        "x": 0.5,
-        "y": 0.0467,
-        "w": 0.425,
-        "h": 0.2633,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.02,
+        "w": 0.94,
+        "h": 0.14
       },
       {
-        "x": 0.5,
-        "y": 0.3683,
-        "w": 0.425,
-        "h": 0.2633,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
-      },
-      {
-        "x": 0.5,
-        "y": 0.69,
-        "w": 0.425,
-        "h": 0.2633,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.86,
+        "w": 0.94,
+        "h": 0.12
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "CC0-1.0",
+    "source": "https://clevelandart.org/art/1916.1646",
+    "credit": "Unknown maker, Closed Sallet with Grotesque Face, about 1500, Cleveland Museum of Art"
   },
   {
-    "slug": "recipe-for-trouble",
-    "name": "Recipe for Trouble",
-    "width": 1200,
-    "height": 700,
+    "slug": "reading-the-terms-and-conditions",
+    "name": "Reading the terms and conditions",
+    "width": 1039,
+    "height": 1200,
     "tags": [
-      "recipe",
-      "plus",
-      "equals",
-      "combination",
-      "result",
-      "mix"
+      "reading",
+      "tired",
+      "boring",
+      "study",
+      "exhausted"
     ],
-    "kind": "doodle",
+    "kind": "art",
     "boxes": [
       {
-        "x": 0.06,
-        "y": 0.4371,
-        "w": 0.1717,
-        "h": 0.2143,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 30
-        }
+        "x": 0.03,
+        "y": 0.03,
+        "w": 0.94,
+        "h": 0.2
       },
       {
-        "x": 0.335,
-        "y": 0.4371,
-        "w": 0.1717,
-        "h": 0.2143,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false,
-          "maxSize": 30
-        }
-      },
-      {
-        "x": 0.0333,
-        "y": 0.0343,
-        "w": 0.5333,
-        "h": 0.1657,
-        "style": {
-          "color": "#333333",
-          "effect": "none",
-          "font": "neucha",
-          "allCaps": false
-        }
+        "x": 0.03,
+        "y": 0.74,
+        "w": 0.94,
+        "h": 0.22
       }
     ],
-    "license": "MIT",
-    "source": "",
-    "credit": "Doodle Memes"
+    "license": "CC0-1.0",
+    "source": "https://clevelandart.org/art/2025.142.a",
+    "credit": "Ferdinand Bol, An Old Man Seated at a Table, His Head Resting on His Right Hand, about 1630s, Cleveland Museum of Art"
   }
 ]

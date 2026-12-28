@@ -8,7 +8,7 @@ const RAD = Math.PI / 180;
 export const setB: Scene[] = [
   {
     slug: "my-greatest-invention",
-    name: "My Greatest Invention",
+    name: "My greatest invention",
     w: 1200,
     h: 900,
     tags: ["invention", "bad idea", "proud", "solution", "machine", "work"],
@@ -64,7 +64,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "long-queue",
-    name: "The Long Queue",
+    name: "The long queue",
     w: 1200,
     h: 640,
     tags: ["queue", "waiting", "everyone", "line", "me too", "patience"],
@@ -97,7 +97,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "just-popping-to-the-shop",
-    name: "Just Popping to the Shop",
+    name: "Just popping to the shop",
     w: 1100,
     h: 1100,
     tags: ["shopping", "basket", "ingredients", "essentials", "starter pack", "things"],
@@ -142,7 +142,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "the-scenic-route",
-    name: "The Scenic Route",
+    name: "The scenic route",
     w: 1200,
     h: 900,
     tags: ["map", "detour", "simple", "complicated", "journey", "directions"],
@@ -191,7 +191,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "snack-decision",
-    name: "The Snack Decision",
+    name: "The snack decision",
     w: 960,
     h: 1200,
     tags: ["vending machine", "options", "pick one", "choices", "none of these", "shop"],
@@ -248,7 +248,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "typing-bubbles",
-    name: "Typing Bubbles",
+    name: "Typing bubbles",
     w: 800,
     h: 1200,
     tags: ["chat", "text message", "conversation", "phone", "reply", "typing"],
@@ -285,7 +285,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "under-the-rug",
-    name: "Under the Rug",
+    name: "Under the rug",
     w: 1200,
     h: 900,
     tags: ["hiding", "problems", "avoid", "clean", "nothing to see", "later"],
@@ -328,7 +328,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "watering-the-weed",
-    name: "Watering the Weed",
+    name: "Watering the weed",
     w: 1200,
     h: 900,
     tags: ["priorities", "neglect", "ignored", "attention", "wrong one", "garden"],
@@ -382,7 +382,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "uneven-seesaw",
-    name: "Uneven Seesaw",
+    name: "Uneven seesaw",
     w: 1200,
     h: 800,
     tags: ["balance", "outweighs", "comparison", "heavy", "versus", "importance"],
@@ -411,7 +411,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "too-many-balls",
-    name: "Too Many Balls",
+    name: "Too many balls",
     w: 1000,
     h: 1200,
     tags: ["juggling", "multitasking", "busy", "work life", "dropping", "stress"],
@@ -444,7 +444,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "patience-meter",
-    name: "Patience Meter",
+    name: "Patience meter",
     w: 1200,
     h: 900,
     tags: ["meter", "gauge", "stress level", "annoyed", "limit", "scale"],
@@ -481,7 +481,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "so-many-signs",
-    name: "So Many Signs",
+    name: "So many signs",
     w: 900,
     h: 1200,
     tags: ["directions", "confused", "decision", "options", "lost", "signpost"],
@@ -518,7 +518,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "wheel-of-excuses",
-    name: "Wheel of Excuses",
+    name: "Wheel of excuses",
     w: 1200,
     h: 1200,
     tags: ["wheel", "spin", "random", "excuses", "pick one", "decide"],
@@ -550,7 +550,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "couch-confession",
-    name: "Couch Confession",
+    name: "Couch confession",
     w: 1200,
     h: 900,
     tags: ["therapy", "confession", "listening", "couch", "problems", "advice"],
@@ -596,7 +596,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "one-long-day",
-    name: "One Long Day",
+    name: "One long day",
     w: 800,
     h: 1200,
     tags: ["morning noon night", "three stages", "day", "tired", "timeline", "strip"],
@@ -637,7 +637,7 @@ export const setB: Scene[] = [
   },
   {
     slug: "recipe-for-trouble",
-    name: "Recipe for Trouble",
+    name: "Recipe for trouble",
     w: 1200,
     h: 700,
     tags: ["recipe", "plus", "equals", "combination", "result", "mix"],

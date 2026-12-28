@@ -1,7 +1,7 @@
 [
   {
     "slug": "this-parcel-please",
-    "name": "This Parcel, Please",
+    "name": "This parcel, please",
     "tags": [
       "choice",
       "favourite",
@@ -40,7 +40,7 @@
   },
   {
     "slug": "kite-day",
-    "name": "Kite Day: Plan and Result",
+    "name": "Kite day: plan and result",
     "tags": [
       "plan",
       "reality",
@@ -78,7 +78,7 @@
   },
   {
     "slug": "down-the-stairs",
-    "name": "Down the Stairs",
+    "name": "Down the stairs",
     "tags": [
       "steps",
       "getting worse",
@@ -140,7 +140,7 @@
   },
   {
     "slug": "one-big-slice",
-    "name": "One Big Slice",
+    "name": "One big slice",
     "tags": [
       "pie chart",
       "chart",
@@ -178,7 +178,7 @@
   },
   {
     "slug": "off-the-page",
-    "name": "Off the Page",
+    "name": "Off the page",
     "tags": [
       "line chart",
       "graph",
@@ -217,7 +217,7 @@
   },
   {
     "slug": "squeezed-in-the-middle",
-    "name": "Squeezed in the Middle",
+    "name": "Squeezed in the middle",
     "tags": [
       "overlap",
       "circles",
@@ -268,7 +268,7 @@
   },
   {
     "slug": "nine-moods",
-    "name": "Nine Moods",
+    "name": "Nine moods",
     "tags": [
       "grid",
       "mood",
@@ -399,7 +399,7 @@
   },
   {
     "slug": "sleepy-list",
-    "name": "The Sleepy List",
+    "name": "The sleepy list",
     "tags": [
       "to-do",
       "list",
@@ -481,7 +481,7 @@
   },
   {
     "slug": "laundry-lecture",
-    "name": "The Laundry Lecture",
+    "name": "The laundry lecture",
     "tags": [
       "talk",
       "lesson",
@@ -507,7 +507,7 @@
   },
   {
     "slug": "loud-and-calm",
-    "name": "Loud and Calm",
+    "name": "Loud and calm",
     "tags": [
       "argument",
       "shouting",
@@ -544,34 +544,8 @@
     ]
   },
   {
-    "slug": "paperwork-picnic",
-    "name": "Paperwork Picnic",
-    "tags": [
-      "fire",
-      "deadline",
-      "ignore",
-      "calm",
-      "burnout",
-      "work"
-    ],
-    "boxes": [
-      {
-        "x": 0.05,
-        "y": 0.04,
-        "w": 0.9,
-        "h": 0.1667
-      },
-      {
-        "x": 0.05,
-        "y": 0.8578,
-        "w": 0.9,
-        "h": 0.1222
-      }
-    ]
-  },
-  {
     "slug": "dish-tower",
-    "name": "The Dish Tower",
+    "name": "The dish tower",
     "tags": [
       "huge task",
       "overwhelmed",
@@ -610,7 +584,7 @@
   },
   {
     "slug": "do-not-open",
-    "name": "Do Not Open",
+    "name": "Do not open",
     "tags": [
       "door",
       "hide",
@@ -648,7 +622,7 @@
   },
   {
     "slug": "tiny-champion",
-    "name": "Tiny Champion",
+    "name": "Tiny champion",
     "tags": [
       "podium",
       "ranking",
@@ -698,7 +672,7 @@
   },
   {
     "slug": "three-am-fridge",
-    "name": "3 A.M. Fridge",
+    "name": "3 a.m. fridge",
     "tags": [
       "night",
       "3 am",
@@ -724,7 +698,7 @@
   },
   {
     "slug": "who-is-behind-the-curtain",
-    "name": "Suspicious Curtain",
+    "name": "Suspicious curtain",
     "tags": [
       "suspicious",
       "peeking",
@@ -756,7 +730,7 @@
   },
   {
     "slug": "my-greatest-invention",
-    "name": "My Greatest Invention",
+    "name": "My greatest invention",
     "tags": [
       "invention",
       "bad idea",
@@ -794,7 +768,7 @@
   },
   {
     "slug": "long-queue",
-    "name": "The Long Queue",
+    "name": "The long queue",
     "tags": [
       "queue",
       "waiting",
@@ -832,7 +806,7 @@
   },
   {
     "slug": "just-popping-to-the-shop",
-    "name": "Just Popping to the Shop",
+    "name": "Just popping to the shop",
     "tags": [
       "shopping",
       "basket",
@@ -899,7 +873,7 @@
   },
   {
     "slug": "the-scenic-route",
-    "name": "The Scenic Route",
+    "name": "The scenic route",
     "tags": [
       "map",
       "detour",
@@ -949,7 +923,7 @@
   },
   {
     "slug": "snack-decision",
-    "name": "The Snack Decision",
+    "name": "The snack decision",
     "tags": [
       "vending machine",
       "options",
@@ -1053,7 +1027,7 @@
   },
   {
     "slug": "typing-bubbles",
-    "name": "Typing Bubbles",
+    "name": "Typing bubbles",
     "tags": [
       "chat",
       "text message",
@@ -1128,7 +1102,7 @@
   },
   {
     "slug": "under-the-rug",
-    "name": "Under the Rug",
+    "name": "Under the rug",
     "tags": [
       "hiding",
       "problems",
@@ -1160,7 +1134,7 @@
   },
   {
     "slug": "watering-the-weed",
-    "name": "Watering the Weed",
+    "name": "Watering the weed",
     "tags": [
       "priorities",
       "neglect",
@@ -1210,7 +1184,7 @@
   },
   {
     "slug": "uneven-seesaw",
-    "name": "Uneven Seesaw",
+    "name": "Uneven seesaw",
     "tags": [
       "balance",
       "outweighs",
@@ -1248,7 +1222,7 @@
   },
   {
     "slug": "too-many-balls",
-    "name": "Too Many Balls",
+    "name": "Too many balls",
     "tags": [
       "juggling",
       "multitasking",
@@ -1340,7 +1314,7 @@
   },
   {
     "slug": "patience-meter",
-    "name": "Patience Meter",
+    "name": "Patience meter",
     "tags": [
       "meter",
       "gauge",
@@ -1422,7 +1396,7 @@
   },
   {
     "slug": "so-many-signs",
-    "name": "So Many Signs",
+    "name": "So many signs",
     "tags": [
       "directions",
       "confused",
@@ -1488,7 +1462,7 @@
   },
   {
     "slug": "wheel-of-excuses",
-    "name": "Wheel of Excuses",
+    "name": "Wheel of excuses",
     "tags": [
       "wheel",
       "spin",
@@ -1578,7 +1552,7 @@
   },
   {
     "slug": "couch-confession",
-    "name": "Couch Confession",
+    "name": "Couch confession",
     "tags": [
       "therapy",
       "confession",
@@ -1616,7 +1590,7 @@
   },
   {
     "slug": "one-long-day",
-    "name": "One Long Day",
+    "name": "One long day",
     "tags": [
       "morning noon night",
       "three stages",
@@ -1666,7 +1640,7 @@
   },
   {
     "slug": "recipe-for-trouble",
-    "name": "Recipe for Trouble",
+    "name": "Recipe for trouble",
     "tags": [
       "recipe",
       "plus",
