@@ -1,7 +1,7 @@
 "use client";
 
 import { memo, useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
-import { SearchIcon, ShuffleIcon, XIcon } from "lucide-react";
+import { ImageIcon, SearchIcon, ShuffleIcon, XIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   Empty,
@@ -105,6 +105,8 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
     setFilter("all");
     searchRef.current?.focus();
   }
+
+  if (TEMPLATES.length === 0) return <NoTemplates className={className} />;
 
   return (
     <section
@@ -229,6 +231,25 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
           </EmptyContent>
         </Empty>
       )}
+    </section>
+  );
+}
+
+/** Searching and filtering make no sense until there is something to find. */
+function NoTemplates({ className }: { className?: string }) {
+  return (
+    <section aria-label="Templates" className={cn("flex min-h-0 min-w-0 flex-col p-1", className)}>
+      <Empty className="min-h-0 overflow-y-auto border-2 p-6 md:p-6">
+        <EmptyHeader>
+          <EmptyMedia variant="icon">
+            <ImageIcon aria-hidden />
+          </EmptyMedia>
+          <EmptyTitle>No templates yet</EmptyTitle>
+          <EmptyDescription className="text-base">
+            New ones are coming. Until then, use a picture of your own from the Picture tab.
+          </EmptyDescription>
+        </EmptyHeader>
+      </Empty>
     </section>
   );
 }

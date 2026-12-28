@@ -6,8 +6,9 @@ import type { Template } from "../../src/engine/types";
 
 export const TEMPLATES = templates as Template[];
 
-export async function openEditor(page: Page, slug = TEMPLATES[0].slug) {
-  await page.goto(`/?template=${slug}`);
+/** Opens the first template, or the blank canvas while the library is empty. */
+export async function openEditor(page: Page, slug = TEMPLATES.at(0)?.slug) {
+  await page.goto(slug ? `/?template=${slug}` : "/");
   await expect(page.getByTestId("stage-canvas")).toBeVisible();
   await expect(page.getByTestId("text-input-0")).toBeVisible();
 }
