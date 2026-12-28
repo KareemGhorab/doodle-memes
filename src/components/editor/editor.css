@@ -1,0 +1,60 @@
+/*
+ * Sketchbook surfaces for the editor. The theme's corner radii are percentages,
+ * which stretch out of shape on big or tall panels, so these use fixed sizes.
+ */
+.sketch-corners {
+  border-radius: 22px 9px 18px 12px / 11px 20px 10px 24px !important;
+}
+
+/* Dots only where there is desk around the panels. On phones they would sit behind the text. */
+@media (min-width: 40rem) {
+  .sketch-desk {
+    background-image: radial-gradient(
+      circle,
+      color-mix(in srgb, var(--foreground) 20%, transparent) 1px,
+      transparent 1.5px
+    );
+    background-size: 22px 22px;
+  }
+}
+
+/* Tabs are flat buttons in the bottom bar on phones, and folder tabs above their panel elsewhere. */
+.sketch-tab {
+  border-radius: 0 !important;
+}
+@media (min-width: 40rem) {
+  .sketch-tab {
+    border-radius: 16px 9px 0 0 / 11px 14px 0 0 !important;
+  }
+}
+
+.sketch-tape {
+  background: color-mix(in srgb, #e8d9a0 72%, transparent);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.18);
+}
+
+/* The theme's focus ring is too faint to see on white, so add an ink outline. */
+.sketch-focus :is(button, [role="slider"], [role="button"], [role="tab"], input, textarea):focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+.sketch-focus :is(input, textarea):focus-visible {
+  border-color: var(--foreground);
+  outline-offset: 0;
+}
+
+/* Sonner brings its own small system font. */
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"] {
+  font-family: var(--font-doodle-body);
+  font-size: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sketch-focus,
+  .sketch-focus *,
+  [data-slot$="-overlay"] {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

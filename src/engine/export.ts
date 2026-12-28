@@ -34,7 +34,7 @@ export async function exportPng(doc: MemeDoc, assets: AssetMap, options: ExportO
   try {
     renderPage(ctx, doc, assets, { scale: exportScale(doc, options) }, Infinity);
     const blob = await new Promise<Blob | null>((resolve) => ctx.canvas.toBlob(resolve, "image/png"));
-    if (!blob) throw new Error("The browser could not save this picture. Turn off original resolution and try again.");
+    if (!blob) throw new Error("The browser could not save this picture. If Original size is on, turn it off and try again.");
     return blob;
   } finally {
     releaseCanvas(ctx.canvas);
