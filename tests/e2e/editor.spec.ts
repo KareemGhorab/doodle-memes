@@ -125,3 +125,22 @@ test("when copying is blocked the finished meme is still offered", async ({ page
   await expect(dialog.getByRole("img")).toBeVisible();
   await expect(dialog.getByRole("button", { name: /download/i })).toBeVisible();
 });
+
+test("the Egyptian templates have their own filter and are found in Arabic", async ({ page }) => {
+  await openEditor(page);
+  const egyptian = TEMPLATES.filter(({ tags }) => tags.includes("egyptian"));
+  await page.getByRole("radio", { name: "Egyptian" }).click();
+  const thumbs = page.locator('li > [data-testid^="template-"]');
+  await expect(thumbs).toHaveCount(egyptian.length);
+
+  // Typed without the hamza and without "the", as most people do.
+  await page.getByTestId("template-search").fill("وهبى");
+  await expect(page.getByTestId("template-youssef-wahbi-devil")).toBeVisible();
+  await page.getByTestId("template-search").fill("قصري");
+  await expect(page.getByTestId("template-youssef-wahbi-devil")).toHaveCount(0);
+  await page.getByTestId("template-el-kasri-cigar").click();
+  await expect(page.getByTestId("template-el-kasri-cigar")).toHaveAttribute("aria-pressed", "true");
+  await page.getByTestId("text-input-0").fill("كلمتي لا يمكن تنزل الأرض أبدا");
+  const png = await downloadPng(page);
+  expect(png.name).toBe("el-kasri-cigar.png");
+});

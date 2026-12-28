@@ -8,7 +8,7 @@ They don't endorse this project or anything people make with it. The template na
 | Collection | Templates |
 | --- | --- |
 | Art Institute of Chicago | 98 |
-| Wikimedia Commons | 54 |
+| Wikimedia Commons | 98 |
 | Doodle Memes originals | 31 |
 | Cleveland Museum of Art | 9 |
 | Flickr, public institutions | 8 |
@@ -170,6 +170,50 @@ They don't endorse this project or anything people make with it. The template na
 - **Two kittens, one cake**: [Harry Whittier Frees, The birthday cake, 1914, Library of Congress, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_birthday_cake.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
 - **Typing pool on deadline**: [Seiji Noma, Kodansha typists, before 1934, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kodansha_Typists_%28pg_232%29.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
 - **Typing while being watched**: [Willem van de Poll, Typist at work, Geneva, 1946, Dutch National Archives, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ponstypiste_aan_het_werk,_Bestanddeelnr_254-2227.jpg). [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- **أخبار تفتح النفس**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_04.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **أمير الشعراء زهق**: [Ahmed Shawqi, around 1920](https://commons.wikimedia.org/wiki/File:Ahmed_Shawqi.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **أنا مش ناسي**: [Hassan el-Imam, 1964](https://commons.wikimedia.org/wiki/File:Hassan_el-Imam_2.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **إيه اللي بيحصل ده؟**: [Adel Emam and Saeed Saleh backstage at Madraset El Moshaghbeen, 1973](https://commons.wikimedia.org/wiki/File:Adel_Emam_and_Sa%27eed_Saleh_%281973%29.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **الجوع كافر**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_06.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **الرضا كله**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_17.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **الست واقفة مستنياك**: [Umm Kulthum in Nashid al-Amal (1937)](https://commons.wikimedia.org/wiki/File:Umm_kulthoum_as_Amal.png). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **الست والورد**: [Umm Kulthum in Fatma (1947)](https://commons.wikimedia.org/wiki/File:Umm_kulthoum_in_Fatemah.png). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **السلطان مش عاجبه**: [Naguib el-Rihani in Salama fi Kheir (1937)](https://commons.wikimedia.org/wiki/File:%D8%B3%D9%84%D8%A7%D9%85%D8%A9_%D9%81%D9%8A_%D8%AE%D9%8A%D8%B1_-_2.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **الشلة وصلت**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_18.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **الواد الشيك**: [The young Naguib el-Rihani, early 20th century](https://commons.wikimedia.org/wiki/File:Naguib_el-Rihani_during_his_younger_years.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **انتهت**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_30.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **بتقول إيه يا أستاذ؟**: [Adel Emam and Salah Zulfikar in Virgo (1970)](https://commons.wikimedia.org/wiki/File:Salah_Zulfikar-Adel_Emam.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **بصة شادية**: [Shadia, around 1956](https://commons.wikimedia.org/wiki/File:Shadia.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **بفكر في الموضوع**: [Soad Hosny, 1979](https://commons.wikimedia.org/wiki/File:Suad_Husni_1979.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **بياكل ومش عازم حد**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_20.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **تعالى أقولك على سر**: [Naguib el-Rihani in the play Hassan, Morcos and Cohen (1943)](https://commons.wikimedia.org/wiki/File:%D8%AD%D8%B3%D9%86_%D9%88%D9%85%D8%B1%D9%82%D8%B5_%D9%88%D9%83%D9%88%D9%87%D9%8A%D9%86.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **تمام يا فندم**: [Fouad el-Mohandes, before 1970](https://commons.wikimedia.org/wiki/File:Fouad_el-Mohandes.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **ثانية واحدة بس!**: [Fouad el-Mohandes in the play Sok Ala Banatak (1980)](https://commons.wikimedia.org/wiki/File:Fouad_El-Mohandes_in_%22Sukk_%27Ala_Banatak%22.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **جارك اللي سامع كل حاجة**: [Mahmoud Shokoko, 1970s](https://commons.wikimedia.org/wiki/File:Mahmoud_Shokoko_circa_1970s.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **راجعين آخر الليل**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_29.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **زعل حبايب**: [Soad Hosny and Moharam Fouad in Hassan and Nayima (1959)](https://commons.wikimedia.org/wiki/File:Hassan_wa_Nayima.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **سمعت حاجة؟**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_19.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **ضحكة إسماعيل ياسين**: [Ismail Yassine, around 1965](https://commons.wikimedia.org/wiki/File:Ismail_Yassin.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **كل واحد في عالمه**: [Soad Hosny and Ali Badrakhan, 1972](https://commons.wikimedia.org/wiki/File:Souad_hosni_with_Ali_Badrakhan.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **كل واحد وله دور**: [Adel Emam and Abdel Halim Hafez recording a radio series, 1973](https://commons.wikimedia.org/wiki/File:Adel_Emam_and_Abdel_Halim_Hafez_%281973%29.png). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **كلمتي ما تنزلش الأرض**: [Abdel Fattah el-Kasri](https://commons.wikimedia.org/wiki/File:Abdel-Fatah.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **كلنا بنواسيك**: [Scene from El Hanem (1946)](https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D9%85%D9%86_%D9%81%D9%8A%D9%84%D9%85_%D8%A7%D9%84%D9%87%D8%A7%D9%86%D9%85_%D8%B9%D8%A7%D9%85_1946.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **لحظة محرجة قدام الناس**: [Naguib el-Rihani and his troupe in the play Qesmeti (1936)](https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B1%D9%8A%D8%AD%D8%A7%D9%86%D9%8A_%D9%82%D8%B3%D9%85%D8%AA%D9%8A.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **متأخر على الشغل**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_13.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **محاط بالمعجبات**: [Naguib el-Rihani in Hawadeth Kishkish Bey (1934)](https://commons.wikimedia.org/wiki/File:%D8%AD%D9%88%D8%A7%D8%AF%D8%AB_%D9%83%D8%B4%D9%83%D8%B4_%D8%A8%D9%83.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **مستني الفرج**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_10.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **مش بنكلم بعض**: [Layla Mourad with Youssef Wahbi](https://commons.wikimedia.org/wiki/File:Layla--murad2.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **مش قلتلك؟**: [Hassan el-Imam, 1952](https://commons.wikimedia.org/wiki/File:Hassan_el-Imam_1.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **مكالمة مش بتخلص**: [Naguib el-Rihani at home, 1940s](https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B1%D9%8A%D8%AD%D8%A7%D9%86%D9%8A_%D9%81%D9%8A_%D9%85%D9%86%D8%B2%D9%84%D9%87.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **مية مية**: [Naguib el-Rihani in the play Law Kont Heliwa (1938)](https://commons.wikimedia.org/wiki/File:%D8%B4%D8%AD%D8%A7%D8%AA%D9%87_%D8%A3%D9%81%D9%86%D8%AF%D9%8A.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **نظرة مش مصدقاك**: [Naguib el-Rihani in Salama fi Kheir (1937)](https://commons.wikimedia.org/wiki/File:%D8%B3%D9%84%D8%A7%D9%85%D8%A9_%D9%81%D9%8A_%D8%AE%D9%8A%D8%B1%D8%8C_%D8%A7%D9%84%D8%B1%D9%8A%D8%AD%D8%A7%D9%86%D9%8A.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **نومة بعد الغدا**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_25.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **هو مبسوط وهي لأ**: [Salah Zulfikar and Shadia in Aghla Men Hayati (1965)](https://commons.wikimedia.org/wiki/File:Salah_Zulfikar%26Shadia.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **هي الوظيفة دي لسه فاضية؟**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_16.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **واثق من نفسي**: [Youssef Wahbi](https://commons.wikimedia.org/wiki/File:Yousef_wahby.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **وبعد؟**: [Barsoum Looking for a Job (1923)](https://commons.wikimedia.org/wiki/File:Barsoum_Looking_for_a_Job_%281923_film%29_24.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **وبعدين معاك؟**: [Naguib el-Rihani, before 1949](https://commons.wikimedia.org/wiki/File:Naguib_el-Rihani_2.jpg). [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- **يا للهول!**: [Youssef Wahbi in Safir Gohannam (1945)](https://commons.wikimedia.org/wiki/File:%D8%B3%D9%81%D9%8A%D8%B1_%D8%AC%D9%87%D9%86%D9%85.jpg). [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ## Doodle Memes originals
 
