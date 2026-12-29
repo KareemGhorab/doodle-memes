@@ -70,4 +70,4 @@ Impact can't be redistributed, so the app uses the copy already on Windows and m
 
 ## Licence
 
-The code and the original doodle artwork are [MIT](LICENSE). The bundled photos and paintings are public domain or CC0. [CREDITS.md](CREDITS.md) lists each one with its source, and marks the templates the site owner added.
+The code and the original doodle artwork are [MIT](LICENSE). That doesn't include the template pictures the site owner added, which belong to their own creators. [CREDITS.md](CREDITS.md) lists each one with its source, and marks the templates the site owner added.
