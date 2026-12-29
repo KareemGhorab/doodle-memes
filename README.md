@@ -38,6 +38,12 @@ By default a template gets a text box at the top and one at the bottom. To chang
 
 Images you add become public in this repo and on the site, so only add ones you have the right to use.
 
+### Categories and order
+
+`src/data/categories.json` groups similar templates. Each group is a filter button in the template list, and the groups in order make up the **All** list. New templates show last in **All** until they have a category.
+
+In Claude Code, run `/categorize-templates` to sort them in. It looks at the pictures, so nothing has to be tagged by hand.
+
 ## Commands
 
 | Command | What it does |
@@ -48,8 +54,9 @@ Images you add become public in this repo and on the site, so only add ones you 
 | `pnpm test` | Unit tests |
 | `pnpm test:e2e` | Browser tests against the built site (run `pnpm build` first) |
 | `pnpm templates:add` | Imports images from `templates/inbox/` |
-| `pnpm templates:check` | Checks files, sizes and licences |
+| `pnpm templates:check` | Checks files, sizes, licences and categories |
 | `pnpm templates:credits` | Rebuilds `CREDITS.md` |
+| `pnpm templates:sheets` | Draws contact sheets of all templates, or with `--new` only the ones without a category |
 
 ## How it fits together
 

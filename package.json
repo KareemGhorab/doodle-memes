@@ -12,7 +12,8 @@
     "test:e2e": "playwright test",
     "templates:add": "tsx scripts/templates/add.ts",
     "templates:check": "tsx scripts/templates/check.ts",
-    "templates:credits": "tsx scripts/templates/credits.ts"
+    "templates:credits": "tsx scripts/templates/credits.ts",
+    "templates:sheets": "tsx scripts/templates/sheets.ts"
   },
   "dependencies": {
     "@fontsource/anton": "^6.0.1",

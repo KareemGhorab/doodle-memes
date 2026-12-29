@@ -1,0 +1,176 @@
+[
+  {
+    "id": "choices",
+    "label": "Choices",
+    "templates": [
+      "two-buttons",
+      "four-buttons",
+      "many-buttons-vs-one-button",
+      "dr-eggman-choosing-the-red-button",
+      "dr-eggman-pressing-the-button",
+      "upgrade-key",
+      "change-team",
+      "uno-draw-25",
+      "drake-hotline-bling",
+      "bouncer-at-the-door",
+      "left-exit-12-off-ramp",
+      "dramatic-crossroads",
+      "crossroads-with-three-ways"
+    ]
+  },
+  {
+    "id": "levels",
+    "label": "Levels",
+    "templates": [
+      "expanding-brain",
+      "fancy-winnie-the-pooh",
+      "putting-on-clown-makeup",
+      "heart-beating-faster",
+      "types-of-headaches",
+      "heaviest-objects-in-the-universe",
+      "domino-effect",
+      "kid-skipping-the-stairs",
+      "unsheathing-the-sword",
+      "unsheathing-the-longer-sword",
+      "arm-at-the-wheel",
+      "you-better-watch-your-mouth",
+      "inhaling-seagull"
+    ]
+  },
+  {
+    "id": "opposites",
+    "label": "Opposites",
+    "templates": [
+      "happy-man-angry-man",
+      "angry-flower-happy-flower",
+      "two-guys-on-a-bus",
+      "squidward-looking-out-the-window",
+      "patrick-and-spongebob-looking-at-squidward",
+      "laughing-wolves",
+      "only-one-wolf-laughing",
+      "three-headed-dragon",
+      "ninja-turtles-growing-up",
+      "men-fighting-men-discussing",
+      "crying-wojak-vs-chad",
+      "small-brain-vs-big-brain"
+    ]
+  },
+  {
+    "id": "fights",
+    "label": "Fights",
+    "templates": [
+      "american-chopper-argument",
+      "batman-slapping-robin",
+      "will-smith-slap",
+      "kaibas-defeat",
+      "godzilla-vs-kong-vs-cheems",
+      "tom-hanks-vs-tank",
+      "cat-sniping-a-crying-cat",
+      "always-has-been",
+      "always-has-been-empty-space"
+    ]
+  },
+  {
+    "id": "together",
+    "label": "Together",
+    "templates": [
+      "epic-handshake",
+      "the-office-handshake",
+      "double-office-handshake",
+      "agree-to-disagree",
+      "knights-of-the-round-table",
+      "mixing-two-sodas",
+      "minecraft-crafting-table",
+      "minecraft-furnace",
+      "spider-man-pointing-at-spider-man",
+      "obama-awards-obama",
+      "soldier-protecting-a-sleeping-child",
+      "cheetah-mom-and-scared-cub",
+      "fire-rescue",
+      "rescue-hug",
+      "boy-crying-on-a-bench",
+      "going-separate-ways"
+    ]
+  },
+  {
+    "id": "messages",
+    "label": "Messages",
+    "templates": [
+      "change-my-mind",
+      "lisa-simpsons-presentation",
+      "the-book-of-facts",
+      "and-other-hilarious-jokes",
+      "no-one-cares",
+      "spongebob-selling",
+      "speaking-to-the-angry-mob",
+      "all-the-things",
+      "emergency-meeting",
+      "boardroom-meeting",
+      "all-right-gentlemen",
+      "copying-off-the-board",
+      "cheating-in-class",
+      "passing-a-note-in-class",
+      "tom-reads-the-note",
+      "kicks-the-door-and-leaves",
+      "are-ya-winning-son",
+      "prison-conversation",
+      "are-you-going-to-sleep",
+      "thoughts-vs-words"
+    ]
+  },
+  {
+    "id": "fails",
+    "label": "Fails",
+    "templates": [
+      "stick-in-the-bike-wheel",
+      "stepping-on-a-rake",
+      "toms-gun-backfires",
+      "big-bullet-small-gun",
+      "real-shell-in-a-toy-gun",
+      "too-much-oil-on-the-salad",
+      "squidwards-clock-closet",
+      "house-with-a-painted-cover",
+      "flex-tape",
+      "police-vs-cheeto-lock",
+      "knight-with-an-arrow-in-the-helmet",
+      "trojan-horse",
+      "only-someone-stupid-would-fall-for-that",
+      "certified-idiot",
+      "false-start",
+      "task-failed-successfully",
+      "unfinished-horse-drawing",
+      "hamster-losing-his-carrot",
+      "benders-coin-on-a-string",
+      "running-away-balloon",
+      "drowning-high-five",
+      "this-onion-wont-make-me-cry",
+      "this-is-fine",
+      "this-is-fine-both-panels"
+    ]
+  },
+  {
+    "id": "reactions",
+    "label": "Reactions",
+    "templates": [
+      "disaster-girl",
+      "side-eyeing-chloe",
+      "surprised-pikachu",
+      "cereal-guy-spitting",
+      "blinking-white-guy",
+      "confused-nick-young",
+      "samuel-johnson-reading",
+      "rappers-at-the-computer",
+      "listening-to-a-bin",
+      "press-x-to-doubt",
+      "bruh-elements",
+      "cj-with-his-hands-on-his-head",
+      "crying-kid",
+      "kids-scared-of-a-rabbit",
+      "i-fear-no-man",
+      "let-me-in",
+      "okay-get-in",
+      "squidward-folding-his-chair",
+      "disappearing-guy"
+    ]
+  }
+]

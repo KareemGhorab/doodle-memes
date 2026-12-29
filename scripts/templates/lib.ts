@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
 import type { Template, TemplateBox, TemplateLicense } from "../../src/engine/types";
+import type { TemplateCategory } from "../../src/library/categories";
 import {
   LIMITS,
   defaultBoxes,
@@ -32,6 +33,7 @@ export interface LibraryPaths {
   images: string;
   thumbs: string;
   data: string;
+  categories: string;
   credits: string;
 }
 
@@ -43,6 +45,7 @@ export function libraryPaths(root = process.cwd()): LibraryPaths {
     images,
     thumbs: path.join(images, "thumbs"),
     data: path.join(root, "src/data/templates.json"),
+    categories: path.join(root, "src/data/categories.json"),
     credits: path.join(root, "CREDITS.md"),
   };
 }
@@ -52,6 +55,13 @@ export function readTemplates(paths: LibraryPaths): Template[] {
   const parsed: unknown = JSON.parse(fs.readFileSync(paths.data, "utf8"));
   if (!Array.isArray(parsed)) throw new Error(`${paths.data} should hold a list of templates.`);
   return parsed as Template[];
+}
+
+export function readCategories(paths: LibraryPaths): TemplateCategory[] {
+  if (!fs.existsSync(paths.categories)) return [];
+  const parsed: unknown = JSON.parse(fs.readFileSync(paths.categories, "utf8"));
+  if (!Array.isArray(parsed)) throw new Error(`${paths.categories} should hold a list of categories.`);
+  return parsed as TemplateCategory[];
 }
 
 /** One template per line block, written in one go so a crash can't leave half a file. */

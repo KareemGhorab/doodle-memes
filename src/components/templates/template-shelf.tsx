@@ -16,9 +16,11 @@ import { Input } from "@/components/ui/input";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { uploadHref } from "@/components/upload/requested-name";
 import { useUploadKey } from "@/components/upload/upload-key";
+import categoryData from "@/data/categories.json";
 import data from "@/data/templates.json";
 import type { Template } from "@/engine";
 import { cn } from "@/lib/utils";
+import { sortBySimilarity, type TemplateCategory } from "@/library/categories";
 import { thumbUrl } from "@/library/rules";
 import { useRecentSlugs } from "./recent";
 import { buildSearchIndex, matchesQuery } from "./search";
@@ -29,9 +31,11 @@ export interface TemplateShelfProps {
   className?: string;
 }
 
+const CATEGORIES: TemplateCategory[] = categoryData;
+
 // The JSON import widens "kind" and "license" to string. pnpm templates:check
 // guards the real values.
-const TEMPLATES = data as unknown as Template[];
+const TEMPLATES = sortBySimilarity(data as unknown as Template[], CATEGORIES);
 const INDEX = buildSearchIndex(TEMPLATES);
 const BY_SLUG = new Map(TEMPLATES.map((template) => [template.slug, template]));
 const THUMB_EDGE = 240;
@@ -40,9 +44,10 @@ const THUMB_EDGE = 240;
 const EGYPTIAN = "egyptian";
 const isEgyptian = ({ tags }: Template) => tags.some((tag) => tag.toLowerCase() === EGYPTIAN);
 
-type Filter = "all" | "recent" | typeof EGYPTIAN | Template["kind"];
+/** Slugs by category id. */
+const CATEGORY_SLUGS = new Map(CATEGORIES.map(({ id, templates }) => [id, new Set(templates)]));
 
-const FILTERS: { value: Filter; label: string }[] = [
+const FILTERS: { value: string; label: string }[] = [
   { value: "all", label: "All" },
   { value: "recent", label: "Recent" },
   { value: EGYPTIAN, label: "Egyptian" },
@@ -50,11 +55,12 @@ const FILTERS: { value: Filter; label: string }[] = [
   { value: "art", label: "Art" },
   { value: "photo", label: "Photos" },
   { value: "custom", label: "Custom" },
+  ...CATEGORIES.map(({ id, label }) => ({ value: id, label })),
 ];
 
 export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelfProps) {
   const [query, setQuery] = useState("");
-  const [filter, setFilter] = useState<Filter>("all");
+  const [filter, setFilter] = useState("all");
   const typed = useDeferredValue(query);
   const recentSlugs = useRecentSlugs();
   const isOwner = Boolean(useUploadKey());
@@ -70,7 +76,8 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
     if (value === "all") return true;
     if (value === "recent") return recent.length > 0;
     if (value === EGYPTIAN) return TEMPLATES.some(isEgyptian);
-    return TEMPLATES.some((template) => template.kind === value);
+    const slugs = CATEGORY_SLUGS.get(value);
+    return TEMPLATES.some((template) => (slugs ? slugs.has(template.slug) : template.kind === value));
   });
   const active = filters.some(({ value }) => value === filter) ? filter : "all";
 
@@ -82,7 +89,8 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
       return recent.filter((template) => found.has(template));
     }
     if (active === EGYPTIAN) return matches.filter(isEgyptian);
-    return matches.filter((template) => template.kind === active);
+    const slugs = CATEGORY_SLUGS.get(active);
+    return matches.filter((template) => (slugs ? slugs.has(template.slug) : template.kind === active));
   }, [typed, active, recent]);
 
   // It may still exist under another filter, and then there is nothing to add.
@@ -185,7 +193,7 @@ export function TemplateShelf({ selectedSlug, onPick, className }: TemplateShelf
           spacing={2}
           aria-label="Filter templates"
           value={active}
-          onValueChange={(value) => value && setFilter(value as Filter)}
+          onValueChange={(value) => value && setFilter(value)}
           className="w-full flex-wrap"
         >
           {filters.map(({ value, label }) => (

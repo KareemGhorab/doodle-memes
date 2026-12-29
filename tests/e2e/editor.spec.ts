@@ -1,5 +1,6 @@
 import path from "node:path";
 import { expect, test } from "@playwright/test";
+import categories from "../../src/data/categories.json" with { type: "json" };
 import { TEMPLATES, changedShare, downloadPng, openEditor } from "./helpers";
 
 const PHOTO = path.join(__dirname, "fixtures/photo.png");
@@ -142,4 +143,21 @@ test("the Egyptian templates have their own filter and take Arabic words", async
   await page.getByTestId("text-input-0").fill("كلمتي لا يمكن تنزل الأرض أبدا");
   const png = await downloadPng(page);
   expect(png.name).toBe(`${slug}.png`);
+});
+
+test("similar templates are listed together, and each category has a filter", async ({ page }) => {
+  test.skip(categories.length === 0, "Needs a category");
+  await openEditor(page);
+  const thumbs = page.locator('li > [data-testid^="template-"]');
+  const listed = () => thumbs.evaluateAll((all) => all.map((thumb) => thumb.getAttribute("data-testid")!.slice(9)));
+
+  const placed = categories.flatMap(({ templates }) => templates);
+  await expect(thumbs).toHaveCount(TEMPLATES.length);
+  expect((await listed()).slice(0, placed.length)).toEqual(placed);
+
+  for (const { label, templates } of categories) {
+    await page.getByRole("radio", { name: label, exact: true }).click();
+    await expect(thumbs).toHaveCount(templates.length);
+    expect(await listed()).toEqual(templates);
+  }
 });
