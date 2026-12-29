@@ -8,7 +8,7 @@ They don't endorse this project or anything people make with it. The template na
 
 | Collection | Templates |
 | --- | --- |
-| Added by the site owner | 122 |
+| Added by the site owner | 126 |
 
 ## Added by the site owner
 
@@ -48,6 +48,7 @@ They don't endorse this project or anything people make with it. The template na
 - **Disaster Girl**: Supplied by the site owner
 - **Domino Effect**: Supplied by the site owner
 - **Double Office Handshake**: Supplied by the site owner
+- **Dr. Eggman Choosing the Red Button**: Supplied by the site owner
 - **Dr. Eggman Pressing the Button**: Supplied by the site owner
 - **Drake Hotline Bling**: Supplied by the site owner
 - **Dramatic Crossroads**: Supplied by the site owner
@@ -64,6 +65,7 @@ They don't endorse this project or anything people make with it. The template na
 - **Going Separate Ways**: Supplied by the site owner
 - **Hamster Losing His Carrot**: Supplied by the site owner
 - **Happy Man, Angry Man**: Supplied by the site owner
+- **Heart Beating Faster**: Supplied by the site owner
 - **Heaviest Objects in the Universe**: Supplied by the site owner
 - **House With a Painted Cover**: Supplied by the site owner
 - **I Fear No Man**: Supplied by the site owner
@@ -90,6 +92,7 @@ They don't endorse this project or anything people make with it. The template na
 - **Okay, Get In**: Supplied by the site owner
 - **Only One Wolf Laughing**: Supplied by the site owner
 - **Only Someone Stupid Would Fall for That**: Supplied by the site owner
+- **Passing a Note in Class**: Supplied by the site owner
 - **Patrick and SpongeBob Looking at Squidward**: Supplied by the site owner
 - **Police vs Cheeto Lock**: Supplied by the site owner
 - **Press X to Doubt**: Supplied by the site owner
@@ -116,6 +119,7 @@ They don't endorse this project or anything people make with it. The template na
 - **The Book of Facts**: Supplied by the site owner
 - **The Office Handshake**: Supplied by the site owner
 - **This Is Fine**: Supplied by the site owner
+- **This Is Fine, Both Panels**: Supplied by the site owner
 - **This Onion Won't Make Me Cry**: Supplied by the site owner
 - **Thoughts vs Words**: Supplied by the site owner
 - **Three-Headed Dragon**: Supplied by the site owner

@@ -4620,5 +4620,170 @@
     "license": "owner-supplied",
     "source": "",
     "credit": ""
+  },
+  {
+    "slug": "dr-eggman-choosing-the-red-button",
+    "name": "Dr. Eggman Choosing the Red Button",
+    "width": 355,
+    "height": 409,
+    "tags": [
+      "two buttons",
+      "eggman",
+      "robotnik",
+      "jim carrey",
+      "sonic",
+      "no hesitation",
+      "easy choice"
+    ],
+    "kind": "custom",
+    "boxes": [
+      {
+        "x": 0.06,
+        "y": 0.125,
+        "w": 0.32,
+        "h": 0.1,
+        "rotation": -11,
+        "style": {
+          "color": "#111111",
+          "effect": "none"
+        }
+      },
+      {
+        "x": 0.42,
+        "y": 0.065,
+        "w": 0.28,
+        "h": 0.09,
+        "rotation": -8,
+        "style": {
+          "color": "#111111",
+          "effect": "none"
+        }
+      },
+      {
+        "x": 0.05,
+        "y": 0.86,
+        "w": 0.9,
+        "h": 0.11
+      }
+    ],
+    "license": "owner-supplied",
+    "source": "",
+    "credit": ""
+  },
+  {
+    "slug": "heart-beating-faster",
+    "name": "Heart Beating Faster",
+    "width": 640,
+    "height": 538,
+    "tags": [
+      "my heart",
+      "heartbeat",
+      "excited",
+      "nervous",
+      "love",
+      "racing",
+      "levels"
+    ],
+    "kind": "custom",
+    "boxes": [
+      {
+        "x": 0.02,
+        "y": 0.11,
+        "w": 0.47,
+        "h": 0.27,
+        "style": {
+          "color": "#111111",
+          "effect": "none"
+        }
+      },
+      {
+        "x": 0.02,
+        "y": 0.415,
+        "w": 0.47,
+        "h": 0.27,
+        "style": {
+          "color": "#111111",
+          "effect": "none"
+        }
+      },
+      {
+        "x": 0.02,
+        "y": 0.72,
+        "w": 0.47,
+        "h": 0.265,
+        "style": {
+          "color": "#111111",
+          "effect": "none"
+        }
+      }
+    ],
+    "license": "owner-supplied",
+    "source": "",
+    "credit": ""
+  },
+  {
+    "slug": "passing-a-note-in-class",
+    "name": "Passing a Note in Class",
+    "width": 800,
+    "height": 757,
+    "tags": [
+      "note",
+      "paper",
+      "school",
+      "angry",
+      "message",
+      "student",
+      "desk"
+    ],
+    "kind": "custom",
+    "boxes": [
+      {
+        "x": 0.512,
+        "y": 0.625,
+        "w": 0.205,
+        "h": 0.15,
+        "rotation": 19,
+        "style": {
+          "color": "#111111",
+          "effect": "none"
+        }
+      }
+    ],
+    "license": "owner-supplied",
+    "source": "",
+    "credit": ""
+  },
+  {
+    "slug": "this-is-fine-both-panels",
+    "name": "This Is Fine, Both Panels",
+    "width": 580,
+    "height": 282,
+    "tags": [
+      "dog",
+      "fire",
+      "burning",
+      "calm",
+      "everything is fine",
+      "chaos",
+      "comic"
+    ],
+    "kind": "custom",
+    "boxes": [
+      {
+        "x": 0.03,
+        "y": 0.05,
+        "w": 0.45,
+        "h": 0.2
+      },
+      {
+        "x": 0.03,
+        "y": 0.77,
+        "w": 0.94,
+        "h": 0.18
+      }
+    ],
+    "license": "owner-supplied",
+    "source": "",
+    "credit": ""
   }
 ]
